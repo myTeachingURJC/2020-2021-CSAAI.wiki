@@ -4,7 +4,7 @@
 
 ## Teoría
 
-S0: Presentación 
+[S0: Presentación](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S0)
 
 ## Práctica 0: Herramientas
 
