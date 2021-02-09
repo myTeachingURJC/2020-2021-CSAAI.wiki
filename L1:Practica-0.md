@@ -41,6 +41,13 @@ Dos de los **sistemas** de control de versiones **más utilizados** son [Github]
 
 En esta asignatura nos centramos en el uso de **Github**
 
+### Un paseo por Github
+
+Para familiarizarnos con Github, vamos a dar un paseo y a cotillear algunos proyectos. Todos los usuarios de github tenemos una **página principal** donde está reflejada nuestra **actividad+*. Yo soy el usuario **Obijuan**, y esta es mi **página en Github**: [https://github.com/obijuan](https://github.com/obijuan)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-01.png)
+
+TODO
 #### Nuestra cuenta en github
 
 * **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
