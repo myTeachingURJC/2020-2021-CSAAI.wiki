@@ -207,17 +207,7 @@ Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los f
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
 
-TODO
-#### Nuestra cuenta en github
-
-* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
-
-Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
-
-#### PENDIENTE!!!!
-
-
-
+## ¡Empezamos con Github!
 
 
 
@@ -244,6 +234,20 @@ Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuest
 En esta **animnación** se resume el proceso:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
+
+
+#### PENDIENTE!!!!
+
+TODO
+#### Nuestra cuenta en github
+
+* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
+
+Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
+
+
+
+
 
 ### Atom y Github
 
