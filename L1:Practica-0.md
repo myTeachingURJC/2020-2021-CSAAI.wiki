@@ -254,13 +254,23 @@ En unos segundos se te creará un repositorio en **tu cuenta de github** con la 
 
 Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
+## VSCode y Github
+
+Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
+
+### Clonando el repositorio
+
+El repositorio **2020-2021-LTAW** está alojado en github, que se encuentra en algún lugar de internet, en una **máquina remota**. Para poder trabajar necesitamos tenerlo en nuestra máquina local. Por ello, la primera operación que hacemos se llama **CLONAR**: Bajar el repositorio del **ordenador remoto** y hacer una **copia local**, en **mi máquina**. Esta es una operación que se hace sólo la primera vez. Una vez clonado no habrá que volver a hacerlo (salvo que cambiemos de máquina local en la que trabajar)
+
+Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
+
+(**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
 
 
 ## PENDIENTE!!!!
 
-### Atom y Github
-
-Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En el laboratorio vamos a utilizar [Atom](https://atom.io/), que nos permite manejar Github muy cómodamente, de una forma gráfica, sin tener que usar la línea de comandos. Las sincronizaciones y las subidas al repo se hacen de forma muy ágil
 
 #### Clonando el repositorio de trabajo
 
