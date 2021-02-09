@@ -8,6 +8,8 @@
 
 ## Práctica 0: Herramientas
 
+[L1: VSCode y Github](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L1:Practica-0)
+
 ## Práctica 1: CV
 
 ## Práctica 2: Calculadora
