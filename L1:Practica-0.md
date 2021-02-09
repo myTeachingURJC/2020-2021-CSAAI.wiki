@@ -29,6 +29,7 @@
   * [Historial de aportaciones (commits)](#historial-de-aportaciones-commits)
   * [Un segundo commit](#un-segundo-commit)  
   * [Sincronizando los repositorios las primera vez](#sincronizando-los-repositorios-la-primera-vez)  
+  * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
