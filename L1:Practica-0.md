@@ -28,6 +28,7 @@
   * [Guardando el cambio en el repositorio local (commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
   * [Historial de aportaciones (commits)](#historial-de-aportaciones-commits)
   * [Un segundo commit](#un-segundo-commit)  
+  * [Sincronizando los repositorios las primera vez](#sincronizando-los-repositorios-la-primera-vez)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
