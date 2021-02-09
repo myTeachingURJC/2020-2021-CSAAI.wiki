@@ -25,6 +25,7 @@
 * [VSCode y Github](#vscode-y-github)  
   * [Clonando el repositorio](#clonando-el-repositorio)  
   * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
+  * [Guardando el cambio en el repositorio local (commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
