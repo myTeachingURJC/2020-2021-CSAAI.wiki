@@ -238,15 +238,16 @@ En esta asignatura, las prácticas las guardaréis en un **repositorio de Github
 
 El repositorio es este: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Pincha en el enlace para entrar. Esto es lo que aparecerá:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-1.png)
 
+Están las **carpetas** correspondienes a las **prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
 ## PENDIENTE!!!!
 
 
 
 
-Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+
 
 Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
 
