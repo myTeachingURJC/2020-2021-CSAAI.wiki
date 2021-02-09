@@ -419,7 +419,7 @@ La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina 
 
 Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-02.png)
 
 Nos indica que hay dos commits pendientes de subir (push). Antes de subirlos vamos a comprobar **a qué cuentas estamos conectados**. Como es la primera vez, no nos saldrá **ninguna**. Pinchamos en el **icono** que está encima del del ajuste, en la parte inferior izquierda:
 
