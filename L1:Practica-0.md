@@ -23,6 +23,7 @@
   * [Paso 2: Envíame tu página principal de Github](#paso-2-env%C3%ADame-tu-p%C3%A1gina-principal-de-github)  
   * [Paso 3: Creando el repositorio de trabajo](#paso-3-creando-el-repositorio-de-trabajo)  
 * [VSCode y Github](#vscode-y-github)  
+  * [Clonando el repositorio](#clonando-el-repositorio)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
