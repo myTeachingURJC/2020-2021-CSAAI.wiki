@@ -270,14 +270,9 @@ Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador
 
 (**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
 
-
-
-## PENDIENTE!!!!
-
-
 y pinchamos en el botón verde que pone **CODE**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-06-github-clone-2.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-02.png)
 
 La **URL** de nuestro repo se queda **copiada**.
 
@@ -288,6 +283,13 @@ Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izqui
 Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
+
+## PENDIENTE!!!!
+
+
+
+
+
 
 Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
 
