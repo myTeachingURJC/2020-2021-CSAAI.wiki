@@ -433,7 +433,7 @@ Ahora pinchamos en el **icono de sync**. Nos sale una advertencia diciendo que V
 
 Pulsamos en "Allow" para que se conecte. En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-05.png)
 
 Si todo va bien, nos aparecerá el mensaje de que el acceso se ha realizado con éxito:
 
