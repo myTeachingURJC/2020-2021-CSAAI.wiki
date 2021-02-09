@@ -19,6 +19,7 @@
   * [Wikis](#wikis)
   * [Descargando un repo completo](#descargando-un-repo-completo)  
 * [Empezamos con Github](#empezamos-con-github)  
+  * [Paso 1: Crea tu cuenta de Github](#paso-1-crea-tu-cuenta-de-github)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
