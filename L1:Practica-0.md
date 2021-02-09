@@ -110,7 +110,6 @@ Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sis
 
 La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
-
 ## Introducción a Github
 
 Los **proyectos** de programación actuales tienen **miles** de líneas de código hechas por **cientos** de desarrolladores. Necesitamos herramientas potentes para gestionarlos, conocidos como [Sistemas de Contol de versiones](https://es.wikipedia.org/wiki/Control_de_versiones). Los proyectos se almacenan en lo que llamamos [Repositorios](https://es.wikipedia.org/wiki/Repositorio)
@@ -232,14 +231,19 @@ He abierto una tarea en Aula virtual para que hagáis el envío. Ve a la parte d
 
 Este envío es **importante** para que quede **vinculado** tu usuario de **Aula virtual** con el de **Github**. Tu usuario de Github lo usaré para evaluar tus prácticas
 
-## PENDIENTE!!!!
-### Creando el repositorio de trabajo
+### Paso 3: Creando el repositorio de trabajo
 
 En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
 
 El repositorio es este: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Pincha en el enlace para entrar. Esto es lo que aparecerá:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
+
+
+## PENDIENTE!!!!
+
+
+
 
 Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
@@ -256,16 +260,6 @@ Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuest
 En esta **animnación** se resume el proceso:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
-
-
-
-
-TODO
-#### Nuestra cuenta en github
-
-* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
-
-Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
 
 
 
