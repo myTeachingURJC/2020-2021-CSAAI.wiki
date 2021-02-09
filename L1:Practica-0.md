@@ -266,193 +266,353 @@ El repositorio **2020-2021-CSAAI** está alojado en github, que se encuentra en 
 
 Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-01.png)
 
 (**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
+
 
 
 ## PENDIENTE!!!!
 
 
-#### Clonando el repositorio de trabajo
+y pinchamos en el botón verde que pone **CODE**:
 
-Para trabajar con nuestro repositorio necesitamos tener una copia local en nuestro ordenador. Esta operación se denomina **clonar el repositorio**, y se realiza **sólo una vez** por cada máquina en la que vamos a trabajar
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-06-github-clone-2.png)
 
-Vamos a aprender a **clonar repositorio**s desde el **Atom**. Lo **abrimos** y nos aseguramos que no hay ningún proyecto anterior abierto. Si hubiese algún proyecto que se haya abierto por defecto, pinchamos en **File/New Windows** para que nos aparezca una nueva **ventana limpia**
+La **URL** de nuestro repo se queda **copiada**.
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-01.png)
+Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
-Como la acción de clonar no se hace con mucha frecuencia (sólo una vez cada vez que trabajamos en un nuevo proyecto), no está disponible de forma directa en la interfaz de Atom. Para acceder a ella hay que hacerlo a través del panel de comandos. Para ello nos vamos a la opción **View/Toggle command Palette** (Ctrl-shit-P)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-02.png)
+Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
 
-Se nos habre una **ventana nueva** y escribirmos **clone**. Nos aparece en la parte inferior la opción **Github:Clone**
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-03.png)
+Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
 
-**Pinchamos** sobre esa opción, y nos aparece una nueva ventana
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-04.png)
+La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
 
-Tenemos que introducir en la línea superior el **identificador del repositorio** que queremos clonar. Para obtenerlos nos vamos a nuestra página de github y entramos en nuestro repositorio de trabajo, que hemos creado en el apartado anterior. Pinchamos en el botón **Clone or Download** y luego en el botón de la derecha para **copiar** el identificador
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-10-github-clone-5.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-05.png)
+Y pulsamos ENTER. Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema)
 
-**¡¡Asegúrate que es TU REPOSITORIO!!** (y NO el mío!!!!). Para ilustrar este ejemplo estoy usando el repositorio que he creado en mi cuenta, pero debes usar el tuyo. Lo reconocerás porque comenzará con tu nombre del usuario en github (en vez de Obijuan)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
 
-Ahora volvemos al **ATOM** y pegamos el identificador en la casilla **Clone**:
+Pulsa en la opción que dice "**Select Repository Location**"
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
 
-**Asegúrate** otra vez que es el **repo de trabajo correcto**. En vez de Obijuan debe estar **tu usuario de github**. en la parte inferior debe poner el lugar donde quieres que se te clone el repositorio. Por defecto te lo guarda en el **directorio github** en tu carpeta de usuario. Yo lo voy a dejar así, pero pon ahí el directorio que quieras. Luego pincha en **clone**
+Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
 
-El contenido del repositorio en github se **copia** a tu **ordenador local** y se abre el proyecto en Atom. En la parte de la izquierda podrás ver todos los ficheros del repositorio. Pero ahora están en tu ordenador
+¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas. En la parte de la derecha sigue la ventana de bienvenida (Welcome). La cerramos. Así es como debería quedar ahora **tu ventana de VSCode**:
 
-El proceso se resume en esta **animación**:
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-14-github-project-ready.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-08.gif)
+### Haciendo una modificación
 
-¡Enhorabuena! ¡Has clonado tu primer proyecto desde Atom! 🙂
+Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
 
-#### Modificando un fichero
+Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
 
-Vamos a aprender a **modificar un fichero** y **subir** las modificaciones al repositorio de github. Desde el Atom pinchamos en el fichero **README.md** para abrirlo
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-09.png)
+Ahora escribimos una línea de texto, por ejemplo "Probando el VSCode..."
 
-**Añadimos** un texto, por ejemplo "*Esto es una frase añadida al fichero Readme.md*", y **guardamos** el fichero (File/Save o dándole a Ctrl-S)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-2.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-10.png)
+Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
 
-Vemos que el nombre del fichero **Readme.md** ha **cambiado de color**. Ahora es **naranja**. Esto nos está indicando que ese fichero se ha **modificado** con respecto a la última versión que tenemos en el repositorio
+En la parte izquierda del texto que hemos introducido nos aparecen una **línea vertical en verde**. Esto nos indica que las líneas 3 y 4 son **elementos nuevos** que **NO estan** en la versión anterior del fichero README.md. Es decir, nos indica los CAMBIOS con respecto a la versión anterior que teníamos en nuestro **repositorio local**
 
-Para **subir** estos cambios al repositorio, pinchamos en el botón **Git** que se encuentra en la parte inferior derecha del Atom. Esto nos abre un **nuevo panel** que se sitúa en la parte de la derecha
+Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). Al hacerlo vemos los siguientes cambios:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-11.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-3.png)
 
-En este panel nos saldrán todos los ficheros que ha sufrido alguna **modificación**. Nosotros sólo tenemos uno. El siguiente paso es hacer **doble-click** en los **ficheros modificados** que **queremos subir** al repositorio. Al hacerlo, el fichero pasará a la parte inferior del panel
+La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. Las hemos añadido (igual que antes). Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-12.png)
+Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que hay **1 fichero modificado** con respecto a la versión anterior. El fichero **README.md** ha cambiado a color naranja: significa que este fichero está modificado. También se indica con la **letra M** en su parte derecha. El nombre de la **carpeta P0** también está en naranja: significa que contiene un fichero que se ha modificado
 
-Ahora escribimos un comentario en la caja que pone **Commit message**. Este comentario es **obligatorio**, o de lo contrario no podremos meter el cambio en el repositorio. Ponemos "Mi primera modificación"
+Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-13.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-4.png)
 
-Y pulsamos el botón **Commit to master**. Esto hará que nuestra modificación **entre en el repositorio.** Pero... **¡Ojo!** Sólo en el **repositorio local**. Todavía **NO** está subido a github
+### Guardando el cambio en el repositorio local (commit)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-14.png)
+Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en el repositorio local, para que la nueva versión contenga lo que hemos añadido. Esto se hace **en dos fases**:
 
-En la parte inferior derecha, veremos el comentario que hemos introducido. Ahora el fichero Readme.md es la última versión, y por tanto ya **NO aparece en Naranja**. ¡Los cambios están en el repositorio!
+* En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
 
-El último paso es subirlo a Github. Para ello pinchamos en **botón inferior** que pone **Push(1)**. Este 1 entre paréntesis nos indica que tenemos 1 cambio pendiente de subir al repositorio
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-5.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-15.png)
+Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros que hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
 
-Si es la primera vez que accedemos, nos pedirá el **login** y **password** de Github. El resto de veces ya lo recordará y no tendremos que introducirlo de nuevo
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-6.png)
 
-Cuando ha terminado, veremos que el botón inferior ha cambiado el nombre a **Fetch** (Si pone Push es que no ha sido capaz de subirlo)
+* En la **segunda fase** lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-16.png)
+Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 
-Nos vamos a la **web de github** a comprobar si el cambio que hemos hecho está subido
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-7.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-17.png)
+Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana: 
 
-¡Ya hemos subido a github nuestra primera contribución! 🙂
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-8.png)
 
-En esta **animación** se muestra el proceso completo, subiendo **otra modificación**:
+Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado. Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-18.gif)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-9.png)
 
-#### Descartando cambios
+Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo que antes no estaba. Nos está indicando que **en nuestro repositorio local hay un cambio** (un commit) nuevo con respecto a lo que hay en el **repositorio remoto**. Es decir, que **NO están sincronizamos**
 
-Imagínate que has hecho **cambios** en un fichero, por ejemplo en el Readme.md, y los has grabado.
+Podemos trabajar en local todo lo que queramos, añadiendo los commits necesarios. De vez en cuando, o al final de nuestra jornada de trabajo, será cuando **sincronicemos** y lo **subimos todo al repositorio remoto**. Yo normalmente por cada commit realizado en local lo subo también al directorio en remoto. Me gusta tenerlo en remoto para no perderlo (por si se me pierde el portátil o me falla el disco duro). Pero esto ya es elección de cada uno
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-19.png)
+### Historial de aportaciones (commits)
 
- Pero resulta que te **arrepientes**, y quieres volver a la versión que tenías sin esos cambios. Sólo tienes ir al panel de la derecha, pinchar con el **botón derecho**, y seleccionar **Discard Changes**
+Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-20.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-1.png)
 
-Se **recuperará** el fichero tal cual estaba en su **última versión**, antes de la modificación. En esta animación se muestra en funcionamiento
+Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-21.gif)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-2.png)
 
-#### Añadiendo un fichero
+Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
 
-Para meter un **fichero nuevo** en el repositorio, primero lo creamos en **local**. Desde el Atom nos vamos a la opción **File/New File**. Metemos cualquier texto, para probar. Por ejemplo: "Este es un fichero nuevo...." y lo guardamos dentro de la **carpeta P1** como **test2.txt**
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-3.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-22.png)
+Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos:
 
-El fichero nuevo nos aparece en **color Verde**. Esto es para indicar que se trata de un fichero que **NO ESTÁ en el repositorio**. Para subirlo hacemos lo mismo: Hacemos **doble click** en su nombre (en el panel de la derecha) y nos pasa a la zona inferior
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-16-log-4.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-23.png)
+No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
 
-Ahora añadimos un **comentario** y pinchamos en **commit to master** 
+### Un segundo commit
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-24.png)
+Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: READM.md de la práctica P0. Lo editamos y añadimos otra línea más líneas de texto:
 
-Ahora el fichero **test2.txt** aparece con el **mismo color** que el resto de ficheros del repositorio. Por último, pinchamos en **Push** para subirlo a Github. Nos conectamos a la web para comprobarlo:
+```
+***********************
+**  Mi segundo cambio....
+*************************
+```
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-25.png)
+Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
 
-¡Hemos añadido nuestro primer fichero! 🙂
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-1.gif)
 
-### Visualizando un fichero HTML
+Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
-Las **páginas web** están en **ficheros HTML**. Todavía no sabemos crearlos, pero en el directorio P1 hay uno de ejemplo, muy simple: index.html. Si desde el Atom pinchamos en este fichero, se nos abrirá. Los **elementos HTML** aparecerán **resaltados**
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-2.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-26.png)
+### Sincronizando los repositorios la primera vez
 
-Los ficheros HTML los podemos visualizar directamente desde el Atom. Para ello es necesario instalar la extensión **Atom-html-previw**. Para ello pichamos en **Edit/Preferences**
+En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTOR. Es decir, que ambos repositorios no están sincronizados
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-27.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-1.png)
 
-Pinchamos en la parte inferior donde pone **install** y en la caja de búsqueda escribimos "atom-html"
+La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-28.png)
+Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
-Buscamos la extensión llamada **atom-html-preview** y pinchamos en **Install**. Al cabo de unos segundos la tendremos instalada 
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-2.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-29.png)
+Nos indica que hay dos commits pendientes de subir (push). Antes de subirlos vamos a comprobar **a qué cuentas estamos conectados**. Como es la primera vez, no nos saldrá **ninguna**. Pinchamos en el **icono** que está encima del del ajuste, en la parte inferior izquierda:
 
-**Cerramos** la pestaña de **Settings** y le damos a la opción **Packages/Preview HTML/Enbable Preview**
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-3.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-30.png)
+Y efectivamente nos indica que no estamos conectado (You are not sign in into any accounts). Esta será la opción que comprobaremos para ver si la conexión está activada o no
 
-Nos aparecerá un **panel nuevo** en la derecha con la **página web** renderizada
+Ahora pinchamos en el **icono de sync**. Nos sale una advertencia diciendo que VSCode se quiere conectar a github
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-31.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-4.png)
 
-Otra forma de visualizar las páginas web es desde el **gestor de archivos**. Nos vamos a la carpeta P1 y hacemos doble click en el fichero **index.html**. Se nos abrirá directamente en el navegador
+Pulsamos en "Allow" para que se conecte. En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-32.gif)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-5.png)
 
-### Configurar el repositorio como página web
+Si todo va bien, nos aparecerá el mensaje de que el acceso se ha realizado con éxito:
 
-Las **páginas web** que hagamos queremos que sean públicas, y accesibles desde cualquier parte, como cualquier otra web. Para eso tenemos que meterlas en un **servidor web**. Github permite **configurar los repositorios** para se sean páginas webs, y que estén accesible
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-6.png)
 
-Para hacerlo vete a tu **repositorio de trabajo** en github y pincha en la opción de Settings que se encuentra en la derecha:
+Y además, el navegador desplegará una ventana como esta. Seleccioamos Visual estudio code y luego pinchamos en Open Link:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-33.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-7.png)
 
-Cambia la opción debajo de Source. Inicialmente está a **None**.  Selecciona **Master branch** y Pulsa **SAVE**
+Para finalizar la autenticación, desde VSCode nos aparece una nueva ventana. Pinchamos en la opción de Open
 
-Aparecerá el enlace de la página asociada a tu repositorio:
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-8.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-34.png)
+¡Y ya está configurado! A partir de ahora ya no nos pedirá que nos autentiquemos. La ventana de VSCode tendrá esta pinta:
 
-El enlace de este ejemplo es: https://obijuan.github.io/2019-2020-CSAAI-Practicas/
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-9.png)
 
-Para **visualizar la página web** añade al final **P1/index.htm**l. Obtendrás una dirección como esta, pero con tu nombre de usuario en vez de obijuan:  [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html)
+En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. Y por tanto nuestros cambios los hemos subido al repositorio
 
-Si pones ese **enlace en el navegador**, verás la **página web**:
+Si pinchamos en el **icono de acceso a la cuenta** vemos que ahora ya sí que aparece que estamos conectados:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-35.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-10.png)
 
-¡La página web está en el aire! ¡Cualquier puede acceder a ella! 🙂
+Aparecerá tu **nombre de usuario** y la web donde estás conectado (Github)
+
+Para comprobar que efectivamente los cambios se han subido a nuestro repositorio remoto nos vamos al navegador y vemos nuestro repo:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-11.png)
+
+Aparece el **comentario** del último commit. En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. Si pinchamos ahí veremos los comentarios de todos ellos:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-12.png)
+
+Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-13.png)
+
+¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
+
+### Sincronizando los repositorios
+
+Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
+
+ ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-01.gif)
+
+El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **Ctrl-S**. Así es como ha quedado nuestro proyecto:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-02.png)
+
+### Descartando cambios
+
+Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
+
+Añadimos otro cambio al fichero README.md 
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-03.png)
+
+Lo guardamos
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-04.png)
+
+Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-06.png)
+
+Hacemos click. Nos aparece un mensaje de confirmación
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-07.png)
+
+Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-08.png)
+
+
+### Añadiendo ficheros al proyecto
+
+El **proyecto** que estamos haciendo se llama **2020-2021-LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+
+Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
+
+#### Copiando archivos a nuestra carpeta de proyecto
+
+**Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-01.png)
+
+Al pinchar en **Open Containing Folder** se nos abre el navegador de archivos de nuestro sistema en el directorio que contiene a esa carpeta:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-02.png)
+
+Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de **P0**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-03.png)
+
+y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-04.gif)
+
+Nos vamos al VSCode y ahí podemos ver el **nuevo fichero**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-05.png)
+
+Aparece en **color verde**. Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. En su parte derecha vemos que tiene la **letra U** (Untracked). Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. Es decir, que no hay control de versiones
+
+Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-06.png)
+
+#### Añadiendo el fichero al repositorio (commit)
+
+Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-07.png)
+
+Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-20-adding-08.png)
+
+Ahora hacemos el **commit** como ya sabemos: Escribimos un comentario y pulsamos en commit (O le damos al Ctrl-Enter)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-09.png)
+
+Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como nos queda VSCode:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-10.png)
+
+Desde el navegador vemos que el fichero ya está subido al **repositorio remoto**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-11.png)
+
+#### Añadiendo un fichero de texto desde VSCode
+
+VSCode es un **editor de texto**, por lo que podemos crear ficheros fácilmente. Nos vamos al menú **File/New** y nos aparece una pestaña en la derecha, con el título de **Untitled-1**, donde podemos escribir. Introducimos un **texto** cualquiera
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-12.png)
+
+Lo guardamos en el fichero **prueba.txt**, desde el **menú File/Save** o pulsando el atajo **Ctrl-S**. Nos pedirá que introduzcamos el nombre del fichero: **prueba.txt**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-13.png)
+
+Pinchamos en **Save**. Nos aparece el nuevo fichero **prueba.txt** en verde, dentro de la carpeta P0:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-14.png)
+
+Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el **commit** y luego el **push** (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el **repositorio remoto**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-15.png)
+
+### Eliminando ficheros del repositorio
+
+La **eliminación** de ficheros del repositorio se trata exactametne igual que cuando se añaden o se modifican. **Una eliminación es un cambio**: un fichero que en la versión anterior estaba y que en la nueva NO. Como cualquier cambio, tendremos que aceptarlo, hacer el **commit** y luego el **push**
+
+Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. Hacemos **commit** y **push**. Partimos de este estado:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-01.png)
+
+El fichero **tmp.txt** lo borramos. Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-02.png)
+
+Si lo hemos hecho desde VSCode nos pide **confirmación** de que queremos **borrar el fichero**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-03.png)
+
+Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-04.png)
+
+Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparede una **D roja** a su derecha. Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-05.png)
+
+Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-06.png)
+
+Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-07.png)
 
 ## Actividades NO guiadas
 
