@@ -13,6 +13,7 @@
 * [Herramientas](#herramientas)  
   * [Instalando Git](#instalando-git)
   * [Configurando Git](#configurando-git)  
+  * [Instalando VSCode](#instalando-vscode)  
 * [Introducción a Github](#introducci%C3%B3n-a-github)  
   * [Un paseo por Github](#un-paseo-por-github)  
   * [Wikis](#wikis)
