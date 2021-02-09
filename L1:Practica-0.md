@@ -506,17 +506,24 @@ Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-04.png)
 
-## PENDIENTE!!!!
-
 ### Añadiendo ficheros al proyecto
 
-El **proyecto** que estamos haciendo se llama **2020-2021-LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+El **proyecto** que estamos haciendo se llama **2020-2021-CSAAI-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
 
 Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
 
 #### Copiando archivos a nuestra carpeta de proyecto
 
 **Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
+
+
+
+
+
+
+## PENDIENTE!!!!
+
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-01.png)
 
