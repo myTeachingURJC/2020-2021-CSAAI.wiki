@@ -591,33 +591,31 @@ La **eliminación** de ficheros del repositorio se trata exactametne igual que c
 
 Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. Hacemos **commit** y **push**. Partimos de este estado:
 
-## PENDIENTE!!!!
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 El fichero **tmp.txt** lo borramos. Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 Si lo hemos hecho desde VSCode nos pide **confirmación** de que queremos **borrar el fichero**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparede una **D roja** a su derecha. Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-21-remove-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-06-rm-01.png)
 
 ## Actividades NO guiadas
 
