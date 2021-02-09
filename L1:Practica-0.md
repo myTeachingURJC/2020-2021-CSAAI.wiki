@@ -25,9 +25,9 @@ En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones A
 
 ## Herramientas
 
-Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
+Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/image-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/herramientas-01.png)
 
 ## Actividades guiadas
 
