@@ -433,55 +433,57 @@ Ahora pinchamos en el **icono de sync**. Nos sale una advertencia diciendo que V
 
 Pulsamos en "Allow" para que se conecte. En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
 
-## PENDIENTE!!!!
-
-
-
-
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-5.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-04.png)
 
 Si todo va bien, nos aparecerá el mensaje de que el acceso se ha realizado con éxito:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-6.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-05-bis.png)
 
 Y además, el navegador desplegará una ventana como esta. Seleccioamos Visual estudio code y luego pinchamos en Open Link:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-7.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-06.png)
 
 Para finalizar la autenticación, desde VSCode nos aparece una nueva ventana. Pinchamos en la opción de Open
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/blob/main/L01/VScode-18-push1-8.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-07.png)
 
 ¡Y ya está configurado! A partir de ahora ya no nos pedirá que nos autentiquemos. La ventana de VSCode tendrá esta pinta:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-9.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-08.png)
 
 En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. Y por tanto nuestros cambios los hemos subido al repositorio
 
 Si pinchamos en el **icono de acceso a la cuenta** vemos que ahora ya sí que aparece que estamos conectados:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-10.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-09.png)
 
 Aparecerá tu **nombre de usuario** y la web donde estás conectado (Github)
 
 Para comprobar que efectivamente los cambios se han subido a nuestro repositorio remoto nos vamos al navegador y vemos nuestro repo:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-11.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-10.png)
 
 Aparece el **comentario** del último commit. En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. Si pinchamos ahí veremos los comentarios de todos ellos:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-12.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-11.png)
 
 Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-13.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-12.png)
 
 ¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
 
 ### Sincronizando los repositorios
 
 Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
+
+## PENDIENTE!!!!
+
+
+
+
+
+
 
  ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-01.gif)
 
