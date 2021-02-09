@@ -13,6 +13,7 @@
 * [Herramientas](#herramientas)  
 * [Introducción a Github](#introducci%C3%B3n-a-github)  
   * [Un paseo por Github](#un-paseo-por-github)  
+  * [Wikis](#wikis)
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
