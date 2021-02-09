@@ -48,7 +48,7 @@ Para familiarizarnos con Github, vamos a dar un paseo y a **cotillear** algunos 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
 
-En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
+Según el **tema** que tengas activado, lo verás con **fondo oscuro** (dark theme) o con **fondo claro** (Light theme). En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
 
 Vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al **impresora 3D**
 
