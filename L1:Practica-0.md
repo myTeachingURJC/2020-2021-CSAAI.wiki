@@ -24,6 +24,7 @@
   * [Paso 3: Creando el repositorio de trabajo](#paso-3-creando-el-repositorio-de-trabajo)  
 * [VSCode y Github](#vscode-y-github)  
   * [Clonando el repositorio](#clonando-el-repositorio)  
+  * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
