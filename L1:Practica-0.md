@@ -429,6 +429,47 @@ Si pones ese **enlace en el navegador**, verás la **página web**:
 
 ¡La página web está en el aire! ¡Cualquier puede acceder a ella! 🙂
 
+## Actividades NO guiadas
+
+Para manejar **VSCode** y **Github** con solturas necesitas "horas de vuelo". La única forma de interiorizar el **flujo de trabajo** y aprender a usar las herramientas es **practicando**. No hay otro secreto. Cuanto más practiques mejor. Además de los ejercicios de esta asignatura, te recomiendo que te crees **tus propios repositorios** para practicar. Haz tus propios proyectos y súbelos a github. Practica con ellos usando VSCode
+
+Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **2020-2021-LTAW-PRACTICAS**
+
+### Ejercicio 1
+
+* a) Crea los ficheros de texto **prueba1.txt**, **prueba2.txt**, **prueba3.txt** y **prueba4.txt** desde el VSCode. Mete en cada uno de ellos un texto cualquiera, de la longitud que quieras
+
+* b) Haz un único commit añadiendo estos 4 ficheros
+
+* c) Sincroniza el repositorio  y comprueba que los 4 ficheros se han subido, y que efectivamente todos forman parte de un único commit
+
+### Ejercicio 2
+
+Sube estas dos imágenes al repositorio, cada una con su propio commit:
+
+* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
+
+### Ejercicio 3
+
+* a) Elimina el fichero prueba4.txt del repositorio, que añadiste en el ejercicio 1
+* b) **Mover un fichero** de una carpeta a otra implica dos operaciones: una de **eliminación** y otra de **añadir un fichero nuevo**. Mueve los ficheros **prueba1.txt**, **prueba2.txt** y **prueba3.txt** a la **carpeta Prueba **que deberás crear dentro de P0
+  * Consejo: Crea primero el directorio Prueba (Los directorios sueltos, sin ficheros dentro, no son elementos que se puedan subir al repositorio). Mueve los ficheos al nuevo directorio, desde el navegador de archivos. Acepta los cambios en VSCode, haz el commit y luego el push
+
+### Ejercicio 4
+
+* a) Añade en el fichero README.md de la carpeta P0 la siguiente línea al final:
+
+```
+![](Ejercicio2-img1.gif)
+``` 
+(El nombre del fichero debe ser el mismo que el del ejercicio 2)
+
+* b) Haz el commit y súbelo al repositorio
+
+* c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
+
+
 ## Ejercicios
 
 Como **ejercicios** para practicar haz lo siguiente:
@@ -436,6 +477,24 @@ Como **ejercicios** para practicar haz lo siguiente:
 1. **Modifica** el texto de la mini-página web por otro. **Visualiza** la página en local para comprobar que ha cambiado
 2. **Súbe el nuevo fichero index.html** al repositorio. **Comprueba** que la Web se ha modificado (A veces github tarda unos minutos en actualizar la web)
 
+## Resumen de tareas a realizar
+
+- [ ] Instalar **Git**
+- [ ] Instalar **VSCode**
+- [ ] Crearte **cuenta** en Github
+- [ ] Enviar por la entrega de **Aula virtual** la URL de tu **usuario de github** (Ej. https://github.com/Obijuan )
+- [ ] Crearte el repositorio **2020-2021-CSAI-Practicas** (A partir de [este repositorio plantilla](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas) )
+- [ ] Hacer las actividades guiadas de la sesión, para aprender
+- [ ] Hacer las actividades NO guiadas (Ejercicios) para practicar
+
+## Conclusiones
+
+Tras esta sesión deberías **saber hacer** lo siguiente desde **VSCode** en tu ordenador:
+
+* Añadir ficheros a tu repositorio de prácticas
+* Eliminar ficheros del repo
+* Mover ficheros entre carpetas del repo
+* Modificar ficheros y subir las modificacionese al repo
 
 # Autor
 
