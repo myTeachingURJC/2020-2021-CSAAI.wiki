@@ -60,21 +60,6 @@ Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urj
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-03.png)
 
-TODO
-#### Nuestra cuenta en github
-
-* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
-
-Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
-
-#### Viendo repositorios
-
-
-
-
-
-
-
 Vemos que hay **3 ficheros** y **3 carpetas**. Muchos de los ficheros son visibles pinchando directamente en ellos. Por ejemplo, vamos a ver el fichero [Logo_URJC.png](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/Logo_URJC.png)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-04.png)
@@ -99,7 +84,7 @@ En esta **animación** vemos un **resumen** de este paseo por el repositorio
 
 #### Wikis
 
-Junto a cada **repositorio**, de manera **opcional**, se puede crear una wiki para añadir documentación, y hacer que la información sea más fácil de mostrar a los usuarios. Así, en el repositorio 3D-parts que vimos estamos viendo, tengo puesto un pequeño **índice** con algunas de las **piezas 3D**
+Junto a cada **repositorio**, de manera **opcional**, se puede crear una **wiki** para añadir **documentación**, y hacer que la información sea más fácil de mostrar a los usuarios. Así, en el repositorio 3D-parts estamos viendo, tengo puesto un pequeño **índice** con algunas de las **piezas 3D**
 
 Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
@@ -118,6 +103,18 @@ Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), acc
 En esta **animación** damos un **paseo** por la wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
+
+TODO
+#### Nuestra cuenta en github
+
+* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
+
+Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
+
+#### Viendo repositorios
+
+
+
 
 ### Descargando un repo completo
 
