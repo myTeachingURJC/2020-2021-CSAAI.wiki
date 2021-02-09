@@ -21,6 +21,7 @@
 * [Empezamos con Github](#empezamos-con-github)  
   * [Paso 1: Crea tu cuenta de Github](#paso-1-crea-tu-cuenta-de-github)  
   * [Paso 2: Envíame tu página principal de Github](#paso-2-env%C3%ADame-tu-p%C3%A1gina-principal-de-github)  
+  * [Paso 3: Creando el repositorio de trabajo](#paso-3-creando-el-repositorio-de-trabajo)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
