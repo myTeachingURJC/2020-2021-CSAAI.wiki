@@ -217,6 +217,20 @@ En esta asignatura las prácticas las iréis haciendo en un **repositorio de Git
 
 Empieza creándote una cuenta en [Github](https://github.com/). Puedes utilizar el **nick** que quieras, y asóciala a la **dirección de correo** que usaste para la **configuración de git**
 
+Una vez creada busca tu **página principal de github**, que tendrá una pinta como esta:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-usuario-a-fernandezp.png)
+
+Esta es la página de **Alejandro Fernández Pérez*: [https://github.com/a-fernandezp-2016](https://github.com/a-fernandezp-2016), compañero vuestro de clase de este curso 2020-2021
+
+### Paso 2: Envíame tu página principal de Github
+
+Deberás enviarme la dirección de tu página principal de Github. En el caso de Alejandro, esta dirección es: https://github.com/a-fernandezp-2016
+
+He abierto una tarea en Aula virtual para que hagáis el envío. Ve a la parte de Evaluación y ahí pincha en la tarea **Usuario Github**
+
+Este envío es **importante** para que quede **vinculado** tu usuario de **Aula virtual** con el de **Github**. Tu usuario de Github lo usaré para evaluar tus prácticas
+
 ## PENDIENTE!!!!
 ### Creando el repositorio de trabajo
 
