@@ -302,19 +302,21 @@ Pulsa en la opción que dice "**Select Repository Location**"
 
 Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
 
-## PENDIENTE!!!!
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-08.png)
 
 ¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas. En la parte de la derecha sigue la ventana de bienvenida (Welcome). La cerramos. Así es como debería quedar ahora **tu ventana de VSCode**:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-14-github-project-ready.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-clone-09.png)
 
 ### Haciendo una modificación
 
 Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
 
 Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
+
+
+## PENDIENTE!!!!
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit.png)
 
