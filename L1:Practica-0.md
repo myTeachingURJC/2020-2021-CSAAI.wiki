@@ -336,7 +336,7 @@ Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que
 
 Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-04.png)
 
 ### Guardando el cambio en el repositorio local (commit)
 
