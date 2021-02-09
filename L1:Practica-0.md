@@ -315,15 +315,11 @@ Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está
 
 Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
 
-
-## PENDIENTE!!!!
-
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-01.png)
 
 Ahora escribimos una línea de texto, por ejemplo "Probando el VSCode..."
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-2.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-02.png)
 
 Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
 
@@ -331,7 +327,7 @@ En la parte izquierda del texto que hemos introducido nos aparecen una **línea 
 
 Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). Al hacerlo vemos los siguientes cambios:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-3.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-03.png)
 
 La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. Las hemos añadido (igual que antes). Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
 
@@ -339,13 +335,19 @@ Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que
 
 Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-4.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-change-03.png)
 
 ### Guardando el cambio en el repositorio local (commit)
 
 Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en el repositorio local, para que la nueva versión contenga lo que hemos añadido. Esto se hace **en dos fases**:
 
 * En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
+
+
+## PENDIENTE!!!!
+
+
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-15-commit-5.png)
 
