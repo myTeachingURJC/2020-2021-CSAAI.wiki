@@ -5,7 +5,11 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 11 de Febrero de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Puesta en marcha del repositorio de Github
+  * Instalación de VSCode
+  * Toma de contacto con VSCode
+  * Manejar github desde VSCode
+  * ¡Practicar!
 
 ## Contenido
 
