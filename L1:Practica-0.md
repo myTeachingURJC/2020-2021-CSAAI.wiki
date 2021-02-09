@@ -660,14 +660,6 @@ Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
 * c) Entra en tu repositorio remoto de github con el navegador, y ve hasta la carpeta P0. Observa lo que ha ocurrido...
 
-
-## Ejercicios
-
-Como **ejercicios** para practicar haz lo siguiente:
-
-1. **Modifica** el texto de la mini-página web por otro. **Visualiza** la página en local para comprobar que ha cambiado
-2. **Súbe el nuevo fichero index.html** al repositorio. **Comprueba** que la Web se ha modificado (A veces github tarda unos minutos en actualizar la web)
-
 ## Resumen de tareas a realizar
 
 - [ ] Instalar **Git**
