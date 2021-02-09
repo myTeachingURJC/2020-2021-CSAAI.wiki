@@ -210,13 +210,18 @@ Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los f
 
 ## ¡Empezamos con Github!
 
+En esta asignatura las prácticas las iréis haciendo en un **repositorio de Github**. En el repositorio de cada uno **quedará constancia** del trabajo realizado y cómo las prácticas se han ido haciendo. Esto me permitirá **auditar** vuestro trabajo y **haceros un seguimiento**
 
+### Paso 1: Crea tu cuenta de Github
 
+Empieza creándote una cuenta en [Github](https://github.com/). Puedes utilizar el **nick** que quieras, y asóciala a la **dirección de correo** que usaste para la **configuración de git**
+
+## PENDIENTE!!!!
 ### Creando el repositorio de trabajo
 
 En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
 
-El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas). Pincha en el enlace para entrar. Esto es lo que aparecerá:
+El repositorio es este: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Pincha en el enlace para entrar. Esto es lo que aparecerá:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
 
@@ -237,7 +242,7 @@ En esta **animnación** se resume el proceso:
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
 
 
-#### PENDIENTE!!!!
+
 
 TODO
 #### Nuestra cuenta en github
