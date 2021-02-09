@@ -46,7 +46,7 @@ En esta asignatura nos centramos en el uso de **Github**
 
 Para familiarizarnos con Github, vamos a dar un paseo y a **cotillear** algunos proyectos. Todos los usuarios de github tenemos una **página principal** donde está reflejada nuestra **actividad**. Yo soy el usuario **Obijuan**, y esta es mi **página en Github**: [https://github.com/obijuan](https://github.com/obijuan)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
 
 TODO
 #### Nuestra cuenta en github
