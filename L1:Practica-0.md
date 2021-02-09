@@ -236,36 +236,27 @@ Este envío es **importante** para que quede **vinculado** tu usuario de **Aula 
 
 En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
 
-El repositorio es este: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Pincha en el enlace para entrar. Esto es lo que aparecerá:
+En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [2020-2021-CSAAI-Practicas](https://github.com/myTeachingURJC/2020-2021-CSAAI-Practicas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-1.png)
 
 Están las **carpetas** correspondienes a las **prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
-## PENDIENTE!!!!
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-2.png)
 
+Como nombre del repositorio usa el **mismo** de la plantilla: **2020-2021-CSAAI** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
 
+En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
-
-
-
-Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-13.png)
-
-Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuestra **página principal de github**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-14.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-01-repo-trabajo-3.png)
 
 ¡Ya tenemos nuestro repo listo para trabajar!
 
-En esta **animnación** se resume el proceso:
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
+Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
 
 
-
+## PENDIENTE!!!!
 
 ### Atom y Github
 
