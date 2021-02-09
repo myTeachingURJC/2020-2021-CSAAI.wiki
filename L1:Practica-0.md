@@ -105,18 +105,6 @@ En esta **animación** damos un **paseo** por la wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 
-TODO
-#### Nuestra cuenta en github
-
-* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
-
-Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
-
-#### Viendo repositorios
-
-
-
-
 ### Descargando un repo completo
 
 Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
@@ -142,6 +130,20 @@ En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todo
 Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
+
+TODO
+#### Nuestra cuenta en github
+
+* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
+
+Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
+
+#### PENDIENTE!!!!
+
+
+
+
+
 
 ### Creando el repositorio de trabajo
 
