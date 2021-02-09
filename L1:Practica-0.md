@@ -54,6 +54,12 @@ Vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
 
+Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
+
+Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urjc-logo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-03.png)
+
 TODO
 #### Nuestra cuenta en github
 
@@ -65,11 +71,9 @@ Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** don
 
 
 
-Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
 
-Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urjc-logo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-03.png)
+
 
 Vemos que hay **3 ficheros** y **3 carpetas**. Muchos de los ficheros son visibles pinchando directamente en ellos. Por ejemplo, vamos a ver el fichero [Logo_URJC.png](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/Logo_URJC.png)
 
