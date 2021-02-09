@@ -32,6 +32,7 @@
   * [Sincronizando los repositorios](#sincronizando-los-repositorios)  
   * [Descartando cambios](#descartando-cambios)  
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
+    * [Copiando archivos a nuesra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
