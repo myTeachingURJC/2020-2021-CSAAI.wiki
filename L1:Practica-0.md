@@ -48,6 +48,12 @@ Para familiarizarnos con Github, vamos a dar un paseo y a **cotillear** algunos 
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
 
+En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
+
+Vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al **impresora 3D**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
+
 TODO
 #### Nuestra cuenta en github
 
@@ -55,17 +61,9 @@ TODO
 
 Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
 
-* **Enlace**: https://github.com/obijuan
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-01.png)
-
-En la parte superior, hay una pestaña que pone repositorios. Ahí es donde aparecerán todos los **repositorios**, pero en la página índice que se muestra por defecto aparecen los **repositorios más populares**
-
 #### Viendo repositorios
 
-Para familiarizarnos un poco, vamos a pinchar en el repositorio que pone [3D-parts](https://github.com/Obijuan/3D-parts). Ese es el que uso para subir los diseños que hago en 3D para imprimirlos con al impresora 3D
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-02.gif)
 
 Los diseños están metidos cada uno en su **carpeta**. Los repositorios los podemos organizar **como queramos**, con todos los directorios que queramos. En la parte inferior se ven **imágenes** y **texto**. Se corresponden con el contenido del fichero **README.md**, que opcionalmente podemos colocar en cada repositorio o carpeta  
 
