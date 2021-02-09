@@ -489,15 +489,9 @@ El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **
 
 Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
-Añadimos otro cambio al fichero README.md 
+Añadimos otro cambio al fichero README.md y lo guardamos
 
 ## PENDIENTE!!!!
-
-
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-03.png)
-
-Lo guardamos
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-19-push2-04.png)
 
