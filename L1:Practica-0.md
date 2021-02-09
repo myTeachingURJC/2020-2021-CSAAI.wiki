@@ -485,14 +485,37 @@ El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-03-sync-15.png)
 
-
-
-
 ### Descartando cambios
 
 Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
-Añadimos otro cambio al fichero README.md y lo guardamos
+Añadimos otro cambio al fichero README.md  y lo guardamos
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-01.png)
+
+Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-02.png)
+
+Hacemos click. Nos aparece un mensaje de confirmación
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-03.png)
+
+Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-04-discard-04.png)
+
+## PENDIENTE!!!!
+
+### Añadiendo ficheros al proyecto
+
+El **proyecto** que estamos haciendo se llama **2020-2021-LTAW-Practicas**, que es el nombre que tiene el **repositorio en github**. Un proyecto es **una carpeta** almacenada en nuestro disco duro que tiene en su interior **ficheros** y **otras carpetas**
+
+Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde el propio VSCode o bien **copiarlos** desde otra carpeta de nuestro ordenador. Después hay que realizar un **commit**
+
+#### Copiando archivos a nuestra carpeta de proyecto
+
+**Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-01.png)
 
@@ -521,9 +544,6 @@ Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el ficher
 #### Añadiendo el fichero al repositorio (commit)
 
 Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
-
-## PENDIENTE!!!!
-
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-20-adding-07.png)
 
