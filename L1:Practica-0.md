@@ -14,6 +14,7 @@
 * [Introducción a Github](#introducci%C3%B3n-a-github)  
   * [Un paseo por Github](#un-paseo-por-github)  
   * [Wikis](#wikis)
+  * [Descargando un repo completo](#descargando-un-repo-completo)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
@@ -109,7 +110,7 @@ En esta **animación** damos un **paseo** por la wiki
 
 Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
 
-Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload""
+Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-15.png)
 
