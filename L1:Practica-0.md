@@ -77,6 +77,35 @@ $ git config --global user.email TU_MAIL
 
 Tras la configuración **vuelve a ejecutar** ```git config --global -l``` para confirmar que ahora ya sí que está todo OK
 
+### Instalando VSCode
+
+El **entorno de desarrollo** que vamos a usar en las prácticas es [VSCode](https://code.visualstudio.com/). Para hacer las prácticas valdría cualquiera, pero uno de los objetivos de las prácticas será que aprendáis a usar este entorno
+
+Se trata de un entorno que es **software libre** y **Multiplataforma**. Esto os permitirá usarlo con cualquier sistema operativo (Linux, Max, Windows) y para cualquier proyecto en cualquier empresa, ya que no necesitaréis ni pedir permiso ni adquirir licencias para usarlo.
+
+Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por eso es importante que lo conozcáis y lo sepáis manejar
+
+* Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-01.png)
+
+* **Descárgate** el Ejecutable para tu plataforma
+* **Instala** el entorno
+
+Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+
+* **Arranca VScode**. Te aparecerá una pantalla similar a esta:
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-03-start.png)
+
+Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
+
+![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-04-about.png)
+
+La versión que se nos ha instalado es la **1.53**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+
 
 ## Introducción a Github
 
