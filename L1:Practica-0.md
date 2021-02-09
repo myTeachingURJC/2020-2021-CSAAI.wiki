@@ -402,18 +402,20 @@ Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: RE
 
 Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
 
-## PENDIENTE!!!!
-
-
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-1.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-10.gif)
 
 Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-17-commit2-2.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L01/github-02-commit-11.png)
 
 ### Sincronizando los repositorios la primera vez
 
 En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTOR. Es decir, que ambos repositorios no están sincronizados
+
+
+## PENDIENTE!!!!
+
+
 
 ![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-18-push1-1.png)
 
