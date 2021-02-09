@@ -33,6 +33,7 @@
   * [Descartando cambios](#descartando-cambios)  
   * [Añadiendo ficheros al proyecto](#a%C3%B1adiendo-ficheros-al-proyecto)  
     * [Copiando archivos a nuesra carpeta de proyecto](#copiando-archivos-a-nuestra-carpeta-de-proyecto)  
+    * [Añadiendo el fichero al repositorio](#a%C3%B1adiendo-el-fichero-al-repositorio-commit)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
