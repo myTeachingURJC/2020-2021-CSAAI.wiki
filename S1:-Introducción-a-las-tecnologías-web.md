@@ -26,7 +26,7 @@
   * [Estructura del documento Hola mundo](#estructura-del-documento-hola-mundo)  
 * [VSCode y HTML](#vscode-y-html)  
   * [Extensión HTML-preview](#extensi%C3%B3n-html-preview)  
-  * [Escribiendo el Hola-mundo desde cero](#escribiendo-el-hola_mundohtml-desde-cero)  
+  * [Escribiendo el Hola-mundo desde cero](#escribiendo-el-hola_mundo-desde-cero)  
 * [Tutoriales del W3C-school](#tutoriales-del-w3c-school)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
@@ -204,7 +204,7 @@ Para **previsualizar** los **ficheros HTML** fácilmente instalaremos la extensi
 
 ¡Listos! NO hay que hacer nada más
 
-### Escribiendo el hola_mundo.html desde cero
+### Escribiendo el hola_mundo desde cero
 
 
 
