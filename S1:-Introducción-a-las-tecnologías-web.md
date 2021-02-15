@@ -210,6 +210,12 @@ Vamos a escribir el fichero **hola_mundo.html** desde el VSCode. Lo guardaremos 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-02.png)
 
+Lo empezamos a escribir pero... ¡NO LO ESCRIBEREMOS CARACTER A CARÁCTERS! Vamos a usar la **ayuda** que nos da VSCode. La primera línea es la siguiente:
+
+```html5
+<!DOCTYPE html>
+```
+
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 
 * Abrir el hola mundo en el editor Atom
