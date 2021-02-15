@@ -73,11 +73,11 @@ En los servidores hay un fichero especial, **index.html**, que contiene la pági
 
 El **formato** general de las URLs es
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-03.png)
 
 ### Funcionamiento
 
-Ejemplo de funcionamiento (Simulación en la pizarra). Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D)
+Ejemplo de funcionamiento:. Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D)
 
 ¿Qué es lo que ocurre desde que se introduce la URL en el navegador?
 
