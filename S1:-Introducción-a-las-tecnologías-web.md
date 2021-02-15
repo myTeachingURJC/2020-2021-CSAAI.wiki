@@ -53,8 +53,11 @@ Algunos **hitos importante** que han llevado a la web actual
 * **2000**: [Burbuja .com](https://es.wikipedia.org/wiki/Burbuja_puntocom). Entra en escena [Google](https://es.wikipedia.org/wiki/Google)
 * **2004**: Firefox, Facebook, Arduino
 * **2005**: Youtube
+* **2006**: Twitter
 * **2008**: Github
+* **2010**: Instagram
 * **2015**: FPGAs Libres (Opinión personal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
+* **2018**: TikTok
 
 ## La Web
 
