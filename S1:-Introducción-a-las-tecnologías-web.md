@@ -88,20 +88,20 @@ Las **Fases** son:
 * **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **GET** del protocolo **HTTP**
 * **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-04.png)
 
 * **Fase 5**: El navegador abre el fichero index.html y lo analiza. Muestra al usuario su contenido
 * **Fase 6**: El navegador detecta que hay una imagen (A). Pide al servidor el fichero con esa imagen
 * **Fase 7**: El servidor devuelve la imagen A y se almacena en el cliente
 * **Fase 8**: El navegador muestra la imagen
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-05.png)
 
 Se repite el proceso con la **imagen B**. Al analizar el index.html, el navigador ha detectado que se está usando otra imagen (B). Se **solicita** al servidor, se **almacena** en la máquina cliente y se muestra en **pantalla**. Por último, en el index.html hay un **enlace** a otro documento html (C), que tiene una imagen (D). Ese documento es un enlace, por lo que **NO** se solicita el documento al servidor (ni la imagen de la que depende)
 
 Así quedaría después de haberse **completado** el acceso a la página
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-06.png)
 
 Es importante ver que los documentos C y D **NO se han descargado** en el cliente. Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
 
@@ -181,13 +181,13 @@ El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos e
 
 El código html, al ser estructurado, lo procesa el navegador (o cualquier otro programa) y crea un **árbol** en memoria, para representarlo
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-07.png)
 
 Al ser ahora una **estructura de datos**, nuestros programas lo pueden **recorrer** para extrar la información, o para añadir elementos nuevos
 
 Otra forma de representarlo es la siguiente, en la que se muestras los diferentes **ámbitos**. Así, la cadena "Capítulo 1" está en el **ámbito H1**, que está dentro del **ámbito BODY** que a su vez está dentro del **ámbito HTML**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-08.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-08.png)
 
 ### Demostración
 
