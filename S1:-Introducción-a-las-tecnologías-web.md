@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/Portada/Portada.png)
 
 # Sesión 1: Introducción a las tecnologías web
 
