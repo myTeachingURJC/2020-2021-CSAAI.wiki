@@ -130,6 +130,8 @@ Es importante ver que los documentos C y D **NO se han descargado** en el client
 
 Las veremos en esta asignatura
 
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-2020-CSAAI/master/L01/image-01.png)
+
 * **HTML**: Contenido. Define la Estructura
 * **CSS**: Estilo del contenido (tipo de letra, colores...)
 * **Javascript**: Acciones
