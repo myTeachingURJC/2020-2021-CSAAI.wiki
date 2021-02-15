@@ -206,7 +206,9 @@ Para **previsualizar** los **ficheros HTML** fácilmente instalaremos la extensi
 
 ### Escribiendo el hola_mundo desde cero
 
+Vamos a escribir el fichero **hola_mundo.html** desde el VSCode. Lo guardaremos en el **repositorio de las prácticas** (2020-2021-CSAAI-PRACTICAS), en la **carpeta P1/S1** (eL S1 es porque es un ejemplo que estamos haciendo en la sesión 1 de teoría)
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-02.png)
 
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 
