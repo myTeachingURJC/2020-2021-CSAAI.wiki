@@ -189,7 +189,7 @@ Otra forma de representarlo es la siguiente, en la que se muestras los diferente
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-08.png)
 
-### Demostración
+## VSCode y HTML
 
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 
