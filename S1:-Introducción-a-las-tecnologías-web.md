@@ -233,7 +233,9 @@ Los **comentarios** también se pueden introducir muy rápidamente **seleccionan
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-05.gif)
 
+Ahora escribimos la **etiqueta de apertura** `<html>`. Simplemente escribimos `ht` y le damos al **TAB** (o enter) y luego al **Enter**. Nos aparece la **etiqueta de cierre**: `</html>` 
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-06.gif)
 
 TODO
 
