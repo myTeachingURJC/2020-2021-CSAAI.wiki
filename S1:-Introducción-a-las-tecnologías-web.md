@@ -32,7 +32,7 @@
 
 Partimos del siguiente **escenario**. Tenemos un teléfono móvil (u otro dispositivo) y accedemos a la web de la [wikipedia](https://es.wikipedia.org/wiki/Wikipedia:Portada). En pocos segundos vemos en nuestra pantalla su página principal. ¿Qué es todo lo que ha pasado para que eso sea posible?
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/figura-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-01.png)
 
 En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capas** o **niveles**. En cada uno de ellos se resuelve un problema concreto
 
