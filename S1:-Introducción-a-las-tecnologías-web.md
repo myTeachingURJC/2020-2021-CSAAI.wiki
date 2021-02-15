@@ -25,6 +25,7 @@
   * [Documento HTML hola mundo](#documento-html-hola-mundo)
   * [Estructura del documento Hola mundo](#estructura-del-documento-hola-mundo)  
 * [VSCode y HTML](#vscode-y-html)  
+  * [Extensión HTML-preview](#extensi%C3%B3n-html-preview)  
 * [Tutoriales del W3C-school](#tutoriales-del-w3c-school)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
