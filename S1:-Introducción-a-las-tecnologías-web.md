@@ -212,7 +212,7 @@ Vamos a escribir el fichero **hola_mundo.html** desde el VSCode. Lo guardaremos 
 
 Lo empezamos a escribir pero... ¡NO LO ESCRIBEREMOS CARACTER A CARÁCTERS! Vamos a usar la **ayuda** que nos da VSCode. La primera línea es la siguiente:
 
-```html5
+```html
 <!DOCTYPE html>
 ```
 
