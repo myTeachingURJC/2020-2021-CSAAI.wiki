@@ -192,6 +192,20 @@ Otra forma de representarlo es la siguiente, en la que se muestras los diferente
 
 ## VSCode y HTML
 
+El **Visual Studio Code** permite trabajar directamente con **ficheros HTML**: realiza el **resaltado de sintáxis** y el **autocompletado**. 
+
+### Extensión HTML preview
+
+Para **previsualizar** los **ficheros HTML** fácilmente instalaremos la extensión **HTML preview**. En este **gif animado** se muestra el proceso
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-01.gif)
+
+¡Listos! NO hay que hacer nada más
+
+### Escribiendo el hola_mundo.html desde cero
+
+
+
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 
 * Abrir el hola mundo en el editor Atom
