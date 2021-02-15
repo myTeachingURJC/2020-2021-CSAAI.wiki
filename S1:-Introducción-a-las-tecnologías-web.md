@@ -140,7 +140,7 @@ Las veremos en esta asignatura
 
 Se verán en la asignatura: Laboratorio de Tecnologías WEB (LTAW)
 
-* Node .js
+* Node.js
 * Python, Django, Flask
 * Ruby
 * Servlets
