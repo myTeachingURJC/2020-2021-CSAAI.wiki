@@ -215,6 +215,9 @@ Lo empezamos a escribir pero... ¡NO LO ESCRIBEREMOS CARACTER A CARÁCTERS! Vamo
 ```html
 <!DOCTYPE html>
 ```
+Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles **etiquetas**. Vemos que la nuestra (!DOCTYPE) está la primera. Pulsamos en el **TAB** (o en Enter) y nos aparece la **etiqueta completa**. Pulsamos **Enter** para pasar a la siguiente línea
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-03.gif)
 
 En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
 
