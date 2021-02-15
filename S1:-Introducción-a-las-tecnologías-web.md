@@ -23,6 +23,7 @@
 * [Tecnologías en el lado del servidor](#tecnolog%C3%ADas-en-el-lado-del-servidor)
 * [Introducción a HTML](#introducci%C3%B3n-a-html)
   * [Documento HTML hola mundo](#documento-html-hola-mundo)
+* [VSCode y HTML](#vscode-y-html)  
 * [Tutoriales del W3C-school](#tutoriales-del-w3c-school)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
