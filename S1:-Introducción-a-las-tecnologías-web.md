@@ -219,7 +219,23 @@ Escribimos el carácter `<`. Al hacerlo se **despliega un menú** con posibles *
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-03.gif)
 
-En el laboratorio lo haréis vosotros, pero aquí os lo enseño en mi ordenador
+La siguiente línea es un **comentario**. No hace falta ponerlo, pero lo vamos a insertar para practicar:
+
+```html
+<!-- Esto es un comentario -->
+```
+
+Tecleamos los **4 primeros caracteres** de apertura del comentario: `<!--` y automáticamente nos aparece la parte final. Escribimos el comentario
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-04.gif)
+
+Los **comentarios** también se pueden introducir muy rápidamente **seleccionando el texto a comentar** y pulsando las teclas `Ctrl + /`
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-05.gif)
+
+
+
+TODO
 
 * Abrir el hola mundo en el editor Atom
 * Mostrar el documento en la previsualización del Atom
