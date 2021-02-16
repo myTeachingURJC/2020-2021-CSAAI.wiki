@@ -7,32 +7,33 @@
 [S0: Presentación](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S0)  
 [S1: Introducción a las tecnologías web](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web)  
 
-## Práctica 0: Herramientas
+## Prácticas
+### Práctica 0: Herramientas
 
 [L1: VSCode y Github](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L1:Practica-0)
 
-## Práctica 1: CV
+### Práctica 1: CV
 
 L2: Github pages
 L3: HTML
 L4: CSS
 
 
-## Práctica 2: Calculadora
+### Práctica 2: Calculadora
 
 L5  
 L6  
 
-## Práctica 3: Videojuego retro
+### Práctica 3: Videojuego retro
 
 L8  
 L9  
 
-## Práctica 4: Procesado de imagen
+### Práctica 4: Procesado de imagen
 
 L10  
 
-## Práctica 5: Vídeo
+### Práctica 5: Vídeo
 
 L11  
 L12  
