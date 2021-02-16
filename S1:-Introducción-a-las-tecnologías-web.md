@@ -66,7 +66,7 @@ Algunos **hitos importante** que han llevado a la web actual
 * **2006**: Twitter
 * **2007**: Git
 * **2008**: Github
-* **2010**: Instagram
+* **2010**: Instagram, RISC-V (Procesador abierto)
 * **2011**: Gitlab
 * **2015**: FPGAs Libres (Opinión personal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
 * **2018**: TikTok
