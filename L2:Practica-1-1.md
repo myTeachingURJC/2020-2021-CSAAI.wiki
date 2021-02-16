@@ -36,7 +36,7 @@ En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/
 
 Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
 
-La página deberá contener, al menos, los siguientes elmeentos:
+La página **deberá contener**, al menos, los siguientes elmeentos:
 
 * Contenedores genéricos (div)
 * Una imagen
