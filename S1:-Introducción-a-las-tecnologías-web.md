@@ -237,7 +237,7 @@ Tecleamos los **4 primeros caracteres** de apertura del comentario: `<!--` y aut
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-04.gif)
 
-Los **comentarios** también se pueden introducir muy rápidamente **seleccionando el texto a comentar** y pulsando las teclas `Ctrl + /`
+Los **comentarios** también se pueden introducir muy rápidamente **seleccionando el texto a comentar** y pulsando las teclas `Ctrl + /` (**NOTA**: En Windows el atajo es **Alt+Shitf+A**)
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-05.gif)
 
