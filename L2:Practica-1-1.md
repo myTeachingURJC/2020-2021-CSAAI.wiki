@@ -13,6 +13,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Enunciado de la práctica 1 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-1-especificaciones)  
+* [Github Pages](#github-pages)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
