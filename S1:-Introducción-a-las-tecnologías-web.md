@@ -177,7 +177,6 @@ El **HTML** es un **lenguaje de marcado** que nos permite generar **documentos e
     <p>En un lugar de la URJC...</p>
   </body>
 </html>
-
 ```
 
 ### Estructura del documento hola mundo
@@ -254,10 +253,26 @@ Para la etiqueta `<title>` escribimos `t`+ **TAB**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-09.gif)
 
+Introducimos la etiqueta `<body>` con `bo` + **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-10.gif)
+
+Y por último las dos etiquetas que nos falta: `<h1>` con `h1` + **TAB** y `<p>` con `p` + **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-11.gif)
+
+Lo **guardamos**. Este es el aspecto que tiene nuestro documento:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-12.png)
+
+**Súbelo** a tu repositorio
+
+### Previsualizando el Hola mundo desde VSCode
+
+
 
 TODO
 
-* Abrir el hola mundo en el editor Atom
 * Mostrar el documento en la previsualización del Atom
 * Mostrar el documento en el Navegador
 * Modificar el documento
