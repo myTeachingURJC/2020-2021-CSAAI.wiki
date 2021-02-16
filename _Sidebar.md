@@ -20,22 +20,22 @@ L4: CSS
 
 ## Práctica 2: Calculadora
 
-L5
-L6
+L5  
+L6  
 
 ## Práctica 3: Videojuego retro
 
-L8
-L9
+L8  
+L9  
 
 ## Práctica 4: Procesado de imagen
 
-L10
+L10  
 
 ## Práctica 5: Vídeo
 
-L11
-L12
+L11  
+L12  
 
 
 
