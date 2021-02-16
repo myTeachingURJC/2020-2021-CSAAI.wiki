@@ -25,7 +25,9 @@
 
 ## Introducción
 
-Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: Tu **Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales
+Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales. Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje público** o de **ficción**
+
+
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
