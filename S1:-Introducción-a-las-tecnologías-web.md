@@ -292,12 +292,42 @@ Fíjate en la URL de la parte superior. Comienza por **file://**. Este esquema i
 
 ### Modificando el documento
 
+si tenemos la **previsualización abierta**, se nos irán **mostrando los cambios** en la parte derecha según los vayamos haciendo. Para probarlo añadiremos un **párrafo nuevo**:
 
+```html
+<p>Añadiendo un párrafo nuevo</p>
+```
+Para verlo desde el **navegador**, si ya tenemos abierta la página sólo hay que **guardar el fichero html** desde VSCode y darle al **botón de recargar** en el navegador
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-17.gif)
 
-* Modificar el documento
-* Mostrar el auto-completado
+Este el nuevo código html modificado:
+
+```html
+<!DOCTYPE html>
+<!-- Esto es un comentario -->
+
+<!-- Esto es
+otro comentario
+pero en varias
+líneas  -->
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Ejemplo HTML</title>
+    </head>
+    <body>
+        <h1>Capítulo 1</h1>
+        <p>En un lugar de la URJC...</p>
+        <p>Añadiendo un párrafo nuevo</p>
+    </body>
+</html>
+```
+
+Y así se ve en el navegador:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-18.png)
 
 ### Tutoriales del W3C-School
 
