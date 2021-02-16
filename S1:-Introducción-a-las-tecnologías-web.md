@@ -29,6 +29,7 @@
   * [Escribiendo el Hola-mundo desde cero](#escribiendo-el-hola_mundo-desde-cero)  
   * [Previsualizando el Hola mundo desde VSCode](#previsualizando-el-hola-mundo-desde-vscode)  
   * [Mostrando el hola mundo desde el navegador](#mostrando-el-hola-mundo-en-el-navegador)  
+  * [Modificando el documento](#modificando-el-documento)  
 * [Tutoriales del W3C-school](#tutoriales-del-w3c-school)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
