@@ -29,7 +29,7 @@ Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos un
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Intro-cv-hermione.png)
 
-En esta imagen se muestra el CV de [Hermione Granger](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html) (De la saga de Harry Potter) realizado por [Elena Mª del Río Galera](https://github.com/Elenadr) en el curso 2019-2020 
+En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html) (De la saga de Harry Potter) realizado por [Elena Mª del Río Galera](https://github.com/Elenadr) en el curso 2019-2020 
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
