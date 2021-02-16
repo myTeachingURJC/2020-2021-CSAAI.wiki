@@ -14,15 +14,31 @@
 ## Práctica 1: CV
 
 L2: Github pages
+L3: HTML
+L4: CSS
 
 
 ## Práctica 2: Calculadora
 
+L5
+L6
+
 ## Práctica 3: Videojuego retro
 
-## Práctica 4: Vídeo
+L8
+L9
 
-## Práctica 5: Procesado de imagen
+## Práctica 4: Procesado de imagen
+
+L10
+
+## Práctica 5: Vídeo
+
+L11
+L12
+
+
+
 
 
 
