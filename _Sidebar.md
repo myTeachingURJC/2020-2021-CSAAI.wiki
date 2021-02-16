@@ -14,9 +14,9 @@
 
 ### Práctica 1: CV
 
-L2: Github pages
-L3: HTML
-L4: CSS
+L2: Github pages  
+L3: HTML  
+L4: CSS  
 
 
 ### Práctica 2: Calculadora
