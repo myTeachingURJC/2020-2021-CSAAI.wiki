@@ -38,6 +38,8 @@
 # Estudiantes
 
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez)
+
+### A Falta de enviar usuario github
 * [ACEDO PANIZO, GONZALO]()
 * [ALCÁCER LÓPEZ, JORGE]()
 * [ARRIBAS GARCÍA-MAROTO, PABLO]()
