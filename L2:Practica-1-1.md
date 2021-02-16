@@ -34,9 +34,15 @@ En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
-Crea tu currículum en una **página web estática**, utilizando **HTML5**. Deberás darle estilo usando una **hoja de estilo** (CSS3). La página deberá estar accesible desde los servidores de github (github pages)
+Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
 
-Para hacer esta práctica necesitamos aprender **HTML**, **CSS** y saber manejar las herramientas necesarias. Es lo que haremos en las próximas tres semanas
+La página deberá contener, al menos, los siguientes elmeentos:
+
+* Contenedores genéricos (div)
+* Una imagen
+* Hoja de estilo en fichero separado
+* Lista de elementos
+* La información del CV: formación académica, experiencia laboral, contacto, sobre mí...
 
 
 ## Actividades NO guiadas
