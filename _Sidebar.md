@@ -13,6 +13,9 @@
 
 ## Práctica 1: CV
 
+L2: Github pages
+
+
 ## Práctica 2: Calculadora
 
 ## Práctica 3: Videojuego retro
