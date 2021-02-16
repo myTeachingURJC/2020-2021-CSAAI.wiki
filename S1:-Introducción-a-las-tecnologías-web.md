@@ -241,9 +241,19 @@ Escribimos la **etiqueta de apertura** de la cabeza `<head>`. Escribimos `he`y l
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-07.gif)
 
+Esta es la siguiente línea:
+
 ```html
 <meta charset="utf-8">
 ```
+Escribimos `me` + TAB. Nos metemos dentro de la etiqueta y tecleamos `c` + TAB. Introducimos "utf-8"
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-08.gif)
+
+Para la etiqueta `<title>` escribimos `t`+ **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-09.gif)
+
 
 TODO
 
