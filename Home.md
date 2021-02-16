@@ -37,7 +37,7 @@
 
 # Estudiantes
 
-* [ABAD GONZALEZ, CHRISTIAN]()
+* [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez)
 * [ACEDO PANIZO, GONZALO]()
 * [ALCÁCER LÓPEZ, JORGE]()
 * [ARRIBAS GARCÍA-MAROTO, PABLO]()
