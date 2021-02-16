@@ -27,7 +27,9 @@
 
 Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales. Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje público** o de **ficción**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Intro-cv-hermione.png)
 
+En esta imagen se muestra el CV de [Hermione Granger](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html) (De la saga de Harry Potter) realizado por [Elena Mª del Río Galera](https://github.com/Elenadr) en el curso 2019-2020 
 
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
