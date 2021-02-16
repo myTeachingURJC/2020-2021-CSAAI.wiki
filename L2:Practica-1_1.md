@@ -58,6 +58,12 @@ Nos metemos en nuestro repositorio de prácticas: **2020-2021-CSAAI-Practicas** 
 
 TODO
 
+https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-02.png
+https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-03.png
+https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png
+https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png
+https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png
+
 ## Actividades NO guiadas
 
 ### Ejercicio 1
