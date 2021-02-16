@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Portada/Portada.png)
 
-# Sesión Laboratorio 1: Práctica 0
+# Sesión Laboratorio 2: Práctica 1-1
 
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 18 de Febrero de 2021
