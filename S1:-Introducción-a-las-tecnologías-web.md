@@ -281,12 +281,20 @@ Al hacer nos aparecerá en la derecha la **visualización**. En mi caso tengo el
 
 ### Mostrando el Hola mundo en el navegador
 
+Los ficheros HTML los podemos visualizar en el **navegador**. Una forma es abriendo un **explorar de ficheros** de tu sistema operativo desde el VSCode, dándole al botón derecho + **Open Containing Folder**, y haciendo **doble click** en el fichero **hola_mundo.html**. Se te abrirá en el navegador predeterminado (en mi caso Firefox)
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-15.gif)
+
+Fíjate en la URL de la parte superior. Comienza por **file://**. Este esquema indica que el navegador está mostrando un **fichero html** que está en el **sistema de ficheros local** de tu máquina
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-16.png)
+
+### Modificando el documento
 
 
 
 TODO
 
-* Mostrar el documento en el Navegador
 * Modificar el documento
 * Mostrar el auto-completado
 
