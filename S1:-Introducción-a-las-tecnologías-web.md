@@ -5,8 +5,8 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 16-Febrero-2021 
 * **Objetivos de la sesión**:
-  * Saber de dónde venimos
-  * Saber dónde estamos
+  * Conocer los orígenes de internet y su evolución
+  * Primer contacto con los elementos relacionados con la web
   * Explicar el documento HTML hola mundo (para avanzar con las prácticas)
 
 ## Contenido
