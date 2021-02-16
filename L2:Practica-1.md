@@ -23,7 +23,15 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Introducción
 
+Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: Tu **Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales
+
+## Enunciado de la Práctica 1 (ESPECIFICACIONES)
+
+Crea tu currículum en una **página web estática**, utilizando **HTML5**. Deberás darle estilo usando una **hoja de estilo** (CSS3). La página deberá estar accesible desde los servidores de github (github pages)
+
+Para hacer esta práctica necesitamos aprender **HTML**, **CSS** y saber manejar las herramientas necesarias. Es lo que haremos en las próximas tres semanas
 
 
 ## Actividades NO guiadas
