@@ -48,6 +48,14 @@ La página **deberá contener**, al menos, los siguientes elementos:
 
 ## Github pages
 
+Para que nuestras páginas sean visibles en internet deben estar alojadas en un **servidor web**. Github nos permite **configurar** nuestros repositorios para que los ficheros que tenemos en ellos estén **accesibles via web**
+
+Nos metemos en nuestro repositorio de prácticas: **2020-2021-CSAAI-Practicas** y pinchamos en el botón de **Settings**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-01.png)
+
+
+
 TODO
 
 ## Actividades NO guiadas
