@@ -40,10 +40,10 @@
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez)
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
+* [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
 
 ### A Falta de enviar usuario github
 
-* [ALCÁCER LÓPEZ, JORGE]()
 * [ARRIBAS GARCÍA-MAROTO, PABLO]()
 * [BARAHONA CACERES, ADRIAN]()
 * [BARRADO VICENTE, JORGE]()
