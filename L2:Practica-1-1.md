@@ -44,6 +44,9 @@ La página **deberá contener**, al menos, los siguientes elmeentos:
 * Lista de elementos
 * La información del CV: formación académica, experiencia laboral, contacto, sobre mí...
 
+## Github pages
+
+TODO
 
 ## Actividades NO guiadas
 
