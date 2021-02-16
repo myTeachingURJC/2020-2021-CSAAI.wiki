@@ -38,12 +38,14 @@
 # Estudiantes
 
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez)
+* [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
+* [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
 
 ### A Falta de enviar usuario github
-* [ACEDO PANIZO, GONZALO]()
+
 * [ALCÁCER LÓPEZ, JORGE]()
 * [ARRIBAS GARCÍA-MAROTO, PABLO]()
-* [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
+
 * [BARAHONA CACERES, ADRIAN]()
 * [BARRADO VICENTE, JORGE]()
 * [BEJARANO SIGUENZA, JOSE ANTONIO]()
