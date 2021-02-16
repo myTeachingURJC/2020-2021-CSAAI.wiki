@@ -7,7 +7,7 @@
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 1
   * Configuración del respositorio como página web
-  * Probando el hola_mundo en el servidor
+  * Tener el "hola mundo" accesible como página web de github
 
 ## Contenido
 
