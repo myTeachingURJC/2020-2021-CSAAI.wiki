@@ -237,6 +237,14 @@ Ahora escribimos la **etiqueta de apertura** `<html>`. Simplemente escribimos `h
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-06.gif)
 
+Escribimos la **etiqueta de apertura** de la cabeza `<head>`. Escribimos `he`y le damos al **TAB** y luego al **Enter**. Automáticamente se nos añade la etiqueta de cierre `</head>`
+
+(animacion)
+
+```html
+<meta charset="utf-8">
+```
+
 TODO
 
 * Abrir el hola mundo en el editor Atom
