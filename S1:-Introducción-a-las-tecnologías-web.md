@@ -270,11 +270,21 @@ Lo **guardamos**. Este es el aspecto que tiene nuestro documento:
 
 ### Previsualizando el Hola mundo desde VSCode
 
+Para que se nos renderice el documento HTML pinchamos en el botón de la parte superior derecha que dice **Open Preview to the Side**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-13.png)
+
+Al hacer nos aparecerá en la derecha la **visualización**. En mi caso tengo el **tema oscuro**, por lo que me sale con fondo negro y letra blanca
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/vscode-html-14.png)
+
+### Mostrando el Hola mundo en el navegador
+
+
 
 
 TODO
 
-* Mostrar el documento en la previsualización del Atom
 * Mostrar el documento en el Navegador
 * Modificar el documento
 * Mostrar el auto-completado
