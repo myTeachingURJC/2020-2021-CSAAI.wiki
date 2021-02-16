@@ -31,8 +31,13 @@
   * [Mostrando el hola mundo desde el navegador](#mostrando-el-hola-mundo-en-el-navegador)  
   * [Modificando el documento](#modificando-el-documento)  
 * [Tutoriales del W3C-school](#tutoriales-del-w3c-school)
-* [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
+* [El Rincón Friki](#el-rinc%C3%B3n-friki)
+* [Ejercicios](#ejercicios)  
+* [Autor](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
+
 
 ## Escenario
 
