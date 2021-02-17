@@ -8,6 +8,7 @@
   * Enunciado de la práctica 1
   * Configuración del respositorio como página web
   * Tener el "hola mundo" accesible como página web de github
+  * Preparar la plantilla para el CV
 
 ## Contenido
 
@@ -22,6 +23,7 @@
   * [Viviendo el código html de las páginas](#viendo-el-c%C3%B3digo-html-de-las-p%C3%A1ginas)  
   * [Viendo las peticiones y respuestas del protocolo HTTP](#viendo-las-peticiones-y-respuestas-del-protocolo-http)  
 * [Hola Mundo 2](#hola-mundo-2)  
+* [Preparando la plantilla para el CV](#preparando-la-plantilla-para-el-cv)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
