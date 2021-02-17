@@ -54,12 +54,16 @@ Nos metemos en nuestro repositorio de prácticas: **2020-2021-CSAAI-Practicas** 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-01.png)
 
+Desplazamos la pantalla hacia abajo hasta que encontramos el apartado **GitHub Pages**. Buscamos el desplegable que hay debajo de **Source** que por defecto está a **None**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-02.png)
+
+Este botón nos permite **configurar el rep**o como **página web**, indicando la **rama del repositorio** que queremos utilizar como página: Seleccionamos **main**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-03.png)
 
 TODO
 
-https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-02.png
-https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-03.png
 https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png
 https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png
 https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png
