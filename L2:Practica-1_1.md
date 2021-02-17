@@ -113,6 +113,10 @@ Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de
 
 > https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
 
+## Poniendo en marcha el hola_mundo
+
+TODO
+
 ## Actividades NO guiadas
 
 ### Ejercicio 1
