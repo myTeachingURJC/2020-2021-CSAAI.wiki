@@ -195,9 +195,22 @@ En la **segunda solitud** vemos que el navegador pide le pide al servidor el fic
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-09.png)
 
-La **petición del favicon** es algo que hace **el navegador** por su cuenta. Nosotros NO lo estamos indicando en ningún lugar de nuestro HTML. Si quisiéramos que nuestra web tuviese el favicon, sólo hay que subirlo al repositorio y ponerlo en el mismo directorio donde se encuentra el HTML
+La **petición del favicon** es algo que hace **el navegador** por su cuenta. Nosotros NO lo estamos indicando en ningún lugar de nuestro HTML
 
-TODO
+Si pinchamos en cualquier lugar de la primera petición, se nos despligue en la derecha un panel con mucha más información
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-10.png)
+
+En la primera pestaña, **Headers**, vemos todos los **detalles** de las **cabeceras de petición** y **respuesta**. En la parte superior vemos el método usado (GET) y la URL completa del recurso que se solicita
+
+Si examinamos la cabecera de la respuesta, vemos algunos campos de interés:
+
+* **content-encoding**: Me indica que la información que se devuelve (la página html solicitudad) está comprimida con **gzip**
+* **content-length**: Indica la cantidad de bytes que se envían en el cuerpo de la respuesta: **238 Bytes***
+* **content-type**: Me indica el tipo de información del cuerpo. En este caso se devuelve un **archivo en HTML**, condificado en **UTF-8**
+
+El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). El tamaño total del archivo recibido es de 350 Bytes
+
 
 ## Actividades NO guiadas
 
