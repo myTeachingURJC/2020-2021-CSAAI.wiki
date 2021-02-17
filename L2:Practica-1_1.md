@@ -116,6 +116,28 @@ Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de
 
 ## Poniendo en marcha el hola_mundo
 
+El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el homa mundo desde cero](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web#escribiendo-el-hola_mundo-desde-cero)
+
+Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **carpeta P1/S1**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello-world-01.png)
+
+Una vez subido, ya será accesible como página web. Abre la URL de tu repositorio, y añade al final el recurso al que quieres acceder: P1/S1/hola_mundo.html. La **URL completa** de tu **hola mundo** será:
+
+> https://obijuan.github.io/2020-2021-CSAAI-Practicas/P1/S1/hola_mundo.html
+
+Desde el **navegador** del ordenador verás algo como esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello-world-02.png)
+
+¡¡Nuestra primera página web ya está en el aire!! 😀️
+
+Si introducimos la URL en el navegador del **teléfono móvil**, ahí también veremos la página, claro
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello-world-03.png)
+
+Aunque lo veremos con letra muy pequeña, sobre todo si ponemos el móvil en vertical. Por defecto, si no se indica nada, las páginas web están preparadas sólo para verse bien en las pantallas de los ordenadores. Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona
+
 TODO
 
 ## Actividades NO guiadas
