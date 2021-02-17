@@ -72,11 +72,13 @@ Para **completar** la operación pinchamos en el botón de **Save**
 
 Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://obijuan.github.io/2020-2021-CSAAI-Practicas/>
 
-TODO
+En tu caso la URL será similar, pero con tu **Nombre de usuario**
 
-https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png
-https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png
-https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png
+Inicialmente, como todavía no hemos añadido ninguna página web, github crea a partir del contenido de tu README. Si entras en la nueva URL verás algo como esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-06.png)
+
+**NOTA**: La configuración de un repo como página web puede llevar unos minutos. Es posible que al acceder tu URL te salga un mensaje de error diciendo que la **página no existe**. Sólo hay que esperar unos minutos hasta que aparezca (depende de la carga de trabajo que tengan los servidores de github en ese momento)
 
 ## Actividades NO guiadas
 
