@@ -80,6 +80,20 @@ Inicialmente, como todavía no hemos añadido ninguna página web, github crea u
 
 **NOTA**: La configuración de un repo como página web puede llevar unos minutos. Es posible que al acceder tu URL te salga un mensaje de error diciendo que la **página no existe**. Sólo hay que esperar unos minutos hasta que aparezca (depende de la carga de trabajo que tengan los servidores de github en ese momento)
 
+## La URL principal de tus prácticas
+
+Si has completado el apartado anterior, ya tienes la URL disponible. La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
+
+> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
+
+Deberás realizar **dos acciones** con esta URL
+
+### Añadir la URL a la página principal de tu repositorio
+
+Para que la URL de tus prácticas esté accesible para tí o cualquier otra persona que visite tu repo, la colocaremos en la página principal de tu repo. Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
+
+(Dibujo)
+
 ## Actividades NO guiadas
 
 ### Ejercicio 1
