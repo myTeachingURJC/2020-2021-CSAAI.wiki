@@ -21,6 +21,7 @@
 * [Herramientas para desarrolladores en el navegador](#herramientas-para-desarrolladores-en-el-navegador)  
   * [Viviendo el código html de las páginas](#viendo-el-c%C3%B3digo-html-de-las-p%C3%A1ginas)  
   * [Viendo las peticiones y respuestas del protocolo HTTP](#viendo-las-peticiones-y-respuestas-del-protocolo-http)  
+* [Hola Mundo 2](#hola-mundo-2)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
