@@ -181,6 +181,22 @@ Pinchamos en **Network** y se nos abre **una ventana nueva** (o bien nos aparece
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-07.png)
 
+Desde esta nueva ventana es donde veremos las peticiones y las respuestas. Pinchamos en el botón **Disable Caché** para que cada vez que recarguemos la página se hagan las peticiones siempre.  Si no la deshabilitamos, las siguientes peticiones no se realizan, porque el archivo a solicitar ya está disponible en la caché
+
+Para **comenzar**, bien pinchamos en el **botón Reload** que aparece en la ventana Network, o bien le damos al **botón de recargar la página**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-08.png)
+
+Vamos a **analizar** los datos que han aparecido. En la parte inferior izquieda vemos que se han hecho **2 solicitudes**. Cada solicitud se corresponde con una **fila de tabla**. Están ordenadas: la primera fila es la primera solicitud, y luego se hace que está debajo
+
+En la **primera solitud** vemos que el navegador le ha pedido al servidor el fichero **hola_mundo.html**. El resultado de la petición se ve en la primera columna: Un código de 200 significa que todo está OK
+
+En la **segunda solitud** vemos que el navegador pide le pide al servidor el fichero [favicon.ico](https://es.wikipedia.org/wiki/Favicon). Se trata de un icono opcional. Si el servidor lo tiene, el navegador lo usa para colocarlo en la pestaña. En esta foto se muestran varias pestañas de mi navegador. Los **favicons** son las imágenes que están en cada **pestaña**, en la parte de la izquierda
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-09.png)
+
+La **petición del favicon** es algo que hace **el navegador** por su cuenta. Nosotros NO lo estamos indicando en ningún lugar de nuestro HTML. Si quisiéramos que nuestra web tuviese el favicon, sólo hay que subirlo al repositorio y ponerlo en el mismo directorio donde se encuentra el HTML
+
 TODO
 
 ## Actividades NO guiadas
