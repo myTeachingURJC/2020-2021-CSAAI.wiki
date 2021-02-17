@@ -16,7 +16,7 @@
 * [Github Pages](#github-pages)
 * [La URL principal de tus prácticas](#la-url-principal-de-tus-pr%C3%A1cticas)  
   * [Añadir la URL a la página principal de tu repositorio](#a%C3%B1adir-la-url-a-la-p%C3%A1gina-principal-de-tu-repositorio)  
-  * [Envíame la URL de tus prácticas por Aula Virtual](h#env%C3%ADame-la-url-de-tus-pr%C3%A1cticas-por-aula-virtual)
+  * [Envíame la URL de tus prácticas por Aula Virtual](#env%C3%ADame-la-url-de-tus-pr%C3%A1cticas-por-aula-virtual)
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
