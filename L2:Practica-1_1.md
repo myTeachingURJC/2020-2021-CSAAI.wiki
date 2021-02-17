@@ -92,7 +92,8 @@ Inicialmente, como todavía no hemos añadido ninguna página web, github crea a
 
 ## Resumen de tareas a realizar
 
-- [ ] todo
+- [ ] **Configura** tu repositorio de prácticas como página web
+- [ ] xxxxxx
 
 ## Conclusiones
 
