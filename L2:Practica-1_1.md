@@ -19,6 +19,7 @@
   * [Envíame la URL de tus prácticas por Aula Virtual](#env%C3%ADame-la-url-de-tus-pr%C3%A1cticas-por-aula-virtual)  
 * [Poniendo en marcha el hola_mundo](#poniendo-en-marcha-el-hola_mundo)  
 * [Herramientas para desarrolladores en el navegador](#herramientas-para-desarrolladores-en-el-navegador)  
+  * [Viviendo el código html de las páginas](#viendo-el-c%C3%B3digo-html-de-las-p%C3%A1ginas)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
