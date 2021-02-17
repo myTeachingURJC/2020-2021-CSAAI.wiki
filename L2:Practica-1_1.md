@@ -138,6 +138,14 @@ Si introducimos la URL en el navegador del **teléfono móvil**, ahí también v
 
 Aunque lo veremos con letra muy pequeña, sobre todo si ponemos el móvil en vertical. Por defecto, si no se indica nada, las páginas web están preparadas sólo para verse bien en las pantallas de los ordenadores. Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona
 
+## Herramientas para desarrolladores en el navegador
+
+Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen con muchísimas **herramientas** integradas para los **desarrolladores** (¡¡nosotros ahora somos desarrollodres web!!)
+
+### Viendo el código html de las páginas
+
+
+
 TODO
 
 ## Actividades NO guiadas
