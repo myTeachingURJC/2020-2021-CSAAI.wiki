@@ -157,11 +157,11 @@ Al seleccionar esta opción, se abre una **pestaña nueva** donde aparece el có
 
 Esto lo podemos hacer con **cualquier página**. Por ejemplo, con la página de github de nuestro repositorio:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-03.png)
 
 Si miramos sus **fuentes** saldrá algo como esto:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-04.png)
 
 Sale mucho código, y no entendemos casi nada... bueno, algo sí. Hay etiquetas que son iguales que las de nuestro hola mundo, como por ejemplo la primera (DOCTYPE). En general, el **código html** de las páginas será muy **difícil de entender** porque suele estar **generado por las máquinas**. Son **páginas dinámicas** que se generan al vuelo. No están escritas por un humano
 
