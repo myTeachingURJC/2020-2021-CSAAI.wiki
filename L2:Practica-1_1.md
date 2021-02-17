@@ -14,7 +14,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Enunciado de la práctica 1 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-1-especificaciones)  
 * [Github Pages](#github-pages)
-* [La URL princpal de tus prácticas](#la-url-principal-de-tus-pr%C3%A1cticas)  
+* [La URL principal de tus prácticas](#la-url-principal-de-tus-pr%C3%A1cticas)  
   * [Añadir la URL a la página principal de tu repositorio](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L2:Practica-1_1#a%C3%B1adir-la-url-a-la-p%C3%A1gina-principal-de-tu-repositorio)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
