@@ -177,6 +177,10 @@ Y dentro de este menú buscamo **Network**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-06.png)
 
+Pinchamos en **Network** y se nos abre **una ventana nueva** (o bien nos aparece un panel nuevo abajo o en el lateral, esto según lo tengamos configurado)
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-07.png)
+
 TODO
 
 ## Actividades NO guiadas
