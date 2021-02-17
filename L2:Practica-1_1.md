@@ -206,10 +206,10 @@ En la primera pestaña, **Headers**, vemos todos los **detalles** de las **cabec
 Si examinamos la cabecera de la respuesta, vemos algunos campos de interés:
 
 * **content-encoding**: Me indica que la información que se devuelve (la página html solicitudad) está comprimida con **gzip**
-* **content-length**: Indica la cantidad de bytes que se envían en el cuerpo de la respuesta: **238 Bytes***
+* **content-length**: Indica la cantidad de bytes que se envían en el cuerpo de la respuesta: **238 Bytes**
 * **content-type**: Me indica el tipo de información del cuerpo. En este caso se devuelve un **archivo en HTML**, condificado en **UTF-8**
 
-El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). El tamaño total del archivo recibido es de 350 Bytes
+El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). El **tamaño total** del archivo recibido es de **350 Bytes**
 
 
 ## Actividades NO guiadas
