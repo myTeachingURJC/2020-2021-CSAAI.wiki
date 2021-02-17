@@ -146,7 +146,25 @@ Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen 
 
 ### Viendo el código html de las páginas
 
+Abrimos la página del hola mundo en el navegador y al pulsar el **botón derecho** vermos que hay una **opción** que pone **View Page Source**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-01.png)
+
+Al seleccionar esta opción, se abre una **pestaña nueva** donde aparece el código original HTML de la página que se está visualizando. En este caso es una paǵina que hemos hecho nosotros, y el código nos es familiar
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-02.png)
+
+Esto lo podemos hacer con **cualquier página**. Por ejemplo, con la página de github de nuestro repositorio:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-02.png)
+
+Si miramos sus **fuentes** saldrá algo como esto:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-03.png)
+
+Sale mucho código, y no entendemos casi nada... bueno, algo sí. Hay etiquetas que son iguales que las de nuestro hola mundo, como por ejemplo la primera (DOCTYPE). En general, el **código html** de las páginas será muy **difícil de entender** porque suele estar **generado por las máquinas**. Son **páginas dinámicas** que se generan al vuelo. No están escritas por un humano
+
+### Viendo las peticiones y respuestas del protocolo HTTP
 
 TODO
 
