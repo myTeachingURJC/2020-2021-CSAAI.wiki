@@ -92,7 +92,7 @@ Deberás realizar **dos acciones** con esta URL
 
 ### Añadir la URL a la página principal de tu repositorio
 
-Para que la URL de tus prácticas esté accesible para tí o cualquier otra persona que visite tu repo, la colocaremos en la página principal de tu repo. Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
+Para que la URL de tus prácticas esté **accesible** para tí o cualquier otra persona que visite tu repo, la colocaremos su página principal. Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-01.png)
 
