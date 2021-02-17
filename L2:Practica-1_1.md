@@ -167,6 +167,12 @@ Sale mucho código, y no entendemos casi nada... bueno, algo sí. Hay etiquetas 
 
 ### Viendo las peticiones y respuestas del protocolo HTTP
 
+El navegador nos permite **ver** y **analizar** todas las **peticiones** realizadas al **servidor web**, a través del **protocolo HTTP**, así como sus corresponidenets respuestas
+
+Desde el **menú** de la parte superior derecha del **Firefox**, buscamos el submenú **web developer**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-05.png)
+
 TODO
 
 ## Actividades NO guiadas
