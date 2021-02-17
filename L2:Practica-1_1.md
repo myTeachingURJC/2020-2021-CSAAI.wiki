@@ -106,6 +106,12 @@ Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de
 
 ¡¡¡Ya estamos listos para subir nuestras páginas al MUNDO!!! 😀️
 
+### Envíame la URL de tus prácticas por Aula Virtual
+
+**Envíame** la URL de tus prácticas por **Aula Virtual**. Recuerda que esta URL es la que tiene esta sintáxis: 
+
+> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/
+
 ## Actividades NO guiadas
 
 ### Ejercicio 1
