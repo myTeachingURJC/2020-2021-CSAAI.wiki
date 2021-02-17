@@ -62,6 +62,16 @@ Este botón nos permite **configurar el rep**o como **página web**, indicando l
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-03.png)
 
+Tras hacerlo, esto es lo que nos aparece:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png)
+
+Para **completar** la operación pinchamos en el botón de **Save**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-05.png)
+
+Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. En mi caso, como soy el usuario Obijuan, la URL generada es esta: <https://obijuan.github.io/2020-2021-CSAAI-Practicas/>
+
 TODO
 
 https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/gh-pages-04.png
