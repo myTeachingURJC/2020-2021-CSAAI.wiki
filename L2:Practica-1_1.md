@@ -173,6 +173,10 @@ Desde el **menú** de la parte superior derecha del **Firefox**, buscamos el sub
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-05.png)
 
+Y dentro de este menú buscamo **Network**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-06.png)
+
 TODO
 
 ## Actividades NO guiadas
