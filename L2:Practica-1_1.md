@@ -119,7 +119,8 @@ Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de
 ## Resumen de tareas a realizar
 
 - [ ] **Configura** tu repositorio de prácticas como página web
-- [ ] xxxxxx
+- [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
+- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual**
 
 ## Conclusiones
 
