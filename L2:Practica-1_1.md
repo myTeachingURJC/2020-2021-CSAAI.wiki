@@ -217,6 +217,10 @@ Vamos a crear el fichero **hola_mundo2.html** desde el VSCode, pero en vez de es
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-01.png)
 
+Pulsamos las teclas `ht` y elegimos la opción **html:5**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-02.png)
+
 TODO
 
 (Plantilla del CV: index.html)
