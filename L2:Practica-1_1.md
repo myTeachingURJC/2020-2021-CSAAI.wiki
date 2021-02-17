@@ -221,9 +221,23 @@ Pulsamos las teclas `ht` y elegimos la opción **html:5**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-02.png)
 
-Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML típico. Por defecto el **cursor** se nos coloca en el campo **device-width**
+Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML típico. Por defecto el **cursor** se nos coloca en el campo **device-width**. El valor que viene por defecto indica que, en dispositivos móviles, se establezca un ancho en píxeles igual al del dispositivo ([Más información](https://developer.mozilla.org/es/docs/M%C3%B3vil/Viewport_meta_tag))
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-03.png)
+
+Este valor lo dejamos como está. Pulsamos **TAB** y el cursor nos pasa al siguiente parámetro (initial-scale):
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-04.png)
+
+Este parámetro nos indica el estado inicial del zoom en los dispositivos móviles. Lo dejamos a 1.0. Pulsamos **TAB** de nuevo
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-05.png)
+
+Ahora el cursos se nos vuelve al interior de la etiqueta `<title>`. Escribimos el **título**. Por ejemplo: *Hola Mundo 2* y damos de nuevo al **TAB**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-06.png)
+
+El cursor se nos sitúa entre las etiquetas `<body>` y `</body>`, listos para introducir el contenido. En este **gif animado** se muestra el proceso completo
 
 TODO
 
