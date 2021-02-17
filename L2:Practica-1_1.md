@@ -23,7 +23,6 @@
   * [Viviendo el código html de las páginas](#viendo-el-c%C3%B3digo-html-de-las-p%C3%A1ginas)  
   * [Viendo las peticiones y respuestas del protocolo HTTP](#viendo-las-peticiones-y-respuestas-del-protocolo-http)  
 * [Hola Mundo 2](#hola-mundo-2)  
-* [Preparando la plantilla para el CV](#preparando-la-plantilla-para-el-cv)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
@@ -258,20 +257,11 @@ Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-10.png)
 
-## Preparando la plantilla para el CV
-TODO
-
-(Plantilla del CV: index.html)
-
 ## Actividades NO guiadas
 
-### Ejercicio 1
+### Prepara la plantilla para tu CV
 
-### Ejercicio 2
-
-### Ejercicio 3
-
-### Ejercicio 4
+TODO
 
 ## Resumen de tareas a realizar
 
