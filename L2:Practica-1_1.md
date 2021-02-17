@@ -258,7 +258,16 @@ Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se
 
 ### Prepara la plantilla para tu CV
 
-TODO
+* Tu CV debe estar en la URL: 
+
+> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/
+
+Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
+
+* Créalo desde 0 (igual que el hola_mundo2.html), para que se vea bien desde el móvil también
+
+* En el cuerpo mete de momento **etiquetas h1** con los diferentes apartados y **etiquetas p** con los párrafos
+* Según vayamos aprendiendo html y css, lo vas completando
 
 ## Resumen de tareas a realizar
 
