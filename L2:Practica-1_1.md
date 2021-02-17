@@ -211,6 +211,13 @@ Si examinamos la cabecera de la respuesta, vemos algunos campos de interés:
 
 El número total de **bytes transferidos** son de **900**, de los cuales **662 bytes** son de la **cabecera** y **238** de la **página web** (que recordemos que está comprimida con gzip). El **tamaño total** del archivo recibido es de **350 Bytes**
 
+## Hola Mundo 2
+
+Vamos a crear el fichero **hola_mundo2.html** desde el VSCode, pero en vez de escribirlo etiqueta por etiqueta, vamos a usar la plantilla que nos proporciona VSCode. Es la que siempre utilizaremos para comenzar desde 0:
+
+TODO
+
+(Plantilla del CV: index.html)
 
 ## Actividades NO guiadas
 
