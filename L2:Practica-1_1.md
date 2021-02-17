@@ -240,6 +240,23 @@ Ahora el cursos se nos vuelve al interior de la etiqueta `<title>`. Escribimos e
 
 El cursor se nos sitúa entre las etiquetas `<body>` y `</body>`, listos para introducir el contenido. En este **gif animado** se muestra el proceso completo
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-07.gif)
+
+**Completamos** el Hola Mundo 2 añadiendo una **cabecera H1** y un **párrafo**. Lo **subimos** al repositorio
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-08.png)
+
+Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu nombre de usuario en vez del mío): 
+
+> https://obijuan.github.io/2020-2021-CSAAI-Practicas/P1/S1/hola_mundo2.html
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
+
+Si la vemos en el **teléfono móvil**, ahora las letras salen más grandes y se ven mejor que en el ejemplo del Hola mundo inicial. Esto es devido a las nuevas etiquetas `<meta>` que se han añadido
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-10.png)
+
+## Preparando la plantilla para el CV
 TODO
 
 (Plantilla del CV: index.html)
