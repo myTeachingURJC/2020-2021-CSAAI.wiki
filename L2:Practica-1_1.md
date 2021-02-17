@@ -221,6 +221,10 @@ Pulsamos las teclas `ht` y elegimos la opción **html:5**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-02.png)
 
+Nos aparecerá una **plantilla completa** con el **esqueleto** del fichero HTML típico. Por defecto el **cursor** se nos coloca en el campo **device-width**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-03.png)
+
 TODO
 
 (Plantilla del CV: index.html)
