@@ -92,7 +92,17 @@ Deberás realizar **dos acciones** con esta URL
 
 Para que la URL de tus prácticas esté accesible para tí o cualquier otra persona que visite tu repo, la colocaremos en la página principal de tu repo. Ve a **tu repositorio** y pincha en el **botón de configuración** que está a la derecha de **About**, en la parte superior derecha
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-01.png)
+
+Te aparecerá una ventana nueva donde deberás introducir la **URL de tus prácticas** en la entrada de texto que pone **Website**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-02.png)
+
+Tras apretar el botón verde de **Save changes** aparecerá tu URL en la zona de la derecha, debajo de About. Ahora ya es visible para cualquiera
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/url-03.png)
+
+¡¡¡Ya estamos listos para subir nuestras páginas al MUNDO!!! 😀️
 
 ## Actividades NO guiadas
 
