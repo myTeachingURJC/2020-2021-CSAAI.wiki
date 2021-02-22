@@ -36,7 +36,7 @@
 
 ## HTML: Estructurando los documentos
 
- Retomamos la clase desde donde lo dejamos: habíamos visto el "hola mundo" en HTML. Lo más importante es tener en la cabeza que **HTML** nos permite **estructurar la información**. Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**:
+ Ya sabemos cómo hacer el "hola mundo" en HTML. Lo más importante es tener en la cabeza que **HTML** nos permite **estructurar la información**. Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**:
 
 ![](https://raw.githubusercontent.com/myTeachingURJC/2018-19-CSAAI/master/wiki/S01-intro-web/figura-07.png)
 
