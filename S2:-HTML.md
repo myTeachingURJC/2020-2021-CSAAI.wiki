@@ -217,7 +217,7 @@ Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambia
 
 Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que indica la URL del enlace
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-10.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/atributos-01.svg)
 
 Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defecto se renderizan unos a continuación de otros. Para que estén en líneas diferentes se deben poner en párrafos diferentes
 
@@ -247,11 +247,11 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 
 El **renderizado** quedaría así:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-09.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-05-enlaces-01.png)
 
 Y esta es la **estructura**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-11.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-05.svg)
 
 ### Imágenes
 
