@@ -54,30 +54,31 @@ Veremos algunas de las **etiquetas** más importantes de HTML
 
 Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., **h6**. Hay por tanto 6 niveles de encabezamiento. La **etiqueta h1** representa un **encabezado más general**: Capítulo, Tema... Mientras que **h6** es el encabezado **más profundo**
 
-* **Ejemplo 2**
+* **Ejemplo**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Encabezado</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-1: Encabezados</title>
+</head>
+<body>
     <h1>Encabezado H1</h1>
     <h2>Encabezado H2</h2>
-    <h3>Encabezado h3</h3>
-    <h4>Encabezado h4</h4>
-    <h5>Encabezado h5</h5>
-    <h6>Encabezado h6</h6>
-    <p>Párrafo...</p>
-  </body>
+    <h3>Encabezado H3</h3>
+    <h4>Encabezado H4</h4>
+    <h5>Encabezado H5</h5>
+    <h6>Encabezado H6</h6>
+</body>
 </html>
 ```
 
-Al **visualizarlo** en un navegador, obtenemos lo siguiente:
+Esta es su previsualización en **VSCode**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-01-h-01.png)
 
 El **árbol** que representa la estructura tendría esta pinta:
 
