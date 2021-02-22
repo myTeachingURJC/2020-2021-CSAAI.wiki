@@ -86,29 +86,34 @@ El **árbol** que representa la estructura tendría esta pinta:
 
 ### Párrafos
 
-Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la **misma línea**
+Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunque en el HTML lo separemos en diferentes líneas, todo el texto que esté dentro del mismo párrafo se coloca en la **misma línea**. También si hay **varios espacios** se **eliminan** y sólo se muestra uno
 
 ```html
 <!DOCTYPE html>
-<html lang="s" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Párrafos</title>
-  </head>
-  <body>
-    <p>Es es un párrafo. Puede ser todo lo extenso que se quiera
-    Aunque en el HTML lo coloquemos en varias
-    líneas, en el renderizado se coloca según el tamaño
-    de la pantalla del navegador</p>
-
-    <p>Este es otro párrafo.
-      Se coloca separado del anterior</p>
-
-    <p>Este párrafo tiene 3 líneas
-     Pero el navegador las coloca juntas
-     Otra líneas
-     Y otra</p>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-2: Parrafos</title>
+</head>
+<body>
+    <p>Esto es un párrafo. Puede ser todo lo extenso que se quiera.
+        Aunque en el HTML lo coloquemos en varias
+        líneas,
+        en el renderizado se coloca en la misma línea
+        y se ajusta al ancho de la pantalla
+        del navegador
+    </p>
+    <p>Esto es otro párrafo.
+        Se coloca separado del anterior
+    </p>
+    <p>Este párrafo tiene 3 líneas,
+        pero el navegador las coloca juntas
+        Otra línea...          y los espacios también
+        se eliminan
+    </p>
+</body>
 </html>
 ```
 
