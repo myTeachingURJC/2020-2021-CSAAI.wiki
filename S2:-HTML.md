@@ -182,7 +182,7 @@ Y la **estructura** del documento tiene la siguiente pinta
 
 ### Botones
 
-Los botones se definen con la etiqueta **button**. Los usaremos junto a javascript para generar eventos al ser apretados, y esos evento a su vez ejecutarán un cierto código
+Los botones se definen con la etiqueta **button**. Los usaremos junto a **javascript** para generar **eventos** al ser apretados, y esos evento a su vez ejecutarán un cierto **código** para realizar una **acción**
 
 ```html
 <!DOCTYPE html>
