@@ -388,7 +388,7 @@ Y esta es la **estructura**
 
 ### Comentarios
 
-Como en cualquier lenguaje de programación, se pueden colocar comentarios (¡y se deben!) para dar explicaciones y hacer más legible el código. Los cometarios son ignorados por el navegador
+Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (¡y se deben!) para dar explicaciones y hacer **más legible** el código. Los cometarios son **ignorados** por el navegador
 
 ```html
 <!-- Este es un comentario en una línea -->
