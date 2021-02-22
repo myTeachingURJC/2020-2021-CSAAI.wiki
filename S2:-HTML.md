@@ -223,19 +223,25 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Enlaces</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-5: Enlaces</title>
+</head>
+<body>
     <h2>Apuntes de CSAAI</h2>
-    <p>  <a href="https://github.com/myTeachingURJC/2018-19-CSAAI/wiki">Página principal</a>: En github</p>
-    <h3>Temas que estamos viendo:</h3>
-    <p> <a href="https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web">[Tema 1]</a>
-      <a href="https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesión-2:-HTML">[Tema 3]</a>
+    <p>
+        <a href="https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki">Página principal</a>
+        : en Github
     </p>
-  </body>
+    <h3>Temas que estamos viendo</h3>
+    <p>
+        <a href="http://https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web">[Tema 1]</a></div>
+        <a href="https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML">[Tema 2]</a>
+    </p>
+</body>
 </html>
 ```
 
