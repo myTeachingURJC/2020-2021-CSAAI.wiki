@@ -174,11 +174,11 @@ Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 ```
 Queda **renderizado** de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-li-01.png)
 
 Y la **estructura** del documento tiene la siguiente pinta
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
 
 ### Botones
 
