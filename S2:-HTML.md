@@ -413,6 +413,9 @@ Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (
 
 * Cómo hacer un anillo básico usando sketches. FreeCAD 0.19
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-03.png)
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-02.png)
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
