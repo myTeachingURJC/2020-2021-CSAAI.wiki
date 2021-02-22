@@ -186,26 +186,28 @@ Los botones se definen con la etiqueta **button**. Los usaremos junto a **javasc
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Botones</title>
-  </head>
-  <body>
-    <p>Botones</p>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-4: Botones</title>
+</head>
+<body>
+    <h2>Botones</h2>
     <button>Botón 1</button>
     <button>Botón 2</button>
-  </body>
+</body>
 </html>
 ```
 
 Este es el **renderizado** de los botones:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-04-botones-01.png)
 
 Y el **árbol** de la estructura:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-08.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-04.svg)
 
 ## Etiquetas básicas con atributos
 
