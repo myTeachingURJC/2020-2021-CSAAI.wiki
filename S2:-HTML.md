@@ -292,7 +292,7 @@ Todas las etiquetas HTML definen elementos que se pueden **clasificar** en **dos
   * **Encabezados**: h1, h2...h6
   * **Listas**: ol, ul, li
   * **Párrafos**: p
-* **Elementos en línea** (inline): Se colocan a continuación del elemento anterior y tienen a ocupar la mínima anchura
+* **Elementos en línea** (inline): Se colocan a continuación del elemento anterior y tienden a ocupar la mínima anchura
   * **Botones**: button
   * **Imágenes**: img
   * **Enlaces**: a
