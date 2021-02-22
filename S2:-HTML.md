@@ -261,25 +261,28 @@ Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Imágenes</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-6: Imagen</title>
+</head>
+<body>
     <h2>Universidad Rey Juan Carlos</h2>
-    <img src="urjc-logo.png" alt="Imagen: Logo URJC">
-  </body>
+    <img src="Logo-urjc.png" alt="Imagen: Logo-urjc">
+    <p>Ejemplo de colocar una imagen</p>
+</body>
 </html>
 ```
 
 Este es el **renderizado**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-12.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-06-imagen-01.png)
 
 Y esta es la **estructura**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-13.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-06.svg)
 
 ### Elementos bloque y en línea
 
