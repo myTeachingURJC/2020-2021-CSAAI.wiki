@@ -15,7 +15,7 @@
 ## Práctica 1: CV
 
 [L2: Github pages](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L2:Practica-1_1)  
-L3: HTML  
+[L3: HTML](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML)  
 L4: CSS  
 
 
