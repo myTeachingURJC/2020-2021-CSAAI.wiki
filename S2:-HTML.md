@@ -27,7 +27,6 @@
 * [Agrupando e identificando elementos](#agrupando-e-identificando-elementos)
 * [Comentarios](#comentarios)
 * [Nuevo en HTML5](#nuevo-en-html5) 
-* [Descargas](#descargas)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -412,16 +411,7 @@ Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (
 
 # El rincón Friki
 
-* Cómo hacer un anillo básico usando sketches. FreeCAD 0.18
-
-
-
-# El rincón friki
-
-
-# Descargas
-
-* [Diapositivas de apoyo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S01-intro-web/slides/T1-intro.pdf). Profesor Jose María Cañas
+* Cómo hacer un anillo básico usando sketches. FreeCAD 0.19
 
 # Autor
 
