@@ -307,33 +307,35 @@ En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro 
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Secciones genéricas</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-7: Secciones genéricas</title>
+</head>
+<body>
     <div>
-      Bloque 1
-      <div>
-        bloque 1.1
-      </div>
+        Bloque 1
+        <div>
+            Bloque 1.1
+        </div>
     </div>
     <div>
-      Bloque 2
-      <span>(Inline 1)</span>
-      <span>(Inline 2)</span>
+        Bloque 2
+        <span>(Inline 1)</span>
+        <span>(Inline 2)</span>
     </div>
-  </body>
+</body>
 </html>
 ```
 En el **renderizado** podemos ver el resultado. Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno particular para cada elemento. Los **tres bloques div** están en **tres líneas separadas**. Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-14.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-07-genericas-01.png)
 
 Este es el árbol son su **estructura**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-15.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-07.svg)
 
 ### Agrupando e identificando elementos
 
