@@ -149,23 +149,27 @@ Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Listas</title>
-  </head>
-  <body>
-    <h2>Lista ordenada. Pasos:</h2>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-3: Listas</title>
+</head>
+<body>
+    <h2>Lista ordenada Pasos:</h2>
     <ol>
-      <li>Conectarse al servidor</li>
-      <li>Solicitar documento</li>
-      <li>Esperar respuesta</li>
+        <li>Conectarse al servidor</li>
+        <li>Solicitar documento</li>
+        <li>Esperar respuesta</li>
     </ol>
     <h2>Lista no ordenada. Comprar:</h2>
-    <li>Leche</li>
-    <li>Café</li>
-    <li>Pan</li>
-  </body>
+    <ul>
+        <li>Leche</li>
+        <li>Café</li>
+        <li>Pan</li>
+    </ul>
+</body>
 </html>
 ```
 Queda **renderizado** de la siguiente manera:
