@@ -119,11 +119,11 @@ Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunq
 
 Se **renderizaría** de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-02-p-01.png)
 
 Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo hacia abajo)
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-02.svg)
 
 ### Listas
 
