@@ -356,21 +356,23 @@ En este ejemplo se crean **4 secciones**. Tres tienen un **identificador**, y do
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Id y class</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ej-8: Grupos</title>
+</head>
+<body>
     <h2 class="Grupo1" id="E1">Encabezado</h2>
     <div class="Grupo1" id="S1">
-      Sección 1
+        Sección 1
     </div>
     <div id="S2">
-      Sección 2
+        Sección 2
     </div>
     <p>Párrafo</p>
-  </body>
+</body>
 </html>
 ```
 
@@ -378,11 +380,11 @@ El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. 
 
 Así quedaría el **renderizado**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-16.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-08-grupos-01.png)
 
 Y esta es la **estructura**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-17.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-08.svg)
 
 ### Comentarios
 
