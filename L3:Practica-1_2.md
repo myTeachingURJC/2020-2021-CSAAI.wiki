@@ -11,7 +11,7 @@
 
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)
+* [¡A practicar!](#a-practicar)
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
