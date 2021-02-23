@@ -179,6 +179,57 @@ Y la **estructura** del documento tiene la siguiente pinta
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
 
+### Tablas
+
+Las tablas se construyen usando **4 etiquetas**:
+
+* `<table>` / `</table>`: Delimitar la tabla
+* `<tr>` / `</tr>` : Fila 
+* `<td>` / `</td>`: Dato (elemento de la celda)
+* `<th>` / `</th>`: Encabezado
+
+* **Ejemplo**: Tabla de 4 filas y 3 columnas, con los nombres de personajes famosos
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Apellidos</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td>Chuck</td>
+            <td>Norris</td>
+            <td>Creó a Dios</td>
+        </tr>
+        <tr>
+            <td>Trollface</td>
+            <td>....</td>
+            <td>Eres un troll</td>
+        </tr>
+        <tr>
+            <td>Ecce</td>
+            <td>Homo</td>
+            <td>Genialidad artística</td>
+        </tr>
+    </table>
+</body>
+</html>
+```
+
+(Imagen)
+
+(Arbol)
+
 ### Botones
 
 Los botones se definen con la etiqueta **button**. Los usaremos junto a **javascript** para generar **eventos** al ser apretados, y esos evento a su vez ejecutarán un cierto **código** para realizar una **acción**
