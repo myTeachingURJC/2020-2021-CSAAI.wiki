@@ -29,7 +29,9 @@ Haz una **página índice** de todos los ejemplos y guárdala en el fichero **P1
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-01.png)
 
-Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil
+Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil. Así es como se ve en un teléfono móvil:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-02.png)
 
 Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura
 
