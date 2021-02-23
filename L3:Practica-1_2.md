@@ -43,9 +43,7 @@ Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pe
 
 ## Conclusiones
 
-Ya sabemos cómo configurar nuestro repositorio como servidor web, y colocar fichero html para que sean visibles desde cualquier parte de internet. También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprendiendo html y css
-
-¡¡Ya lo tenemos todo listo para empezar nuestro viaje al mundo web!!
+Ya sabemos utilizar las **etiquetas básicas** de HTML y poner **enlaces** entre las páginas
 
 # Autor
 
