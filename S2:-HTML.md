@@ -80,6 +80,10 @@ Esta es su previsualización en **VSCode**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-01-h-01.png)
 
+Así es cómo se ve la página en un **teléfono móvil**:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/movil-01.png)
+
 El **árbol** que representa la estructura tendría esta pinta:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-01.svg)
