@@ -19,18 +19,27 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
+## ¡A practicar!
 
+Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
+
+Comprueba que se ven correctamente tanto desde el **ordenador** como desde tu **teléfono móvil**
+
+Haz una **página índice** de todos los ejemplos y guárdala en el fichero **P1/S2/index.html**. Esta página debe tener una lista ordenada con los enlaces a todos los ejemplos
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-01.png)
+
+Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil
+
+Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura
 
 
 ## Resumen de tareas a realizar
 
-- [ ] **Configura** tu repositorio de prácticas como página web
-- [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
-- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual**
-- [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
-- [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
-- [ ] Haz la plantilla de tu CV en **P1/index.html**
+- [ ] Haz los ejemplos de la [sesión de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML) en P1/S2
+- [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
+- [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
+- [ ] Continua trabajando en tu práctica del CV
 
 ## Conclusiones
 
