@@ -227,9 +227,13 @@ Las tablas se construyen usando **4 etiquetas**:
 </html>
 ```
 
-(Imagen)
+Esta es la **previsualización**
 
-(Arbol)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-tabla-01.png)
+
+Y esta es la **estructura** del documento
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03-bis.svg)
 
 ### Botones
 
