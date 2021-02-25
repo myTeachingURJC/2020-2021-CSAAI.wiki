@@ -297,7 +297,7 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
     </p>
     <h3>Temas que estamos viendo</h3>
     <p>
-        <a href="http://https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web">[Tema 1]</a></div>
+        <a href="http://https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web">[Tema 1]</a>
         <a href="https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML">[Tema 2]</a>
     </p>
 </body>
