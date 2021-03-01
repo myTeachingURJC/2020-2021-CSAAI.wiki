@@ -819,7 +819,7 @@ p {
 ```
 Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos está **más alejado** de los bordes
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-03.png)
 
 ### Activando el borde del cuerpo
 
