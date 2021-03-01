@@ -226,17 +226,17 @@ El que hemos estado usando hasta es el básico: **selección por etiqueta**. Esp
 Como ejemplo usaremos este **fichero HTML**:
 
 
----------------------------------------------------------------------------------
-
-
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejemplo 4</title>
+    
     <!--Hoja de estilo externa -->
-    <link rel="stylesheet" type="text/css" href="04-sel-etiqueta.css">
+    <link rel="stylesheet" href="04-sel-etiqueta.css">
   </head>
 
   <body>
@@ -248,11 +248,12 @@ Como ejemplo usaremos este **fichero HTML**:
 </html>
 ```
 
-y se define su **estilo** en esta hoja. Se le da un color al fondo del cuerpo, otro a los encabezados H1 y otro a los párrafos
+y se define su **estilo** en esta hoja. Se le da un color al fondo y letras del cuerpo, otro a los encabezados H1 y otro a los párrafos
 
 ```css
 body {
   background-color: lightblue;
+  color: black;
 }
 
 h1 {
@@ -265,6 +266,8 @@ p {
 }
 ```
 El **resultado** es el siguiente:
+
+---------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-05.png)
 
