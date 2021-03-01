@@ -738,7 +738,7 @@ Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valo
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modelo de caja del párrafo</title>
-    <link rel="stylesheet" type="text/css" href="box-test1.css">
+    <link rel="stylesheet" href="box-test1.css">
   </head>
   <body>
   <p>Estudiando el modelo de caja de un párrafo</p>
@@ -773,17 +773,17 @@ Este es el aspecto al **renderizarlo**. El **borde** está tocando las paredes d
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.png)
 
----------------------------------------------------------------------------------
-
 Modificamos el **HTML** para incluir un párrafo adicional, que se colocará debajo del anterior
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modelo de caja del párrafo</title>
-    <link rel="stylesheet" type="text/css" href="box-test2.css">
+    <link rel="stylesheet" href="box-test2.css">
   </head>
   <body>
   <p>Estudiando el modelo de caja de un párrafo</p>
@@ -794,7 +794,9 @@ Modificamos el **HTML** para incluir un párrafo adicional, que se colocará deb
 ```
 Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-02.png)
+
+---------------------------------------------------------------------------------
 
 ### Añadiendo relleno
 
