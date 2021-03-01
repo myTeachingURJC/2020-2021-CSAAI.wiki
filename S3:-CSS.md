@@ -649,28 +649,26 @@ Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase*
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R5-1.png)
 
----------------------------------------------------------------------------------
-
 ### Ejercicio 2
 
 Dado el siguiente **código HTML**:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
-    <title>Ejercicio 2</title>
-    <link rel="stylesheet" href="Ej-02.css">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="Ej-01.css">
   </head>
 
   <body>
-    <div>
-      <p style="color:red;">P1</p>
-      <p id="quien">P2</p>
-      <p class="cual">P3</p>
-      <p>P4</p>
-    </div>
+    <h3 id="unico">Soy único</h3>
+    <h1 class="resaltado">Ola ke ase</h1>
+    <h2 class="resaltado"> css o ke ase</h2>
+    <p>De qué color soy?</p>
   </body>
 </html>
 ```
@@ -703,6 +701,7 @@ body {
 
 determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. ¿Cual sería el color de P4 si se elimina la regla de estilo 1?. ¿Cuál sería el color de P4 si se eliminan las reglas de estilo 1 y 2?
 
+
 #### Solución ejercicio 2
 
 El texto **P1** está dentro de una **etiqueta p**, cuyo estilo está definido en la hoja de estilos (azul). Pero por otro lado estamos definiendo su estilo dentro de la **propia etiqueta**: rojo. Aplicando la regla R1, gana el color rojo. **P1 sale en rojo**
@@ -713,11 +712,13 @@ El texto **P2** es otra etiqueta p, por lo que se le asigna el color azul. Pero 
 
 Finalmente, el texto **P4** está dentro de una etiqueta p, cuyo estilo está definido sin contradicciones. Sólo se aplica ese estilo. **P4 sale en azul**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-2.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej2-1.png)
 
 Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo que se hereda de su contenedor más próximo, que en este caso es el bloque DIV. El color de **P4** será por tanto **amarillo**
 
 Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
+
+---------------------------------------------------------------------------------
 
 ## Modelo de caja
 
