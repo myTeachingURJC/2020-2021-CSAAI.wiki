@@ -372,18 +372,17 @@ Este es el **renderizado** en el navegador
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-06-1.png)
 
----------------------------------------------------------------------------------
-
 ### Ejercicio 1
 
 Dado el siguiente documento **HTML**:
 
-
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicio 1</title>
     <link rel="stylesheet" href="Ej-01.css">
   </head>
@@ -418,7 +417,9 @@ p {
 
 El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. Su estilo lo determina el selector de clase **.resaltado**. Por tanto los encabezados **h1** y **h2** salen en color **naranja**.  Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-1.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej1-1.png)
+
+---------------------------------------------------------------------------------
 
 ## Reglas de aplicación del estilo
 
