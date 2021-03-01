@@ -215,11 +215,11 @@ Al **aplicar** las reglas pueden surgir **dos problemas**:
 
 En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento
 
----------------------------------------------------------------------------------
-
-# Selectores
+## Selectores
 
 Hay **diferentes tipos** de selectores. Veremos algunos de ellos
+
+---------------------------------------------------------------------------------
 
 ## Selección por etiqueta
 
