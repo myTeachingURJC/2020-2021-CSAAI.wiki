@@ -151,22 +151,23 @@ Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **
 
 El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta otra forma de asignar estilo, aunque es mejor que la anterior opciónn, TAMBIÉN **SE DEBE EVITAR**, por el mismo motivo: dentro del fichero HTML estamos mezclando estructura con estilo
 
----------------------------------------------------------------------------------
-
 ## Dando estilo desde una hoja de estilo externa
 
 Esta es la forma buena: utilizar una **hoja de estilo externa**. De esta forma, la separación entre contenido y estilo es muy clara. Se usa un fichero para cada cosa. Las hojas de estilo tienen la extensión **.css**
 
-Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. Se especifica el archivo mediante el **atributo href**. En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/examples/03-hello.css)
+Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del documento HTML. Se especifica el archivo mediante el **atributo href**. En este caso se está usando el fichero [03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejemplo 3</title>
+
     <!--Hoja de estilo externa -->
-    <link rel="stylesheet" type="text/css" href="03-hello.css">
+    <link rel="stylesheet" href="03-hello.css">
   </head>
 
   <body>
@@ -175,7 +176,7 @@ Para cargar la hoja de estilo se usa la **etiqueta link** desde la cabeza del do
   </body>
 </html>
 ```
-La **hoja de estilo** es la siguiente ([03-hello.css](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/examples/03-hello.css)):
+La **hoja de estilo** es la siguiente ([03-hello.css](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/Examples/03-hello.css)):
 
 ```css
 /* Ejemplo de hoja de estilo */
@@ -186,10 +187,17 @@ body {
 }
 
 /* Estilo para las etiquetas de tipo h1 */
+h1 {
+  color:black;
+}
+
+/* Estilo para los párrafos */
 p {
   color: blue;
 }
 ```
+
+---------------------------------------------------------------------------------
 # Hoja de estilo
 
 La **hoja de estilo** es un conjunto de **reglas** que indican **cómo representar el contenido**. El estándar recibe el nombre de [CSS](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que significa **Hojas de estilo en cascada**
