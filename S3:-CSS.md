@@ -73,12 +73,33 @@ background-color: lightblue;
 
 **¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**
 
----------------------------------------------------------------------------------
-
 ### Dando estilo en las etiquetas HTML
 
-Empezamos por el ejemplo **Hola Mundo**, que sólo define un encabezado h1 y un párrafo dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo** y un **color azul** a las **letras del párrafo**. Esto lo hacemos desde el atributo **style** de las etiquetas
+Empezamos por el ejemplo **Hola Mundo**, que sólo define un **encabezado h1** y un **párrafo** dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo**, **color negro** a las letras del encabezado y un **color azul** a las **letras del párrafo**. Esto lo hacemos desde el atributo **style** de las etiquetas
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo 1</title>
+</head>
+<body>
+   <!-- Estilo añadido al cuerpo del documento -->
+   <body style="background-color: lightblue;">
+
+    <!-- Estilo añadido al encabezado -->
+    <h1 style="color:black">Encabezado H1</h1>
+
+    <!-- Estilo añadido a este párrafo -->
+    <p style="color:blue">Párrafo</p>
+</body>
+</html>
+```
+
+---------------------------------------------------------------------------------
 
 ```html
 <!DOCTYPE html>
