@@ -601,8 +601,6 @@ El **resultado** es este:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R4-1.png)
 
----------------------------------------------------------------------------------
-
 ### Regla 5: Primero yo, luego mi clase y luego el resto
 
 Cuando a un **elemento** se le aplica el **mismo estilo** desde diferentes reglas, la **prioridad** la tienen la regla aplicada al **identificador** único. Luego se aplica el estilo de la **clase**, y finalmente el **resto de estilos**
@@ -611,9 +609,11 @@ En este HTML hemos definido un **párrafo** con el **identificador** único **"y
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regla 5</title>
     <link rel="stylesheet" href="R5.css">
   </head>
@@ -647,7 +647,9 @@ p {
  
 Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase** "mi clase" (verde) y para el **elemento "yo"**. Como la **prioridad** la tiene "yo", el párrafo será de **color azul**.  Si no estuviese definida esa regla, se tomaría la de la clase, y sería de color verde. Si tampoco estuviese definida, se tomaría la del párrafo, y sería naranja
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-5.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R5-1.png)
+
+---------------------------------------------------------------------------------
 
 ### Ejercicio 2
 
