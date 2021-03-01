@@ -215,11 +215,11 @@ Al **aplicar** las reglas pueden surgir **dos problemas**:
 
 En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento
 
-## Selectores
+### Selectores
 
 Hay **diferentes tipos** de selectores. Veremos algunos de ellos
 
-### Selección por etiqueta
+#### Selección por etiqueta
 
 El que hemos estado usando hasta es el básico: **selección por etiqueta**. Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
 
@@ -269,7 +269,7 @@ El **resultado** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-04-1.png)
 
-### Selección por identificador único (id)
+#### Selección por identificador único (id)
 
 Se aplica el estilo sólo a la etiqueta que tiene un **identificador** igual al del selector. Se usa el **símbolo #** delante del identificador. En este ejemplo se ha identificado un párrafo con la cadena **"especial"**.  Mediante el **selector #especial** cambiamos el estilo de ese párrafo únicamente
 
@@ -325,7 +325,7 @@ Así es como se **renderiza** la página
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-05-1.png)
 
-### Selección de un grupo
+#### Selección de un grupo
 
 Todas las etiquetas que pertecezcan a la **misma clase**, definida con el **atributo class**, se seleccionan con un selector que comienza por un **punto** seguido del **nombre de la clase**. En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **clase "migrupo"**
 
@@ -374,7 +374,7 @@ Este es el **renderizado** en el navegador
 
 ---------------------------------------------------------------------------------
 
-## Ejercicio 1
+### Ejercicio 1
 
 Dado el siguiente documento **HTML**:
 
@@ -414,17 +414,17 @@ p {
 
 ¿En qué colores aparecen los textos en la web?
 
-### Solución al ejercicio 1
+#### Solución al ejercicio 1
 
 El primer encabezado tiene el identificador **"unico"**, cuyo estilo está definido por el **selector #unico**, por tanto sale en color **rojo**. El segundo y tercer encabezados pertenecen al **mismo grupo**, definido por la **clase resaltado**. Su estilo lo determina el selector de clase **.resaltado**. Por tanto los encabezados **h1** y **h2** salen en color **naranja**.  Por último, el estilo del párrafo lo determina el **selector de etiqueta p**, que le asigna el color **azul**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/Ejercicio-1.png)
 
-# Reglas de aplicación del estilo
+## Reglas de aplicación del estilo
 
 A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. Es importante conocerlas
 
-## Regla 1: El último será el primero
+### Regla 1: El último será el primero
 
 Cuando se aplican valores **contradictorios** a la misma propiedad de un elemento, el **último estilo** definido es el que prevalece. En este ejemplo se están aplicando los **colores azul** y **verde** a un **mismo párrafo**. ¿Cual prevalece?
 
@@ -473,7 +473,7 @@ Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-1.png)
 
-## Regla 2: Inline es INmodificable
+### Regla 2: Inline es INmodificable
 
 El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero html, tiene **prioridad** sobre el estilo aplicado en la **hoja de estilo**.  O visto de otra manera, si definimos el estilo en las etiquetas, no podremos modificarlo con ninguna hoja de estilo
 
@@ -552,7 +552,7 @@ El color de la letra del párrafo será **verde**, porque al no tener estilo pro
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-3.png)
 
 
-## Regla 4: El que no tiene hereda del más cercano
+### Regla 4: El que no tiene hereda del más cercano
 
 Si un elemento **NO** tiene un estilo definido, lo **hereda del elemento superior más cercano** que  lo contiene, y que sí tiene estilo definido
 
@@ -594,7 +594,7 @@ El **resultado** es este:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-4.png)
 
-## Regla 5: Primero yo, luego mi clase y luego el resto
+### Regla 5: Primero yo, luego mi clase y luego el resto
 
 Cuando a un **elemento** se le aplica el **mismo estilo** desde diferentes reglas, la **prioridad** la tienen la regla aplicada al **identificador** único. Luego se aplica el estilo de la **clase**, y finalmente el **resto de estilos**
 
@@ -640,7 +640,7 @@ Se ha definido el estilo para los **párrafos** (colo naranja), para la **clase*
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-5.png)
 
-## Ejercicio 2
+### Ejercicio 2
 
 Dado el siguiente **código HTML**:
 
@@ -692,7 +692,7 @@ body {
 
 determinar de qué color se renderizarán los textos **P1**, **P2**, **P3** y **P4**. ¿Cual sería el color de P4 si se elimina la regla de estilo 1?. ¿Cuál sería el color de P4 si se eliminan las reglas de estilo 1 y 2?
 
-### Solución ejercicio 2
+#### Solución ejercicio 2
 
 El texto **P1** está dentro de una **etiqueta p**, cuyo estilo está definido en la hoja de estilos (azul). Pero por otro lado estamos definiendo su estilo dentro de la **propia etiqueta**: rojo. Aplicando la regla R1, gana el color rojo. **P1 sale en rojo**
 
@@ -708,7 +708,7 @@ Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo
 
 Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
 
-# Modelo de caja
+## Modelo de caja
 
 Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
 
@@ -716,7 +716,7 @@ Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlo
 
 Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
 
-## Activando el borde
+### Activando el borde
 
  Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
 
@@ -783,7 +783,7 @@ Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-03.png)
 
-## Añadiendo relleno
+### Añadiendo relleno
 
 Modificamos el **estilo** del párrafo para incluir un **relleno de 10 píxeles**:
 
@@ -806,7 +806,7 @@ Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-04.png)
 
-## Activando el borde del cuerpo
+### Activando el borde del cuerpo
 
 El **cuerpo** es otro elemento html, que también se representa con el **modelo de caja**. Modificamos el estilo para hacer **visible el borde del cuerpo**, y le damos el **color rojo** para resaltarlo
 
@@ -832,7 +832,7 @@ Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-05.png)
 
-## Dando margen al cuerpo
+### Dando margen al cuerpo
 
 El borde rojo del cuerpo lo **separamos** de las pareces de la ventana del navegador dando valores al **margen**. Modificamos la **hoja de estilo**:
 
@@ -857,7 +857,7 @@ Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el ro
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-06.png)
 
-## Dando relleno al cuerpo
+### Dando relleno al cuerpo
 
 Ahora añadimos relleno al cuerpo. La hoja de estilo queda:
 
@@ -882,7 +882,7 @@ Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toc
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-07.png)
 
-## Dando margen a los párrafos
+### Dando margen a los párrafos
 
 Ya por último vamos a dar un valor de 10px a los márgenes de los párrafos, para que sus bordes no se toquen:
 
@@ -925,7 +925,7 @@ Significa que para **TODOS** los elementos se usa este modelo de dimensionado: l
 
 Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3schools.com/css/css3_box-sizing.asp)
 
-## Más sobre el modelo de caja
+### Más sobre el modelo de caja
 
 En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**
 
