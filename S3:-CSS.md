@@ -62,7 +62,6 @@ El **contenido** y el **estilo** son dos cosas completamente diferentes, aunque 
 * **Independencia** entre los generadores de contenido y los generadores de hoja de estilo. Los expertos en contenido no tiene que saber nada de estio. Y los expertos en estilo no tiene que saber nada del contenido
 * Posibilidad de mostrar **diferentes representaciones** del mismo contenido (Por ejemplo según el dispositivo usado)
 
----------------------------------------------------------------------------------
 ## Estilo y propiedades
 
 El **estilo** se define dando **valores** a las **propiedades** de los **elementos**. Una propiedad es por ejemplo **color**. Así, de manera genérica (luego vemos los detalles), para cambiar el color de la letra de un elelmento hay que asignar un valor a la **propiedad color**. Para cambiar su fondo, asignamos un valor a la **propiedad background-color**
@@ -74,7 +73,9 @@ background-color: lightblue;
 
 **¿Dónde asignamos estos valores del estilo?**. Se puede hacer desde tres luegares diferentes: En las **etiquetas HTML**, en la **cabecera HTML** o desde una **hoja de estilo independiente**
 
-## Dando estilo en las etiquetas HTML
+---------------------------------------------------------------------------------
+
+### Dando estilo en las etiquetas HTML
 
 Empezamos por el ejemplo **Hola Mundo**, que sólo define un encabezado h1 y un párrafo dentro del cuerpo. Damos un **color azul claro** al **fondo del cuerpo** y un **color azul** a las **letras del párrafo**. Esto lo hacemos desde el atributo **style** de las etiquetas
 
