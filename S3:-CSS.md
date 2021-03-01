@@ -111,24 +111,28 @@ El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color
 
 Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**
 
----------------------------------------------------------------------------------
-
 ## Dando estilo en la cabecera del HTML
 
 Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **cabeza del HTML**. En ella se establecen los **valores** de las **propiedades** usando los **selectores**, que veremos más adelante
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
-    <title>Ejemplo 1</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 2</title>
 
     <!-- Definición del estilo -->
     <style>
 
      body {
        background-color: lightblue;
+     }
+
+     h1 {
+       color:black;
      }
 
      p {
@@ -144,7 +148,10 @@ Otra manera de definir el estilo es usando la **etiqueta style** dentro de la **
   </body>
 </html>
 ```
+
 El **resultado** es exactamente el mismo que en el **ejemplo anterior**.  Esta otra forma de asignar estilo, aunque es mejor que la anterior opciónn, TAMBIÉN **SE DEBE EVITAR**, por el mismo motivo: dentro del fichero HTML estamos mezclando estructura con estilo
+
+---------------------------------------------------------------------------------
 
 ## Dando estilo desde una hoja de estilo externa
 
