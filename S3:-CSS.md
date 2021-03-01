@@ -718,15 +718,15 @@ Si se **elimina** la regla de estilo 1, el texto P4 deja de tener estilo, por lo
 
 Si se **eliminan** las reglas de estilo 1 y 2, el texto P4 hereda su estilo del cuerpo, que es rosa. **P4 saldrá en rosa**
 
----------------------------------------------------------------------------------
-
 ## Modelo de caja
 
 Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlos. Cada caja tiene **4 partes**: el **contenido**, el **relleno** (padding), el **borde** y el **margen**
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.svg)
 
 Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
+
+---------------------------------------------------------------------------------
 
 ### Activando el borde
 
