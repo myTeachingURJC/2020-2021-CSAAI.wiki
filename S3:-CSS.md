@@ -796,7 +796,6 @@ Como los **márgenes están a 0**, los bordes de ambos párrafos se tocan
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-02.png)
 
----------------------------------------------------------------------------------
 
 ### Añadiendo relleno
 
@@ -820,6 +819,8 @@ p {
 Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos está **más alejado** de los bordes
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-03.png)
+
+---------------------------------------------------------------------------------
 
 ### Activando el borde del cuerpo
 
