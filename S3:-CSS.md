@@ -896,8 +896,6 @@ Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toc
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-06.png)
 
----------------------------------------------------------------------------------
-
 ### Dando margen a los párrafos
 
 Ya por último vamos a dar un valor de 10px a los márgenes de los párrafos, para que sus bordes no se toquen:
@@ -922,7 +920,7 @@ p {
 
 El **renderizado** queda de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-08.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-07.png)
 
 ### Calculando el tamaño de un objeto
 
@@ -951,23 +949,6 @@ En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp
 
 * Dibujo vectorial con el programa Inkscape. Formato SVG
 
-
-
-
-
-
-
------------------------------------------------------------------------------------
-
-
-
-# El rincón Friki
-
-* Cómo hacer un anillo básico usando sketches. FreeCAD 0.19
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-03.png)
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/friki-02.png)
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
