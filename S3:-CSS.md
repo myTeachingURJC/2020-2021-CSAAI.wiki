@@ -557,8 +557,6 @@ El color de la letra del párrafo será **verde**, porque al no tener estilo pro
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R3-1.png)
 
----------------------------------------------------------------------------------
-
 ### Regla 4: El que no tiene hereda del más cercano
 
 Si un elemento **NO** tiene un estilo definido, lo **hereda del elemento superior más cercano** que  lo contiene, y que sí tiene estilo definido
@@ -567,9 +565,11 @@ Usamos la misma estructura del ejemplo anterior: un **párrafo** dentro de un **
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regla 4</title>
     <link rel="stylesheet" href="R4.css">
   </head>
@@ -599,7 +599,9 @@ body {
 
 El **resultado** es este:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-4.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R4-1.png)
+
+---------------------------------------------------------------------------------
 
 ### Regla 5: Primero yo, luego mi clase y luego el resto
 
