@@ -101,17 +101,17 @@ Empezamos por el ejemplo **Hola Mundo**, que sólo define un **encabezado h1** y
 
 El **renderizado** quedaría así:
 
----------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-01-1.png)
 
 La **estrutura** la representamos con su **estilo**, para que sea más fácil entender algunos conceptos:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-01-2.svg)
 
-El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color del fondo del resto de los elementos, h1 y p, **NO** se ha modificado. Sin embargo también se ponen en azul porque lo **heredan** del cuerpo. El color de las letras situadas en el cuerpo es negro (color por defecto), pero como hemos cambiado la del párrafo, se pone de color azul
+El **color del fondo** del cuerpo se ha establecido en azul claro, pero el color del fondo del resto de los elementos, h1 y p, **NO** se ha modificado. Sin embargo también se ponen en azul porque lo **heredan** del cuerpo. Las letras del cuerpo tienen un color por defecto, pero lo hemos cambiado a negro en la etiqueta H1 y azul para el párrafo
 
-Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: NO SE DEBEN MEZCLAR
+Esta forma de asignar el estilo directamente desde las etiquetas **NO SE DEBE USAR**. Se describe en este apartado para que se conozca la posibilidad, y porque a veces resulta útil para **depurar**, sin embargo **viola** la **regla de diseño principal** de la separación entre estructura y estilo: **NO SE DEBEN MEZCLAR**
+
+---------------------------------------------------------------------------------
 
 ## Dando estilo en la cabecera del HTML
 
