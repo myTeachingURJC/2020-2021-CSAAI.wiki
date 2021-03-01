@@ -820,8 +820,6 @@ Así es como queda el nuevo **renderizado**. Ahora el texto de los dos párrafos
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-03.png)
 
----------------------------------------------------------------------------------
-
 ### Activando el borde del cuerpo
 
 El **cuerpo** es otro elemento html, que también se representa con el **modelo de caja**. Modificamos el estilo para hacer **visible el borde del cuerpo**, y le damos el **color rojo** para resaltarlo
@@ -846,7 +844,9 @@ p {
 
 Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las paredes de la ventana del navegador y a los bordes azules de los párrafos
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-04.png)
+
+---------------------------------------------------------------------------------
 
 ### Dando margen al cuerpo
 
