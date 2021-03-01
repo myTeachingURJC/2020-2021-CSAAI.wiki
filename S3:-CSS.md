@@ -519,17 +519,17 @@ El **resultado** obtenido es este: El párrafo será azul
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R2-1.png)
 
----------------------------------------------------------------------------------
-
 ## Regla 3: El que no tiene, hereda
 
 Si **NO** está definido un **estilo de un elmeento**, lo **heredará** del elemento que lo contiene. En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regla 3</title>
     <link rel="stylesheet" href="R3.css">
   </head>
@@ -551,13 +551,13 @@ Esta es la **hoja de estilo** aplicada. El párrafono no tiene estilo definido. 
 body {
   color: green;
 }
-
 ```
 
 El color de la letra del párrafo será **verde**, porque al no tener estilo propio lo herede de sus contenedores
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-3.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R3-1.png)
 
+---------------------------------------------------------------------------------
 
 ### Regla 4: El que no tiene hereda del más cercano
 
