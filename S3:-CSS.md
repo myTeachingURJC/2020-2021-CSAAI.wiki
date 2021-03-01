@@ -521,7 +521,7 @@ El **resultado** obtenido es este: El párrafo será azul
 
 ## Regla 3: El que no tiene, hereda
 
-Si **NO** está definido un **estilo de un elmeento**, lo **heredará** del elemento que lo contiene. En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**
+Si **NO** está definido un **estilo de un elemento**, lo **heredará** del elemento que lo contiene. En este ejemplo hay un **párrafo** dentro de un **bloque genérico div** que a su vez está dentro del **cuerpo**
 
 ```html
 <!DOCTYPE html>
