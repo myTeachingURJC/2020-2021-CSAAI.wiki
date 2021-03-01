@@ -419,8 +419,6 @@ El primer encabezado tiene el identificador **"unico"**, cuyo estilo está defin
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ej1-1.png)
 
----------------------------------------------------------------------------------
-
 ## Reglas de aplicación del estilo
 
 A la hora de **aplicar el estilo**, el navegador sigue las siguientes **reglas de aplicación**. Es importante conocerlas
@@ -431,9 +429,11 @@ Cuando se aplican valores **contradictorios** a la misma propiedad de un element
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regla 1</title>
     <link rel="stylesheet" href="R1.css">
   </head>
@@ -472,7 +472,9 @@ h1 {
 
 Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-1.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R1-1.png)
+
+---------------------------------------------------------------------------------
 
 ### Regla 2: Inline es INmodificable
 
