@@ -5,11 +5,11 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 2-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender los conceptos básicos de estilo, usando el estándar CSS, para empezar a practicarlo en el laboratorio
 
 ## Contenido
 
-* TODO
+* [Introducción](#introducci%C3%B3n)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
