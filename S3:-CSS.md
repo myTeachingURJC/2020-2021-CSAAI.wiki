@@ -846,8 +846,6 @@ Como no tiene ni márgenes ni relleno, el borde del cuerpo sale **pegado** a las
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-04.png)
 
----------------------------------------------------------------------------------
-
 ### Dando margen al cuerpo
 
 El borde rojo del cuerpo lo **separamos** de las pareces de la ventana del navegador dando valores al **margen**. Modificamos la **hoja de estilo**:
@@ -871,7 +869,9 @@ p {
 ```
 Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el rojo ya no toca a los del navegador
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-05.png)
+
+---------------------------------------------------------------------------------
 
 ### Dando relleno al cuerpo
 
