@@ -197,14 +197,16 @@ p {
 }
 ```
 
----------------------------------------------------------------------------------
-# Hoja de estilo
+## Hoja de estilo
 
 La **hoja de estilo** es un conjunto de **reglas** que indican **cómo representar el contenido**. El estándar recibe el nombre de [CSS](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que significa **Hojas de estilo en cascada**
 
 La **sintáxis de las reglas** es la siguiente:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/css-02.svg)
+
+---------------------------------------------------------------------------------
+
 
 Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
 
