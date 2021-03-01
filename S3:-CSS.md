@@ -205,9 +205,6 @@ La **sintáxis de las reglas** es la siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/css-02.svg)
 
----------------------------------------------------------------------------------
-
-
 Se colocan una a continuación de la siguiente. El **selector** es el que permite **seleccionar** las etiquetas HTML a las que **aplicar el estilo**. Para esas etiquetas se especifican las **propiedades** de estilo que se quieren modificar, y el **valor** que asignarles
 
 Al **aplicar** las reglas pueden surgir **dos problemas**:
@@ -217,6 +214,8 @@ Al **aplicar** las reglas pueden surgir **dos problemas**:
 * Que haya **elementos sin reglas**. En ese caso **heredan** el estilo de otro ámbito
 
 En ambos caso es necesario conocer **las reglas de aplicación del estilo**, para saber qué se aplicará en cada momento
+
+---------------------------------------------------------------------------------
 
 # Selectores
 
