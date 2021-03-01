@@ -871,8 +871,6 @@ Y este es el **resultado**. Los bordes rojo y azul todavía se tocan. Pero el ro
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-05.png)
 
----------------------------------------------------------------------------------
-
 ### Dando relleno al cuerpo
 
 Ahora añadimos relleno al cuerpo. La hoja de estilo queda:
@@ -896,7 +894,9 @@ p {
 ```
 Y en el renderizado vemos cómo ahora el **marco rojo** del cuerpo ya **NO** toca a los azules de los párrafos. Aunque todavía los azules sí se tocan entre sí (porque no tienen margen)
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-06.png)
+
+---------------------------------------------------------------------------------
 
 ### Dando margen a los párrafos
 
