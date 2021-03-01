@@ -474,7 +474,6 @@ Al renderizar este **HTML** con su hoja de estilo, obtenemos esto:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R1-1.png)
 
----------------------------------------------------------------------------------
 
 ### Regla 2: Inline es INmodificable
 
@@ -485,9 +484,11 @@ El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero 
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Regla 2</title>
     <link rel="stylesheet" href="R2.css">
   </head>
@@ -497,6 +498,7 @@ El **estilo** aplicado directamente sobre las **etiquetas HTML**, en el fichero 
     <p style="color:blue;">Párrafo</p>
   </body>
 </html>
+
 ```
 
 Usamos esta **hoja de estilo**:
@@ -515,7 +517,9 @@ p {
 
 El **resultado** obtenido es este: El párrafo será azul
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/regla-2.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/R2-1.png)
+
+---------------------------------------------------------------------------------
 
 ## Regla 3: El que no tiene, hereda
 
