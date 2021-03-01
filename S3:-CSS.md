@@ -269,9 +269,7 @@ El **resultado** es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-04-1.png)
 
----------------------------------------------------------------------------------
-
-## Selección por identificador único (id)
+### Selección por identificador único (id)
 
 Se aplica el estilo sólo a la etiqueta que tiene un **identificador** igual al del selector. Se usa el **símbolo #** delante del identificador. En este ejemplo se ha identificado un párrafo con la cadena **"especial"**.  Mediante el **selector #especial** cambiamos el estilo de ese párrafo únicamente
 
@@ -279,9 +277,11 @@ Este es el **fichero HTML**:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejemplo 5</title>
     <!--Hoja de estilo externa -->
     <link rel="stylesheet" type="text/css" href="05-sel-id.css">
@@ -302,6 +302,7 @@ Y esta es la **hoja de estilo** definida:
 ```css
 body {
   background-color: lightblue;
+  color: black;
 }
 
 h1 {
@@ -318,14 +319,15 @@ p {
   background-color: green;
   color: white;
 }
-
 ```
 Todos los **párrafos** tienen como color de su fondo **naranja**, salvo el párrafo "especial" que lo tiene **verde**
 Así es como se **renderiza** la página
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/Ex-05-1.png)
 
-## Selección de un grupo
+---------------------------------------------------------------------------------
+
+### Selección de un grupo
 
 Todas las etiquetas que pertecezcan a la **misma clase**, definida con el **atributo class**, se seleccionan con un selector que comienza por un **punto** seguido del **nombre de la clase**. En este **fichero HTML** hemos agrupado los encabezados **h1** y **h2** en la **clase "migrupo"**
 
