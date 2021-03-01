@@ -219,13 +219,15 @@ En ambos caso es necesario conocer **las reglas de aplicación del estilo**, par
 
 Hay **diferentes tipos** de selectores. Veremos algunos de ellos
 
----------------------------------------------------------------------------------
+### Selección por etiqueta
 
-## Selección por etiqueta
-
-El que hemos estado usando hasta es el básico: selección por etiqueta. Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
+El que hemos estado usando hasta es el básico: **selección por etiqueta**. Especificamos como selector la **etiqueta HTML** sobre la que queremos actuar. Todo el contenido que esté bajo esas etiquetas se le aplicará el mismo estilo
 
 Como ejemplo usaremos este **fichero HTML**:
+
+
+---------------------------------------------------------------------------------
+
 
 ```html
 <!DOCTYPE html>
