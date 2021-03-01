@@ -99,26 +99,9 @@ Empezamos por el ejemplo **Hola Mundo**, que sólo define un **encabezado h1** y
 </html>
 ```
 
----------------------------------------------------------------------------------
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Ejemplo 1</title>
-  </head>
-
-  <!-- Estilo añadido al cuerpo del documento -->
-  <body style="background-color: lightblue;">
-    <h1>Encabezado H1</h1>
-
-    <!-- Estilo añadido a este párrafo -->
-    <p style="color:blue">Párrafo</p>
-  </body>
-</html>
-```
 El **renderizado** quedaría así:
+
+---------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/css-02.png)
 
