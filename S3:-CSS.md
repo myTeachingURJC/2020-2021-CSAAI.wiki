@@ -726,18 +726,17 @@ Todos los **elementos HTML** se tratan como **cajas**, a la hora de renderizarlo
 
 Mediante las propiedades **margin**, **padding** y **border** cambiamos sus valores
 
----------------------------------------------------------------------------------
-
 ### Activando el borde
 
  Como **ejemplo**, vamos a jugar con el **modelo de caja** de un **párrafo**. Usamos este **fichero HTML** que define un cuerpo con un párrafo dentro
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html>
   <head>
     <meta charset="utf-8">
-    <title>harset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modelo de caja del párrafo</title>
     <link rel="stylesheet" type="text/css" href="box-test1.css">
   </head>
@@ -772,7 +771,9 @@ p {
 
 Este es el aspecto al **renderizarlo**. El **borde** está tocando las paredes del navegador porque no hemos puesto margen. Y el texto interior está lo más cerca posible del borde
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S03/images/box-01.png)
+
+---------------------------------------------------------------------------------
 
 Modificamos el **HTML** para incluir un párrafo adicional, que se colocará debajo del anterior
 
