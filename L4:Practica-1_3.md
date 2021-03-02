@@ -199,25 +199,13 @@ Al abrilo en el **navegador** queda así:
 
 Entramos en el menú **Web developer** y pinchamos en **Inspector**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-02.png)
+
+Nos aparece un **panel** en la parte inferior (En realidad este panel se puede poner en cualquier posición. Se puede configurar pinchando en el menú de los tres puntos)
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-03.png)
+
 -------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-01.png)
-
-Pinchamos en el botón del menú de la parte superior derecha y en la ventana que se despliega seleccionamos la opción de **Web developer**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-02.png)
-
-Y ahora pinchamos en **Inspector**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-03.png)
-
-Nos aparece un **panel inferior** con las **herramientas de desarrollo**. A mi particularmente me gusta más tener este panel en **la zona de la derecha**. Para **moverlo** hay que apretar en el **botón** que tiene **los tres puntos**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-04.png)
-
-Y en la nueva ventana pinchamos en **Dock to right**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-05.png)
 
 Ahora ya nos aparece en la derecha. Fíjate que la pestaña que está activa es al del **Inspector**. Debajo vemos el código HTML y tenemos **seleccionada** la **etiqueta body**
 
