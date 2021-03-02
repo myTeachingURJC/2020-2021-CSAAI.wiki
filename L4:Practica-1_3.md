@@ -113,23 +113,13 @@ y el cursor se coloca en el **atributo href**. Escribimos el nombre del fichero 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-13.png)
 
--------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.png)
-
-Con sólo escribir **lin** ya nos aparece como sugerencia el **snippets** para la **etiqueta link**. Pulsamos el **TAB**
- 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-09.png)
-
-El **atributo rel** lo dejamos como está. **Pulsamos TAB**. En el **atributo href** ponemos el nombre del fichero css: **test-01.css**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-10.png)
-
 Ahora, con el **fichero html seleccionado** en el editor, le damos a la opción de **previsualización** y veremos cómo nos aparece la página hola mundo con el **fondo cambiado**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-11.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-14.png)
 
 ¡Hemos aplicado nuestro primer estilo! 🙂
+
+-------------------------------------------------------------------------------------------------
 
 ## Modificando el fichero css y viendo los cambios
 
