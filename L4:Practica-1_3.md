@@ -210,23 +210,8 @@ En la parte **izquierda** está el **documento HTML**. Por defecto estará seña
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-04.png)
 
 Si pasamos el ratón por las zonas del modelo de caja, las veremos **resaltadas** en la página web
+
 -------------------------------------------------------------------------------------------------
-
-Si pasamos el ratón por esa zona veremos **resaltado** el margen en la página web
-
-
-
-Lo mismo con el **borde** del cuerpo. Si ponemos el ratón encima, se resalta en la página web. Vemos que el borde tiene un **ancho** de **3 píxeles**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-08.png)
-
-Repetimos para el **relleno** del cuerpo, que es de **10 píxeles**. Ponemos el ratón encima y vemos el resaltado
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-09.png)
-
-En esta **animación** lo vemos en acción
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-10.gif)
 
 Si colocamos el cursor en el panel de la izquierda del modelo de caja vemos la regla que se está aplicando al estilo del cuerpo. Podemos **activar** y **desactivar** las **asignación** a las propiedades, así como cambiar sus valores
 
