@@ -75,13 +75,15 @@ Empezamos escribiendo **body**. Antes de terminar nos aparece las sugerencias. L
 
 Le damos al **TAB** y se nos autocompleta. No añade nada más. Al poner la primera llave (**{**) automáticamente nos aparecerá la **llave de cierre** y el cursor se situará entre ellas:
 
--------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-04.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-04.png)
 
 **Pulsamos Enter**. El cursor pasa a la siguiente línea y aplica **automáticamente** un **indentado**. Comenzamos a escribir la **propiedad background-color**, en cuanto hemos escrito las primeras letras nos aparecen las **sugerencias**:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-05.png)
+
+-------------------------------------------------------------------------------------------------
+
+
 
 Fítate también en la letra que está a la izquierda de las sugerencias: **P**. Esto significa que las sugerencias que nos da son **PROPIEDADES**. La propiedad que nos interesa es la segunda. La seleccionamos y le damos al **TAB**
 
