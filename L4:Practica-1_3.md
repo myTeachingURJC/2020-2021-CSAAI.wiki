@@ -53,13 +53,13 @@ Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamo
 </html>
 ```
 
-Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **colores por defecto**. En mi caso como tengo el tema oscuro se verá en letras blancas sobre fondo negro, pero en el navegador se en letras negras sobre fondo blanco
+Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **colores por defecto**. En mi caso como tengo el **tema oscuro** se verá en **letras blancas** sobre **fondo negro**, pero en el **navegador** se en **letras negras** sobre **fondo blanco**
 
--------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-01.png)
 
 Vamos a crear el fichero **test-01.css** que contendrá el **estilo**. Creamos un **fichero nuevo** y lo guardamos como test-01.css. Aprovechamos para poner **comentarios**. En **CSS** se ponen igual que en el **lenguaje C**, comenzando por **/\*** y terminando con **\*/**
+
+-------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-02.png)
 
