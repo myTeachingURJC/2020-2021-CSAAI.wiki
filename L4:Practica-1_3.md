@@ -146,12 +146,13 @@ Guardamos el fichero (recuerda que se guarda muy fácilmente con el atajo **Cont
 
 Vamos a la pestaña del fichero test-01.html y lo guardamos (o pulsamos **Control-S**). Ahora ya sí que se **actualiza**
 
--------------------------------------------------------------------------------------------------
-
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-18.png)
 
 En esta **animación** lo podemos ver:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-13.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-17.gif)
+
+-------------------------------------------------------------------------------------------------
 
 ## Practicando con el modelo de caja
 
