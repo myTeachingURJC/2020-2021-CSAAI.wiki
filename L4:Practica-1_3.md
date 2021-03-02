@@ -123,9 +123,9 @@ Comprueba que también te funciona correctamente en el navegdor en tu ordenador:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-15.png)
 
-Luego súbelo al repositorio remoto y visualízalo como página web. Ahora lo podrás ver también desde el **teléfono móvil**
+Luego **súbelo** al repositorio remoto y visualízalo como **página web**. Ahora lo podrás ver también desde el **teléfono móvil**
 
-
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-16.jpg)
 
 -------------------------------------------------------------------------------------------------
 
