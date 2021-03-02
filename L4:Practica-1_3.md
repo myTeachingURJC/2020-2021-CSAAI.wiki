@@ -59,9 +59,7 @@ Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **c
 
 Vamos a crear el fichero **test-01.css** que contendrá el **estilo**. Creamos un **fichero nuevo** y lo guardamos como test-01.css. Aprovechamos para poner **comentarios**. En **CSS** se ponen igual que en el **lenguaje C**, comenzando por `/*` y terminando con `*\`
 
--------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-02.png)
 
 Comenzaremos cambiando el **color del fondo** de la página. Para ello tenemos que asignar un valor a la propiedad **background-color** del **cuerpo** (body). Esta es la **regla**:
 
@@ -70,6 +68,8 @@ body {
   background-color: lightblue;
 }
 ```
+
+-------------------------------------------------------------------------------------------------
 
 Empezamos escribiendo **body**. Antes de terminar nos aparece la sugerencia: la etiqueta body. En la parte inferior nos dice en inglés lo que es: El **selector** para **elementos body**. Es lo que queremos
 
