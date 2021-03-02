@@ -7,6 +7,7 @@
 * **Objetivos de la sesión**:
   * Practicar con CSS y Visual Code
   * Manejar el editor de estilos del navegador
+  * Aplicar estilos al CV
 
 ## Contenido
 
