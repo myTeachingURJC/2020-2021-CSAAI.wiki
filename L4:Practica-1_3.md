@@ -3,9 +3,10 @@
 # Sesión Laboratorio 4: Práctica 1-3
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 04 de Marzo de 2021
+* **Fecha**: Jueves, 4 de Marzo de 2021
 * **Objetivos de la sesión**:
-  * TODO
+  * Practicar con CSS y Visual Code
+  * Manejar el editor de estilos del navegador
 
 ## Contenido
 
