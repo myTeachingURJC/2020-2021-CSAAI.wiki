@@ -32,7 +32,7 @@ Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utiliza
 
 ## "Hola mundo" con estilo, desde VSCode
 
-Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamos un **encabezado H1** y un **párrafo**. 
+Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamos un **encabezado H1** y un **párrafo**. Crea la **carpeta S3** dentro de la **carpeta P1** de tu repositorio de prácticas. Llama a este archivo **test-01.html**
 
 ```html
 <!DOCTYPE html>
