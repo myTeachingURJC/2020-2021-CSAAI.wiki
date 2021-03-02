@@ -81,13 +81,19 @@ Le damos al **TAB** y se nos autocompleta. No añade nada más. Al poner la prim
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-05.png)
 
+Pulsamos **TAB**. Se coloca automáticamente el carácter `:` y nos aparecen la lista de posibles valores para esta propiedad
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-06.png)
+
+Vamos a poner el color **lightblue**. Empezamos a escribirlo hasta que nos aparezca el color en la **primera opción** de las opciones
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-07.png)
+
+Pulsamos el **TAB** para que se autocomplete 
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-08.png)
+
 -------------------------------------------------------------------------------------------------
-
-
-
-Fítate también en la letra que está a la izquierda de las sugerencias: **P**. Esto significa que las sugerencias que nos da son **PROPIEDADES**. La propiedad que nos interesa es la segunda. La seleccionamos y le damos al **TAB**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-06.png)
 
 Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece otra sugerencia, que tiene una V en la izquierda. Esto significa que se trata de una sugerencia de Valor. Queremos usar el **color azul claro**, por lo que escribimos **lightblue**. Desafortunadamente **NO** tiene autocompletado para esta palabra clave (seguramente en versiones futuras, esto cambia muy rápido), aunque la detecta correctamente una vez escrita y la pone en **verde**
 
