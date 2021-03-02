@@ -151,11 +151,51 @@ En esta **animación** lo podemos ver:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-17.gif)
 
--------------------------------------------------------------------------------------------------
-
 ## Usando el editor de estilos del navegador
 
-Los navegadores integran herramientas para **trabajar con ficheros HTML** y para **examinar** y **editar el estilo**. Vamos a comprobarlo. Abrimos la última versión de la **página anterior** (box-01.html) en el *Firefox**:
+Los navegadores integran herramientas para **trabajar con ficheros HTML** y para **examinar** y **editar el estilo**. Vamos a comprobarlo. Abrimos el fichero **box-test7.html** que contiene la última versión del ejemplo del modelo de cajas que usamos en la [sesión de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS#modelo-de-caja). Se reproducen aquí el fichero **html** y el **css**
+
+* Fichero **box-test7**.html:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de caja del párrafo</title>
+    <link rel="stylesheet" type="text/css" href="box-test7.css">
+  </head>
+  <body>
+  <p>Estudiando el modelo de caja de un párrafo</p>
+  <p>Este es otro párrafo, que se coloca debajo del anterior</p>
+  </body>
+</html>
+```
+* Fichero: **box-test7.css**:
+
+```css
+/* Propiedades de la caja del cuerpo */
+body {
+  padding: 5px;  /* relleno */
+  margin: 10px;  /* Margen */
+  border: solid;
+  border-color: red;
+}
+
+/*  Propiedades de la caja del párrafo */
+p {
+  margin: 10px;
+  padding: 10px; /* Relleno */
+  border:solid;
+  border-color: blue;
+}
+```
+
+Al abrilo en el **navegador** queda así:
+
+-------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-01.png)
 
