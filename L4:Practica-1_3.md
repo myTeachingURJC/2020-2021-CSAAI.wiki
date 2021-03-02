@@ -69,13 +69,13 @@ body {
 }
 ```
 
+Empezamos escribiendo **body**. Antes de terminar nos aparece las sugerencias. La primera es la etiqueta **body**. Es lo que queremos
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-03.png)
+
+Le damos al **TAB** y se nos autocompleta. No añade nada más. Al poner la primera llave (**{**) automáticamente nos aparecerá la **llave de cierre** y el cursor se situará entre ellas:
+
 -------------------------------------------------------------------------------------------------
-
-Empezamos escribiendo **body**. Antes de terminar nos aparece la sugerencia: la etiqueta body. En la parte inferior nos dice en inglés lo que es: El **selector** para **elementos body**. Es lo que queremos
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-03.png)
-
-Le damos al **TAB** y se nos autocompleta. Esto **NO** es un snippet, por lo que no añade nada más. Al color la primera llave (**{**) automáticamente nos aparecerá la **llave de cierre** y el cursor se situará entre ellas:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-04.png)
 
