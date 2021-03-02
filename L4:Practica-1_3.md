@@ -14,7 +14,6 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Hola mundo con estilo desde VSCode](#hola-mundo-con-estilo-desde-vscode)  
 * [Modificando el fichero css y viendo los cambios](#modificando-el-fichero-css-y-viendo-los-cambios)  
-* [Practicando con el modelo de caja](#practicando-con-el-modelo-de-caja)
 * [Usando el editor de estilos del navegador](#usando-el-editor-de-estilos-del-navegador)
 
 ---------------
@@ -153,88 +152,6 @@ En esta **animación** lo podemos ver:
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-17.gif)
 
 -------------------------------------------------------------------------------------------------
-
-## Practicando con el modelo de caja
-
-Todos los **elementos de HTML** se presentan dentro de una **caja** rectangular. En el interior está el **contenido**, alrededor el **relleno** (padding), luego el **borde** (border) y finalmente el **margen** (margin). En [este apartado de la sesión de teoría puedes encontrar más información](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S3:-CSS#modelo-de-caja)
-
-Partimos de este **fichero HTML** (box-01.html) que sólo tiene **un párrafo** y que está **ligado** al fichero de estilo **box-01.css**
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Modelo de caja 1</title>
-  </head>
-  <body>
-    <p>Estudiando el modelo de caja de un párrafo</p>
-  </body>
-</html>
-```
-
-Ahora creamos la **hoja de estilo** (box-01.css). Empezamos **desactivando** todas las propiedades del model de caja: **sin relleno**, **sin borde** y **sin margen**, tanto para el **cuerpo** como para **el párrafo**
-
-```css
-/* Ponemos a cero todas las propiedades del cuerpo */
-/* Sin margen, sin relleno y sin borde              */
-body {
-  padding: 0px;
-  margin: 0px;
-  border: none;
-}
-
-/*  Propiedades de la caja del párrafo
-    Ponemos todo a cero
-*/
-p {
-  margin: 0px;
-  padding:0px;
-  border: none;
-}
-```
-
-Y lo **previsualizamos**:
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-01.png)
-
-Como no hay margen ni relleno, el párrafo sale pegado a la parte superior y a la izquierda. Ahora activamos el borde, para comprobar qué pinta tiene. Cambiamos la **propiedad border** de **none** a **solid**, en la regla del **párrafo** 
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-02.png)
-
-Nos aparece un **borde negro** alrededor del párrafo. Como los párrafos son **elementos de bloque**, el borde ocupa **toda la anchura posible**. Para ver mejor este borde, vamos a cambiar su **color** a **azul**, usando la propiedad **border-color**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-03.png)
-
-Distinguimos claramente que **este borde toca los límites** del visualizador. Claro, hemos puesto el margen y el relleno a 0
-
-Añadimos un **segundo párrafo** en el **HTML**. La regla que hemos puesto en la hoja de estilo afecta a **TODOS** los párrafos, por lo que este nuevo párrafo tendrá el **mismo estilo**: ningún margen, ni relleno y un borde azúl
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-04.png)
-
-Añadimos un **relleno** de **5 píxeles** (5px). El relleno es la distancia interior, la que hay desde el párrafo a su borde. Cambiamos la **propiedad padding** de la **regla p**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-05.png)
-
-El **relleno** de ambos párrafos se **agranda**. Hay más distancia desde las letras al borde
-
-**Activamos** el **borde del cuerpo**, y cambiamos su **color a rojo** para diferenciarlo
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-06.png)
-
-Este borde está **tocando** los **bordes del visualizador** y también los **bordes de los párrafos**. Esto es porque los párrafos tienen **margen 0** y porque el cuerpo tiene **relleno 0**
-
-Aplicamos un **margen de 5 píxeles** al cuerpor. El borde se **separa** de los bordes del visualizador, aunque sigue tocando los bordes de los párrafos. Ahora hay un especio de 5px **alrededor** del marco rojo
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-07.png)
-
-Damos ahora un **relleno de 10 píxeles** al **cuerpo**. El borde rojo ya **NO** toca ni a la ventana de previsualización ni tampoco a los bordes de los párrafos
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-08.png)
-
-Por último añadimos un **márgen de 5px** a los párrafos. Ahora ya los bordes no se tocan entre ellos
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-09.png)
 
 ## Usando el editor de estilos del navegador
 
