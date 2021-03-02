@@ -207,10 +207,6 @@ Nos aparece un **panel** en la parte inferior (En realidad este panel se puede p
 
 -------------------------------------------------------------------------------------------------
 
-Ahora ya nos aparece en la derecha. Fíjate que la pestaña que está activa es al del **Inspector**. Debajo vemos el código HTML y tenemos **seleccionada** la **etiqueta body**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-06.png)
-
 En la parte **inferior derecha** nos aparece el **modelo de caja** del elemento seleccionado, en este caso el **cuerpo**. Vemos que el **margen** vale **5**, y está dibujado en amarillo. Si pasamos el ratón por esa zona veremos **resaltado** el margen en la página web
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-07.png)
