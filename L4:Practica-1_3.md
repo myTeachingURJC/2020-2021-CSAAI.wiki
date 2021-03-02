@@ -195,6 +195,10 @@ p {
 
 Al abrilo en el **navegador** queda así:
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-01.png)
+
+Entramos en el menú **Web developer** y pinchamos en **Inspector**
+
 -------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-01.png)
