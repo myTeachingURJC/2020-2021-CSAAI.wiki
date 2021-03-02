@@ -93,13 +93,13 @@ Pulsamos el **TAB** para que se autocomplete
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-08.png)
 
+Añadimos otra propiedad: **color**, para establecer el color de las letras del cuerpo a azul. Repetimos la operación anterior, pero con el nuevo atributo y su valor
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-09.png)
+
+En esta **animación** se muestra el proceso completo
+
 -------------------------------------------------------------------------------------------------
-
-Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece otra sugerencia, que tiene una V en la izquierda. Esto significa que se trata de una sugerencia de Valor. Queremos usar el **color azul claro**, por lo que escribimos **lightblue**. Desafortunadamente **NO** tiene autocompletado para esta palabra clave (seguramente en versiones futuras, esto cambia muy rápido), aunque la detecta correctamente una vez escrita y la pone en **verde**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-07.png)
-
-No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). **¡Ya tenemos nuestro primer fichero de estilo!**. En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.gif)
 
