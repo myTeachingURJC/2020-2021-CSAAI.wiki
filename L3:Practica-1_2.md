@@ -26,12 +26,14 @@
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
--------------------------------------------------------------------------------------------------
+
 ## Introducción
 
-Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utilizaremos el **editor ATOM** para crearlos y realizar las previsualizaciones. Para los archivos CSS NO tenemos **snippets** pero sí encontraremos la lista de **todas las propiedades**, con **autocompletado**, lo que nos ayudará mucho 
+Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utilizaremos el **VScode** para crearlos y realizar las previsualizaciones. Al crear los archivos CSS tenemos disponible la lista de **todas las propiedades**, con **autocompletado**, lo que nos ayudará mucho
 
 ## "Hola mundo" con estilo, desde Atom
+
+-------------------------------------------------------------------------------------------------
 
 Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamos un **encabezado H1** y un **párrafo**. 
 
