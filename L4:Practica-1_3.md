@@ -103,6 +103,16 @@ En esta **animación** se muestra el proceso completo
 
 El siguiente paso es **ligar** este **fichero de estilo** con el **docuento HTML**. Nos vamos al fichero HTML y dentro de la **cabeza** escribimos **link**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-11.png)
+
+Seleccionamos la opción que pone **link:css**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-12.png)
+
+y el cursor se coloca en el **atributo href**. Escribimos el nombre del fichero de estilo: **test-01.css**, le damos al **TAB** y guardamos el fichero
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-13.png)
+
 -------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.png)
