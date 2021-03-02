@@ -205,11 +205,16 @@ Nos aparece un **panel** en la parte inferior (En realidad este panel se puede p
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-03.png)
 
+En la parte **izquierda** está el **documento HTML**. Por defecto estará señalado el cuerpo (body). En el **centro** está la **regla** que se está aplicando para el estilo del cuerpo y en la parte **derecha** vemos el **modelo de caja** del cuerpo. Aquí están los tamaños de las diferentes partes: el cuerpo tiene un margen de 10px, un borde de 3px y un relleno de 5px
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-04.png)
+
+Si pasamos el ratón por las zonas del modelo de caja, las veremos **resaltadas** en la página web
 -------------------------------------------------------------------------------------------------
 
-En la parte **inferior derecha** nos aparece el **modelo de caja** del elemento seleccionado, en este caso el **cuerpo**. Vemos que el **margen** vale **5**, y está dibujado en amarillo. Si pasamos el ratón por esa zona veremos **resaltado** el margen en la página web
+Si pasamos el ratón por esa zona veremos **resaltado** el margen en la página web
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-07.png)
+
 
 Lo mismo con el **borde** del cuerpo. Si ponemos el ratón encima, se resalta en la página web. Vemos que el borde tiene un **ancho** de **3 píxeles**
 
