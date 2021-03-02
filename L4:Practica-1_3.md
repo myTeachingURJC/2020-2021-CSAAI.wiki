@@ -127,7 +127,6 @@ Luego **súbelo** al repositorio remoto y visualízalo como **página web**. Aho
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-16.jpg)
 
--------------------------------------------------------------------------------------------------
 
 ## Modificando el fichero css y viendo los cambios
 
@@ -141,9 +140,14 @@ h1  {
 }
 ```
 
-Y en cuanto **grabamos el fichero** (pulsando por ejemplo **Control-S**) se nos actualizará **automáticamente** **la previsualización**
+Guardamos el fichero (recuerda que se guarda muy fácilmente con el atajo **Control-S**). La previsualización todavía NO se actualiza
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-12.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-16.png)
+
+Vamos a la pestaña del fichero test-01.html y lo guardamos (o pulsamos **Control-S**). Ahora ya sí que se **actualiza**
+
+-------------------------------------------------------------------------------------------------
+
 
 En esta **animación** lo podemos ver:
 
