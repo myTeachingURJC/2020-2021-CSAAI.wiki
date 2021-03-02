@@ -33,25 +33,30 @@ Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utiliza
 
 ## "Hola mundo" con estilo, desde VSCode
 
--------------------------------------------------------------------------------------------------
-
 Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamos un **encabezado H1** y un **párrafo**. 
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Test 01</title>
-  </head>
-  <body>
+</head>
+
+<body>
     <h1>Encabezado H1</h1>
     <p>Esto es un párrafo</p>
-  </body>
+</body>
+
 </html>
 ```
 
-Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **colores por defecto**: letras negras sobre fondo blanco
+Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **colores por defecto**. En mi caso como tengo el tema oscuro se verá en letras blancas sobre fondo negro, pero en el navegador se en letras negras sobre fondo blanco
+
+-------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-01.png)
 
