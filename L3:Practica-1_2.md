@@ -12,7 +12,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Hola mundo con estilo desde Atom](#hola-mundo-con-estilo-desde-atom)
+* [Hola mundo con estilo desde VSCode](#hola-mundo-con-estilo-desde-atom)
 * [Modificando el fichero css y viendo los cambios](#modificando-el-fichero-css-y-viendo-los-cambios)  
 * [Practicando con el modelo de caja](#practicando-con-el-modelo-de-caja)
 * [Usando el editor de estilos del navegador](#usando-el-editor-de-estilos-del-navegador)
@@ -31,7 +31,7 @@
 
 Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utilizaremos el **VScode** para crearlos y realizar las previsualizaciones. Al crear los archivos CSS tenemos disponible la lista de **todas las propiedades**, con **autocompletado**, lo que nos ayudará mucho
 
-## "Hola mundo" con estilo, desde Atom
+## "Hola mundo" con estilo, desde VSCode
 
 -------------------------------------------------------------------------------------------------
 
