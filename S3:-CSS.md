@@ -660,15 +660,17 @@ Dado el siguiente **código HTML**:
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 1</title>
-    <link rel="stylesheet" href="Ej-01.css">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="Ej-02.css">
   </head>
 
   <body>
-    <h3 id="unico">Soy único</h3>
-    <h1 class="resaltado">Ola ke ase</h1>
-    <h2 class="resaltado"> css o ke ase</h2>
-    <p>De qué color soy?</p>
+    <div>
+      <p style="color:red;">P1</p>
+      <p id="quien">P2</p>
+      <p class="cual">P3</p>
+      <p>P4</p>
+    </div>
   </body>
 </html>
 ```
