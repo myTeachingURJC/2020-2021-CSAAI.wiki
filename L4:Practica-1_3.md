@@ -99,11 +99,11 @@ Añadimos otra propiedad: **color**, para establecer el color de las letras del 
 
 En esta **animación** se muestra el proceso completo
 
--------------------------------------------------------------------------------------------------
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/css-10.gif)
 
 El siguiente paso es **ligar** este **fichero de estilo** con el **docuento HTML**. Nos vamos al fichero HTML y dentro de la **cabeza** escribimos **link**
+
+-------------------------------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.png)
 
