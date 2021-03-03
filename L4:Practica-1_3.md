@@ -217,10 +217,9 @@ En el **panel central** vemos la **regla de estilo** que se está aplicando al *
 
 **Desactivamos** el **borde del cuerpo**, pinchando en la **casilla de verificación** correspondiente
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-06.png)
+
 -------------------------------------------------------------------------------------------------
-
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-12.png)
 
 También podemos **editar** el **código css** desde el navegador. Para ello pinchamos en la pestaña **Style Editor**
 
