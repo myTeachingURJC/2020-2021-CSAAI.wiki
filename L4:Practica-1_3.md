@@ -225,11 +225,11 @@ También podemos **editar** el **código css** desde el navegador. Para ello pin
 
 **Modificamos** el **color** del borde los párrafos. Lo ponemos por ejemplo en **verde**, cambiando la propiedad **border-color** directamente en el css. Vemos cómo cambia en el navegador
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-08.png)
+
+
 
 -------------------------------------------------------------------------------------------------
-
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-15.png)
 
 Ahora lo grabamos, pinchando en **Save**, y comprobamos que también se nos actualiza en el **Atom**. Si pulsamos **Control-S** se actuliza el previsualizador
 
