@@ -15,10 +15,7 @@
 * [Hola mundo con estilo desde VSCode](#hola-mundo-con-estilo-desde-vscode)  
 * [Modificando el fichero css y viendo los cambios](#modificando-el-fichero-css-y-viendo-los-cambios)  
 * [Usando el editor de estilos del navegador](#usando-el-editor-de-estilos-del-navegador)
-
----------------
 * [¡A practicar!](#a-practicar)
-* [Actividades NO guiadas](#actividades-no-guiadas)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
