@@ -211,13 +211,14 @@ En la parte **izquierda** está el **documento HTML**. Por defecto estará seña
 
 Si pasamos el ratón por las zonas del modelo de caja, las veremos **resaltadas** en la página web
 
--------------------------------------------------------------------------------------------------
+En el **panel central** vemos la **regla de estilo** que se está aplicando al **cuerpo**. Al entrar con el ratón aparecen unas casillas de verificación que nos permite **activar/desactivar** una determinada **propiedad**. También podemos **cambiar** sus **valores**
 
-Si colocamos el cursor en el panel de la izquierda del modelo de caja vemos la regla que se está aplicando al estilo del cuerpo. Podemos **activar** y **desactivar** las **asignación** a las propiedades, así como cambiar sus valores
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-11.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-05.png)
 
 **Desactivamos** el **borde del cuerpo**, pinchando en la **casilla de verificación** correspondiente
+
+-------------------------------------------------------------------------------------------------
+
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-12.png)
 
