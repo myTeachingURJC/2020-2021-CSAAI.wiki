@@ -227,11 +227,12 @@ También podemos **editar** el **código css** desde el navegador. Para ello pin
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-08.png)
 
+Ahora lo grabamos, pinchando en **Save**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-09.png)
 
+Comprobamos que también se nos actualiza en el **VSCode**. Pulsamos **Control-S** en el html para actualizar la previsualización
 -------------------------------------------------------------------------------------------------
-
-Ahora lo grabamos, pinchando en **Save**, y comprobamos que también se nos actualiza en el **Atom**. Si pulsamos **Control-S** se actuliza el previsualizador
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-16.png)
 
