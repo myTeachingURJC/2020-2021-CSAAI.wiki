@@ -232,49 +232,31 @@ Ahora lo grabamos, pinchando en **Save**
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-09.png)
 
 Comprobamos que también se nos actualiza en el **VSCode**. Pulsamos **Control-S** en el html para actualizar la previsualización
--------------------------------------------------------------------------------------------------
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-16.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-10.png)
 
-De esta forma podemos trabajar en **paralelo** con el **Atom** y el **navegador**
-
-## Actividades NO guiadas
-
-Continua con la creación de tu CV. Ya tienes todos los ingredientes. Tienes esta semana para terminar la práctica 1
-
-
-
-
-
--------------------------------------------------------------------------------
+De esta forma podemos trabajar en **paralelo** con el **VSCode** y el **navegador**
 
 ## ¡A practicar!
 
-Para **practicar** con las **etiquetas HTML** haz desde cero los ejemplos mostrados en la [sesión 2 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S2** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
+Para practicar con **CSS** haz desde cero los ejemplos mostrados en la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P1/S3** de tus prácticas. Comprueba su funcionamiento con la **previsualización** de VSCode y **súbelos** al repositorio
 
-Comprueba que se ven correctamente tanto desde el **ordenador** como desde tu **teléfono móvil**
+Comprueba cómo se ven tanto desde el **ordenador** como desde el **móvil**
 
-Haz una **página índice** de todos los ejemplos y guárdala en el fichero **P1/S2/index.html**. Esta página debe tener una lista ordenada con los enlaces a todos los ejemplos
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-01.png)
-
-Esta página te permitirá probar fácilmente los ejemplos tanto desde el ordenador como desde el móvil. Así es como se ve en un teléfono móvil:
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-02.png)
-
-Continua con tu **práctica del CV**. Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura
+Continua con la creación de tu CV. Ya tienes todos los ingredientes
 
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [sesión de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S2:-HTML) en P1/S2
+- [ ] Haz los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS) en P1/S3
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
-- [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
 - [ ] Continua trabajando en tu práctica del CV
 
 ## Conclusiones
 
-Ya sabemos utilizar las **etiquetas básicas** de HTML y poner **enlaces** entre las páginas
+Ya sabemos dar propiedes a los diferentes elemento usando CSS. Hay muchísimas propiedades. Para aprenderlas deberás practicar. 
+
+**NOTA**: Al principio CSS puede ser muy frustante porque quieres poner los elementos de una determinada manera en la página y no lo consigues. O se te rompe todo. Paciencia. Si no pone como tú quieres, no pasa nada. Ponlo de otra forma. Y poco a poco irás aprendiendo. Saber manejar bien el estilo da para una asignatura completa, y en CSAAI tenemos que seguir viendo otras cosas
 
 # Autor
 
