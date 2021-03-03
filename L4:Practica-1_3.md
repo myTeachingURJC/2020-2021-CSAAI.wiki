@@ -219,17 +219,15 @@ En el **panel central** vemos la **regla de estilo** que se está aplicando al *
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-06.png)
 
--------------------------------------------------------------------------------------------------
+También podemos **editar** el **código css** desde el navegador. Para ello pinchamos en la pestaña **Style Editor**. Se nos abre un editor donde vemos el css. La **línea 6** está **comentada**: es porque hemos **deshabilitado** el borde del cuerpo anteriormente
 
-También podemos **editar** el **código css** desde el navegador. Para ello pinchamos en la pestaña **Style Editor**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-13.png)
-
-Se nos abre un editor donde vemos el css. La **línea 6** está **comentada**: es porque hemos **deshabilitado** el borde del cuerpo anteriormente
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-14.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L04/box-07.png)
 
 **Modificamos** el **color** del borde los párrafos. Lo ponemos por ejemplo en **verde**, cambiando la propiedad **border-color** directamente en el css. Vemos cómo cambia en el navegador
+
+
+-------------------------------------------------------------------------------------------------
+
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-15.png)
 
