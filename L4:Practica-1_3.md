@@ -253,7 +253,7 @@ Continua con la creación de tu CV. Ya tienes todos los ingredientes
 
 Ya sabemos dar propiedes a los diferentes elemento usando CSS. Hay muchísimas propiedades. Para aprenderlas deberás practicar. 
 
-**NOTA**: Al principio CSS puede ser muy frustante porque quieres poner los elementos de una determinada manera en la página y no lo consigues. O se te rompe todo. Paciencia. Si no pone como tú quieres, no pasa nada. Ponlo de otra forma. Y poco a poco irás aprendiendo. Saber manejar bien el estilo da para una asignatura completa, y en CSAAI tenemos que seguir viendo otras cosas
+**NOTA**: Al principio CSS puede ser muy frustante porque quieres poner los elementos de una determinada manera en la página y no lo consigues. O se te rompe todo. Paciencia. Si no se pone como tú quieres, no pasa nada. Ponlo de otra forma. Y poco a poco irás aprendiendo. Saber manejar bien el estilo da para una asignatura completa, y en CSAAI tenemos que seguir viendo otras cosas
 
 # Autor
 
