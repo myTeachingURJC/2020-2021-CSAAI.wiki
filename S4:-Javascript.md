@@ -26,7 +26,8 @@
   * [Ejemplo 6: Detectando un click](#ejemplo-6-detectando-un-click)  
   * [Ejemplo 7: Manejador compacto](#ejemplo-7-manejador-compacto)
   * [Ejemplo 8: Notación => ()](#ejemplo-8--notaci%C3%B3n--)  
-* [Modificando elementos HTML](#modificando-elementos-html)
+* [Modificando elementos HTML](#modificando-elementos-html)  
+  * [Ejemplo 9: Escribiendo texto en un párrafo](#ejemplo-5-escribiendo-texto-en-un-p%C3%A1rrafo))  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
