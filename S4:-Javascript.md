@@ -22,6 +22,7 @@
 * [Plantilla para nuestros proyectos](#plantilla-para-nuestros-proyectos)  
 * [Accediendo a los elementos HTML](#accediento-a-los-elementos-html)  
   * [Ejemplo 5: Leyendo un párrafo](#ejemplo-5-leyendo-un-p%C3%A1rrafo)  
+* [Eventos](#eventos)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
