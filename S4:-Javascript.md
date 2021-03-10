@@ -18,14 +18,12 @@
 
 ## Introducción
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-01.svg)
+
 * Sintáxis derivada de C y Java. No tiene nada que ver con Java
 * Aparición 1995. Netscape. Lenguaje de scripts para navegadores
 * 1997 sale el primer estándar: ECMAScript 
 * Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2020](https://octoverse.github.com/))
-
-TODO: Logo de js (intro-01.svg)
-
------------------------------------------
 
 ## Usos de Javascript
 
@@ -40,6 +38,8 @@ Los **usos** son:
   * El código se ejecuta **dentro del navegador**
 * **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos). Esto se ve en la asignatura [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki) en cuarto curso
 * **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
+
+-----------------------------------------
 
 ## JS en el cliente
 
