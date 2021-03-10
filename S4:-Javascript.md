@@ -30,6 +30,7 @@
   * [Ejemplo 8: Notación => ()](#ejemplo-8--notaci%C3%B3n--)  
 * [Modificando elementos HTML](#modificando-elementos-html)  
   * [Ejemplo 9: Escribiendo texto en un párrafo](#ejemplo-9-escribiendo-texto-en-un-p%C3%A1rrafo)  
+* [Para aprender más...](#para-aprender-m%C3%A1s)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
