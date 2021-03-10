@@ -436,11 +436,11 @@ Lo **ejecutamos** en el navegador y **abrimos la consola**
 
 En esta **animación** lo vemos en funcionamiento. Se hace un click **5 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
 
------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-11.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-11.gif)
 
 Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo
+
+-----------------
 
 ### Ejemplo 3: Manejador compacto
 
