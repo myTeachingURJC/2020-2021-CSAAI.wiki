@@ -228,7 +228,6 @@ Si el nombre del fichero .js es incorrecto o se el navigador no es capaz de enco
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-07.png)
 
-
 ## Ejecución retrasada: defer
 
 El **código javascritpt** se ejecuta según el fichero HTML se va procesando. Puede ocurrir que se comience a ejecutar el programa cuando todavía **no se ha terminado de procesar el fichero HTML**. Esto no es un problema salvo que desde el código js tengamos que acceder al propio documento HTML
@@ -376,8 +375,6 @@ Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
 
 Efectivamente, al ejecutarse el código javascript, ha impreso en la consola lo mismo que había en el párrafo en el HTML
 
------------------
-
 ## Eventos
 
 Javascript es un **lenguaje orientado a eventos**, pensado para **ejecutar acciones** cada vez que ocurren cosas, como un click del ratón, la pulsación de una tecla, la carga de una página, etc
@@ -386,23 +383,25 @@ Las funciones que atienden a esos eventos se denominan **manejadores**. Los elem
 
 ### Ejemplo 6: Detectando un click
 
-Vamos a **configurar un manejador** para que cada vez que se haga **click** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. El **código HTML** es el siguiente (es similar al del ejemplo 1)
+Vamos a **configurar un manejador** para que cada vez que se haga **click** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. El **código HTML** es el siguiente (es similar al del ejemplo 5)
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Ejemplo 2</title>
-    <!-- Código javascript -->
-    <script src="ejemplo-2.js" defer></script>
-  </head>
-  <body>
-    <p id="test">Esto es un párrafo de prueba</p>
-  </body>
-</html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 6</title>
 
+    <script src="Ej-06.js" defer></script>
+</head>
+<body>
+    <p id="test">Esto es un párrafo de prueba</p>
+</body>
+</html>
 ```
+
 El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador
 
 ```javascript
@@ -432,6 +431,8 @@ test.onclick = manejador_parrafo;
 Estamos usando la **función manejador_parrafo** como un **objeto**, y por eso NO usamos manejador_parrafo() con los paréntesis al final. Si se ponen los paréntesis lo que se hace es llamar a la función primero y asignar a onclick el valor devuelto por ella. Es un **ERROR MUY COMUN**
 
 Lo **ejecutamos** en el navegador y **abrimos la consola**
+
+-----------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-10.png)
 
