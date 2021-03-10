@@ -13,7 +13,7 @@
 * [Usos de Javascript](#usos-de-javascript)
 * [JS en el cliente](#js-en-el-cliente)
   * [Objetos disponibles en el navegador](#objetos-disponibles-en-el-navegador)  
-* [Programa hola mundo](#programa-hola-mundo))
+* [Programa hola mundo](#programa-hola-mundo)
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
