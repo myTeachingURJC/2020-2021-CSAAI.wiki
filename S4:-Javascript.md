@@ -38,7 +38,7 @@ Los **usos** son:
   * Interactuar con los documentos HTML
   * Dibujar en la página
   * El código se ejecuta **dentro del navegador**
-* **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos)
+* **JS en servidor**: node.js. Es un lenguaje que se **ejecuta sobre la máquina** (y por tanto se tiene acceso a todos los recursos). Esto se ve en la asignatura [Laboratorio de Tecnologías Audiovisuales en la Web](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki) en cuarto curso
 * **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
 
 ## JS en el cliente
