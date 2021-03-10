@@ -70,8 +70,6 @@ Puesto que **nuestro programa JS se ejecuta en el navegador**, sólo tenemos acc
 * **Recursos del navegador**. Objeto `navigator`. A través de este objeto podemos saber qué elementos están disponibles: sistema de almacenamiento local, webworkers, posicionamiento...
 * **Interfaz con documento HTML**. Objeto `document`: Nodo raiz de nuestro documento HTML. A través de una API accedemos a todos los elementos del DOM (Document Object Model)
 
------------------------------------------
-
 ## Programa Hola Mundo
 
 El programa **hola mundo** en Javascript es el siguiente:
@@ -81,6 +79,8 @@ console.log("¡¡Hola Mundo!!")
 ```
 
 Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. El objeto `console`, que pone el navegador a neustra disposición, contiene el método `log()` para imprimir mensajes en la consola. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
+
+-----------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-01.gif)
 
