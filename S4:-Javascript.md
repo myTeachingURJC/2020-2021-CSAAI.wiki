@@ -49,13 +49,15 @@ Los **usos** son:
 
 * **Programas de ordenador con interfaz web**: [electron](https://electronjs.org/). Aplicaciones multiplataforma (que en realidad son webs locales)
 
------------------------------------------
-
 ## JS en el cliente
 
-En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**
+En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**. Todos nuestros programas JS están asociados a un **fichero HTML** y **SIEMPRE SE EJECUTARÁN EN EL NAVEGADOR**
+
+Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos en local**. Los **ficheros** están en nuestro **ordenador local** y el navegador los cargas desde nuestro disco duro, en vez de hacer peticiones al servidor
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-03.svg)
+
+-----------------------------------------
 
 ### Programa Hola Mundo
 
