@@ -51,6 +51,8 @@ Los **usos** son:
 
 En esta asignatura nos centraremos en usar **JS** para desarrollar la **parte del cliente** y crear **páginas web interactivas**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-03.svg)
+
 ### Programa Hola Mundo
 
 El programa **hola mundo** en Javascript es el siguiente:
