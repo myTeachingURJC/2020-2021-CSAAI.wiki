@@ -539,8 +539,11 @@ En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-12.gif)
 
-# Descarga
+# Para aprender más...
 
+* [30 Days of javascript](https://github.com/Asabeneh/30-Days-Of-JavaScript)
+* [Tutorial de Javascript](https://javascript.info/)
+-Tutorial moderno de javascript: 
 * [Tutorial de Javascript del W3School](https://www.w3schools.com/js/DEFAULT.asp)
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
