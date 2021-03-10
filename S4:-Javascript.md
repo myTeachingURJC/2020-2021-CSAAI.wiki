@@ -71,7 +71,7 @@ Puesto que **nuestro programa JS se ejecuta en el navegador**, sólo tenemos acc
 
 -----------------------------------------
 
-### Programa Hola Mundo
+## Programa Hola Mundo
 
 El programa **hola mundo** en Javascript es el siguiente:
 
@@ -79,7 +79,7 @@ El programa **hola mundo** en Javascript es el siguiente:
 console.log("¡¡Hola Mundo!!")
 ```
 
-Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
+Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. El objeto `console`, que pone el navegador a neustra disposición, contiene el método `log()` para imprimir mensajes en la consola. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-01.gif)
 
