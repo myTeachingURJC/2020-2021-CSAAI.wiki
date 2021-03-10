@@ -178,38 +178,51 @@ Nada más cargarse la página HTML se **ejecuta el código javascript**, que lo 
 
 Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javacript en un fichero separado
 
------------------------------------------
-
 ### Javascript en un fichero externo
 
 Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamos el **atributo src** de la etiqueta `<script>` para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **Ej-03.js**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Hello-03</title>
-    <script src="hello-03.js"></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 3</title>
+
+    <!-- Ejecutar el código js situado en un fichero externo -->
+    <script src="Ej-03.js"></script>
+</head>
+<body>
     <p>Esto es un párrafo del ejemplo 3</p>
-  </body>
+</body>
 </html>
 ```
 
 El **código javascript** es el siguiente:
 
 ```javascript
-// Programa javascript fuera del HTML
-console.log("Estoy fuera del HTML")
-console.log("Se recomienda hacerlo así")
-console.log("-----")
+// Esto son comentarios en Javascript
+// MI primer programa javascript!!
+
+//-- Imprimir tres mensajes en la consola
+console.log("Estoy fuera del HTML");
+console.log("Se recomienda hacerlo así");
+console.log("------");
 ```
+
+En Javascript utilizamos dos símbolos de dividir consecutivos `//` para poner **comentarios** en una línea. Tabién podemos utilizar los mismos comentarios que en CSS:  `/*` para empezar y `*/` para terminar
 
 Al **ejecutarlo** y ver la **consola** obtenemos lo siguinte
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-06.png)
+
+Si el nombre del fichero .js es incorrecto o se el navigador no es capaz de encontrarlo, aparecerá en la **consola** un mensaje como el siguiente
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-07.png)
+
+-----------------------------------------
 
 ### Punto de entrada al cargar la página: main
 
