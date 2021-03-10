@@ -320,11 +320,9 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-08.png)
 
------------------
-
 ## Accediento a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. Accedemos a ellos mediante el objeto `document` que tenemos disponible. Este objeto tiene una serie de métodos para localizar los elementos de nuestro interés. Estos son algunos ejemplos:
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. Accedemos a ellos mediante el objeto `document` que tenemos disponible. Este objeto tiene una serie de **métodos** para localizar los elementos de nuestro interés. Estos son algunos ejemplos:
 
 * **document.getElementById(id)**: Obtener el elemento cuyo identificador es id. Devuelve un único elemento, ya que este identificador debe ser único
 * **document.getElementsByClassName(nombre)**: Obtener un array con todos los elementos que pertenecen a la clase nombre
@@ -336,24 +334,30 @@ Partimos de este **fichero HTML** donde hay un párrafo identificado como "test"
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Ejemplo 1</title>
-    <!-- Código javascript -->
-    <script src="ejemplo-1.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 5</title>
+
+    <script src="Ej-05.js" defer></script>
+</head>
+<body>
+    <!-- Este párrafo está identificado con el nombre "test" -->
     <p id="test">Esto es un párrafo de prueba</p>
-  </body>
+</body>
 </html>
 ```
 
-El **nodo raiz** del documento HTML es el objeto **document**, que tiene una serie de **propiedades** y **métodos** que podemos usar para navegar por los elemento HTML, leerlos y modificarlos. Para localizar el párrafo identificado como **"test"** usamos el método **getElementById('test')**. El texto contenido en un elemento HTML es accesible mediante la **propiedad innerHTML**
+Para localizar el párrafo identificado como **"test"** usamos el método **getElementById('test')**. El texto contenido en un elemento HTML es accesible mediante la **propiedad innerHTML**
 
 Este es el código **javascript** de ejemplo, que se invoca una vez cargada la página. Lo primero que hacemos es **localizar** el párrafo test, y luego **imprimimos su texto**
 
 ```javascript
+
+//-- Tenemos acceso al documento html mediante  
+//-- el objeto document
 
 //-- Leer el párrafo identificado como test
 const test = document.getElementById('test')
@@ -366,9 +370,11 @@ console.log(test.innerHTML)
 
 Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-09.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-09.png)
 
-Efectivamente, al ejecutarse el código javascript, ha impreso en la consolalo mismo que había en el párrafo en el HTML
+Efectivamente, al ejecutarse el código javascript, ha impreso en la consola lo mismo que había en el párrafo en el HTML
+
+-----------------
 
 ## Eventos
 
