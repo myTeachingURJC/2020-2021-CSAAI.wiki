@@ -14,6 +14,7 @@
 * [JS en el cliente](#js-en-el-cliente)
   * [Objetos disponibles en el navegador](#objetos-disponibles-en-el-navegador)  
 * [Programa hola mundo](#programa-hola-mundo)
+* [Ejecutando JS desde nuestros documentos HTML](#ejecutando-js-desde-nuestros-documentos-html)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -84,11 +85,13 @@ Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navega
 
 Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escribimos nuestro código javascript para probarlo
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-02.png)
+
+
 -----------------------------------------
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-02.png)
 
-### Ejecutando JS desde nuestros documentos HTML
+## Ejecutando JS desde nuestros documentos HTML
 
 Existen **tres formas** de enlazar nuestro código javascript con el HTML
 
