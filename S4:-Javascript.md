@@ -5,7 +5,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Jueves, 11-Marzo-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Introducción al lenguaje Javascript
+  * Acceso a los elementos HTML
+  * eventos y funciones de retrollamada (callbacks)
 
 ## Contenido
 
