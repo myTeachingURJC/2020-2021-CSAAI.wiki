@@ -381,9 +381,9 @@ Efectivamente, al ejecutarse el código javascript, ha impreso en la consola lo 
 
 Javascript es un **lenguaje orientado a eventos**, pensado para **ejecutar acciones** cada vez que ocurren cosas, como un click del ratón, la pulsación de una tecla, la carga de una página, etc
 
-Las funciones que atienden a esos eventos se denominan **manejadores**. Los elementos HTML tiene unos atributos para definir estos manejadores. Ya conocemos dos: **onclick** y **onload**
+Las funciones que atienden a esos eventos se denominan **manejadores**. Los elementos HTML tiene unos atributos para definir estos manejadores. Ya conocemos uno: **onclick**
 
-### Ejemplo 2: Detectando un click
+### Ejemplo 6: Detectando un click
 
 Vamos a **configurar un manejador** para que cada vez que se haga **click** sobre el párrafo identificado como **test** se imprima un **mensaje en la consola**. El **código HTML** es el siguiente (es similar al del ejemplo 1)
 
