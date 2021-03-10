@@ -225,71 +225,25 @@ Si el nombre del fichero .js es incorrecto o se el navigador no es capaz de enco
 
 
 ## Ejecución retrasada: defer
------------------------------------------
 
+El **código javascritpt** se ejecuta según el fichero HTML se va procesando. Puede ocurrir que se comience a ejecutar el programa cuando todavía **no se ha terminado de procesar el fichero HTML**. Esto no es un problema salvo que desde el código js tengamos que acceder al propio documento HTML
 
+Para **garantizar** que nuestro código js se empiece a ejecutar una vez que el **fichero html ha sido procesado completamente**, y que por tanto tenemos acceso a él, utilizaremos el atributo defer en la etiqueta `<script>`
 
-Para evitar problemas, conviene que nuestro **código javascript** se **ejecute** una vez que se **ha cargado la página**. Esto lo logramos haciendo que se llame a una **función de nuestro código** cuando ocurre el **evento load**, que indica que la página ya está cargada. Esta primera función de entrada la denominaremos **main()**, y la llamamos usando el atributo **onload** en la etiqueta **body**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Main 1</title>
-    <!-- Código javascript -->
-    <script src="main-1.js"></script>
-  </head>
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
-    <p>Párrafo del ejemplo MAIN 1</p>
-  </body>
-</html>
-
-```
-
-Observa la siguiente línea. Es ahí donde enlazamos con el código en javascript: **nuestro punto de entrada**
-
-```
-<body onload="main()">
-```
-
-En el **fichero** javascript **externo** definimos la función **main()**
-
-```javascript
-//-- Punto de entrada: una vez cargada la página se llama a esta
-//-- funcion: ahí comienza nuestro programa principal
-function main()
-{
-  console.log("La página ya está cargada")
-  console.log("Ahora es seguro ejecutar el código js")
-}
-
-```
-
-Lo **ejecutamos** y abrimos la **consola**:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-07.png)
-
-### Usando el atributo defer
-
-Otra forma de hacer lo mismo, es definir el fichero javascript en la **cabeza del HTML** y utilizar el **atributo defer**. Esto retrasa la ejecución del javascritp hasta que se ha leido el fichero HTML completo
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Main 1</title>
-    <!-- Código javascript -->
-    <!-- Este script se ejecutará una vez
-         leido y procesado el html completo -->
-    <script src="main-1.js" defer></script>
-  </head>
-  <body>
-    <p>Párrafo del ejemplo MAIN 1</p>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 4</title>
+    <script src="Ej-04.js" defer></script>
+</head>
+<body>
+    <p>Párrafo del ejemplo 4</p>
+</body>
 </html>
 ```
 Y este es el código **javascript**
@@ -299,6 +253,8 @@ console.log("La página ya está cargada")
 console.log("Ahora es seguro ejecutar el código js")
 console.log("defer....")
 ```
+
+-----------------
 
 ### Plantilla para nuestros proyectos
 
