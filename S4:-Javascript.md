@@ -144,37 +144,38 @@ Al hacer **click** sobre el párrafo y sobre el enlace obtenemos los mensajes en
 
 Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
 
------------------------------------------
-
 ### Usando la etiqueta <script> 
 
-El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas **<script>** y **</script>**. En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**
+El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas `<script>` y `</script>`. En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Hello-02</title>
-  </head>
-  <body>
-    <p>Esto es un párrafo</p>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 2</title>
+</head>
+<body>
 
-    <!-- Aquí ponemos el código javascript -->
+    <p>Esto es un párrafo...</p>
+
+    <!-- Código Javascript-->
     <script>
-      console.log("Mensaje 1....")
-      console.log("Mensaje 2....")
-      //-- Resto de código javascript...
+        console.log("Mensaje 1...");
+        console.log("Mensaje 2...");
     </script>
-
-  </body>
+</body>
 </html>
 ```
 Al **ejecutarlo** y abrir la **consola** vemos esto
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-05.png)
 
 Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javacript en un fichero separado
+
+-----------------------------------------
 
 #### Javascript en un fichero externo
 
