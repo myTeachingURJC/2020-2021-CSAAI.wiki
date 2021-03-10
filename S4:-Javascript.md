@@ -62,6 +62,8 @@ Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos
 
 Puesto que **nuestro programa JS se ejecuta en el navegador**, sólo tenemos acceso a los **elementos** que este ponga a nuestra disposición. Cuando se ejecutan nuestro programas tenemos **acceso directo** (sin tener que importar nada) a los siguientes **elementos**:
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-05.svg)
+
 * **Consola básica**. Objeto `console`. Nos permite escribir mensajes en la consola
 * **Interfaz gráfica del navegador**. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up)
 * **Recursos del navegador**. Objeto `navigator`. A través de este objeto podemos saber qué elementos están disponibles: sistema de almacenamiento local, webworkers, posicionamiento...
