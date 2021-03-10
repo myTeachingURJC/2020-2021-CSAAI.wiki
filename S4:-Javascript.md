@@ -18,7 +18,7 @@
   * [Desde las etiquetas HTML](#desde-las-etiquetas-html)  
   * [Usando la etiqueta <script>](#usando-la-etiqueta-script)  
   * [Javascript en un fichero externo](#javascript-en-un-fichero-externo)  
-* [Ejecución retrada: defer](#ejecuci%C3%B3n-retrasada-defer)  
+* [Ejecución retrasada: defer](#ejecuci%C3%B3n-retrasada-defer)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
