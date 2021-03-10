@@ -494,23 +494,22 @@ Una vez que hemos localizado el **elemento html**, no sólo podemos **leer sus p
 
 ### Ejemplo 9: Escribiendo texto en un párrafo
 
------------------
-
 Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre otro párrafo. En el **HTML** definimos **dos párrafos**, identificados como **test1** y **test2**:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Ejemplo 5</title>
-    <!-- Código javascript -->
-    <script src="ejemplo-5.js" defer></script>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 9</title>
+    <script src="Ej-09.js" defer></script>
+</head>
+<body>
     <p id="test1">Este es el párrafo test1</p>
     <p id="test2">Haz click aquí para modificar el párrafo 1</p>
-  </body>
+</body>
 </html>
 ```
 Desde el código javascript definimos el **manejador** para que se ejecute al hacer **click** sobre el **párrafo 2**. Dentro del manejador, obtenemos el elemento párrafo 1 y cambiamos su texto asignando uno nuevo a través de la propiedad **innerHTML**
@@ -532,6 +531,8 @@ test2.onclick = () => {
 }
 ```
 Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en el párrafo inferior, el texto del párrafo superior cambia:
+
+-----------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-12.png) 
 
