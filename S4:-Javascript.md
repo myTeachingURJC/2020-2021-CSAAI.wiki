@@ -25,6 +25,7 @@
 * [Eventos](#eventos)  
   * [Ejemplo 6: Detectando un click](#ejemplo-6-detectando-un-click)  
   * [Ejemplo 7: Manejador compacto](#ejemplo-7-manejador-compacto)
+  * [Ejemplo 8: Notación => ()](#ejemplo-8--notaci%C3%B3n--)
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -468,9 +469,7 @@ La **función manejador_párrafo()** ha desaparecido, y se ha incluido directame
 
 El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace click sobre el párrafono, se ejecuta el código console.log("Click sobre el párrafo..."). La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer click en el párrafo
 
------------------
-
-### Ejemplo 4:  Notación () => 
+### Ejemplo 8:  Notación () => 
 
 Existe todavía otra notación más compacta para definir los manejadores, que nos ahorra escribir la palabra clave **function**. Este ejemplo es igual que los dos anteriores, pero usando esta nueva notación
 
@@ -486,6 +485,8 @@ test.onclick = () => {
   console.log("Click sobre el párrafo...")
 }
 ```
+
+-----------------
 
 ## Modificando elementos HTML
 
