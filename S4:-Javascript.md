@@ -24,6 +24,7 @@
   * [Ejemplo 5: Leyendo un párrafo](#ejemplo-5-leyendo-un-p%C3%A1rrafo)  
 * [Eventos](#eventos)  
   * [Ejemplo 6: Detectando un click](#ejemplo-6-detectando-un-click)  
+  * [Ejemplo 7: Manejador compacto](#ejemplo-7-manejador-compacto)
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -440,11 +441,9 @@ En esta **animación** lo vemos en funcionamiento. Se hace un click **5 veces**.
 
 Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra vez desde el comienzo
 
------------------
+### Ejemplo 7: Manejador compacto
 
-### Ejemplo 3: Manejador compacto
-
-En Javascript se usan tanto los eventos, que no hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
+En Javascript se usan tanto los eventos que **NO** hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
 
 ```javascript
 console.log("Ejecutando js...")
@@ -468,6 +467,8 @@ La **función manejador_párrafo()** ha desaparecido, y se ha incluido directame
 ```
 
 El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hace click sobre el párrafono, se ejecuta el código console.log("Click sobre el párrafo..."). La diferencia es que esta **notación** es **más compacta**, y nos **ahorramos** el tener que definir el nombre de una función. Lo cual tiene mucho sentido, porque esta función nunca será llamada desde otro lugar, sino que sólo se ejecuta al hacer click en el párrafo
+
+-----------------
 
 ### Ejemplo 4:  Notación () => 
 
