@@ -233,7 +233,7 @@ Para **garantizar** que nuestro código js se empiece a ejecutar una vez que el 
 
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
