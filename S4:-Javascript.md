@@ -542,6 +542,7 @@ En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la
 
 # Para aprender más...
 
+* [Vanilla Web Projects](https://github.com/bradtraversy/vanillawebprojects)
 * [30 Days of javascript](https://github.com/Asabeneh/30-Days-Of-JavaScript)
 * [Tutorial de Javascript](https://javascript.info/)
 -Tutorial moderno de javascript: 
