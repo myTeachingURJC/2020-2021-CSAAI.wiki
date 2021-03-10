@@ -19,7 +19,7 @@
 
 ## Introducción
 
-¡Vamos a aprender Javascript!. Es un lenguaje de programación que nos permite interactuar con los objetos definidos en nuestros documentos HTML
+¡Vamos a aprender Javascript!. Es un **lenguaje de programación** que nos permite **interactuar** con los objetos definidos en nuestros **documentos HTML**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/intro-01.svg)
 
