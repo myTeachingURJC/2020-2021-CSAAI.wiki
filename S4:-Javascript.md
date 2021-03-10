@@ -63,7 +63,7 @@ Cuando desarrollamos programas en Javascript para las páginas web, **trabajamos
 Puesto que nuestro programa JS se ejecuta en el navegador, sólo tenemos acceso a los elementos que este ponga a nuestra disposición. Cuando se ejecutan nuestro programas tenemos acceso directo (sin tener que importar nada) a los siguientes elementos:
 
 * **Consola básica**. Objeto `console`. Nos permite escribir mensajes en la consola
-* **Interfaz gráfica del navegador. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up)
+* **Interfaz gráfica del navegador**. Objeto `window`. Nos permite acceder a la interfaz gráfica del navegador. Por ejemplo para lanzar una ventana nuevo (pop-up)
 * **Recursos del navegador**. Objeto `navigator`. A través de este objeto podemos saber qué elementos están disponibles: sistema de almacenamiento local, webworkers, posicionamiento...
 * **Interfaz con documento HTML**. Objeto `document`: Nodo raiz de nuestro documento HTML. A través de una API accedemos a todos los elementos del DOM (Document Object Model)
 
