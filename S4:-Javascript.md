@@ -532,11 +532,11 @@ test2.onclick = () => {
 ```
 Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en el párrafo inferior, el texto del párrafo superior cambia:
 
------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-12.png) 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-11.png) 
 
 En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la página aparece el **texto original**
+
+-----------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-13.gif)
 
