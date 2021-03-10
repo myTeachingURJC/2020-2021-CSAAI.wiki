@@ -15,6 +15,8 @@
   * [Objetos disponibles en el navegador](#objetos-disponibles-en-el-navegador)  
 * [Programa hola mundo](#programa-hola-mundo)
 * [Ejecutando JS desde nuestros documentos HTML](#ejecutando-js-desde-nuestros-documentos-html)  
+  * [Desde las etiquetas HTML](#desde-las-etiquetas-html)  
+  * [Usando la etiqueta <script>](#usando-la-etiqueta-script)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -144,7 +146,7 @@ Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACER
 
 -----------------------------------------
 
-#### Usando la etiqueta <script> 
+### Usando la etiqueta <script> 
 
 El navegador ejecutará **cualquier código javascript** delimitado por las etiquetas **<script>** y **</script>**. En este ejemplo se ha incluido **código javascript** en el **cuerpo del HTML** (pero se puede poner también en la cabeza) que muestra un par de mensajes en la **consola**
 
