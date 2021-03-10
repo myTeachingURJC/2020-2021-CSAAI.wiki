@@ -432,11 +432,11 @@ Estamos usando la **función manejador_parrafo** como un **objeto**, y por eso N
 
 Lo **ejecutamos** en el navegador y **abrimos la consola**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-10.png)
+
+En esta **animación** lo vemos en funcionamiento. Se hace un click **5 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
+
 -----------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-10.png)
-
-En esta **animación** lo vemos en funcionamiento. Se hace un click **4 veces**. La primera aparece el mensaje, y en las restantes aparece un número a la izquierda del texto, indicando que se repite el número de veces indicado por el número
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-11.gif)
 
