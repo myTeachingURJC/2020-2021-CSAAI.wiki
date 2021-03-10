@@ -28,7 +28,6 @@
   * [Ejemplo 8: Notación => ()](#ejemplo-8--notaci%C3%B3n--)  
 * [Modificando elementos HTML](#modificando-elementos-html)  
   * [Ejemplo 9: Escribiendo texto en un párrafo](#ejemplo-9-escribiendo-texto-en-un-p%C3%A1rrafo)  
-* TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -536,24 +535,19 @@ Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en
 
 En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la página aparece el **texto original**
 
------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-13.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-12.gif)
 
 # Descarga
+
+* [Tutorial de Javascript del W3School](https://www.w3schools.com/js/DEFAULT.asp)
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
   * [Javascript DOM](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/javascript-dom.pdf)
   * [Javascript eventos](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/js%20eventos.pdf)
 
-
-
-
-------------------------------
-
 # El rincón Friki
 
-* Dibujo vectorial con el programa Inkscape. Formato SVG
+* Ejemplo de creación de un fichero vectorial 2D con Inkscape y cómo convertirlo a 3D en FreeCAD
 
 # Autor
 
