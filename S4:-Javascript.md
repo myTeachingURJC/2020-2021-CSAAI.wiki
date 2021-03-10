@@ -19,6 +19,7 @@
   * [Usando la etiqueta <script>](#usando-la-etiqueta-script)  
   * [Javascript en un fichero externo](#javascript-en-un-fichero-externo)  
 * [Ejecución retrasada: defer](#ejecuci%C3%B3n-retrasada-defer)  
+* [Plantilla para nuestros proyectos](#plantilla-para-nuestros-proyectos)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
