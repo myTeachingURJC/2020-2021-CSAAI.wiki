@@ -173,11 +173,13 @@ Al **ejecutarlo** y abrir la **consola** vemos esto
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-05.png)
 
+Nada más cargarse la página HTML se **ejecuta el código javascript**, que lo único que hace es **imprimir dos mensajes** en la **consola** del navegador
+
 Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** colocar código dentro del HTML. Es preferible situar el código javacript en un fichero separado
 
 -----------------------------------------
 
-#### Javascript en un fichero externo
+### Javascript en un fichero externo
 
 Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamjos el **atributo src** de la etiqueta <script> para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **hello-03.js**
 
