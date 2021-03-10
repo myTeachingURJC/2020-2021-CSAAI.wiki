@@ -254,17 +254,17 @@ console.log("Ahora es seguro ejecutar el código js")
 console.log("defer....")
 ```
 
------------------
-
-### Plantilla para nuestros proyectos
+## Plantilla para nuestros proyectos
 
 Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. La **plantilla HTML** es la siguiente:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plantilla</title>
 
     <!-- Hoja de estilo -->
@@ -272,15 +272,14 @@ Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, o
 
     <!-- Código javascript -->
     <script src="plantilla.js" defer></script>
-  </head>
-
-  <body>
+</head>
+<body>
     <h2>Proyecto plantilla</h2>
-    <p>Plantilla mínima para nuestros proyecos, que tendrán un fichero HTML,
-       uno CSS para la hoja de estilo, y otro para el código JS. Todos
-       por separado
-      </p>
-  </body>
+    <p>Plantilla mínima para nuestros proyectos, que tendrán un 
+        fichero HTML, uno CSS para la hoja de estilo, y otro para el  
+        código JS. Todo por separado
+    </p>
+</body>
 </html>
 ```
 
@@ -316,7 +315,9 @@ console.log("¡Que comiencen los juegos del JS!")
 
 Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-08.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-08.png)
+
+-----------------
 
 ## Accediento a los elementos HTML
 
