@@ -87,10 +87,6 @@ Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escri
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-02.png)
 
-
------------------------------------------
-
-
 ## Ejecutando JS desde nuestros documentos HTML
 
 Existen **tres formas** de enlazar nuestro código javascript con el HTML
@@ -100,26 +96,43 @@ Existen **tres formas** de enlazar nuestro código javascript con el HTML
 El código javascript lo podemos empotrar directamente en las etiquetas HTML. Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **click** de ratón (onclick).  Por otro lado podemos ejecutarlo al **pinchar sobre un enlace**. En este documento se muestran ambas posibilidades:
 
 ```html
+<!-- Ejemplo 1: Código javascript empotrado en las
+     etiquetas de HTML -->
+
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Hello-01</title>
-  </head>
-  <body>
-    <p onclick="console.log('Pulsado sobre Párrafo')">Haz click aquí....</p>
-    <a href="javascript:console.log('Pulsado sobre enlace')">Haz click aqui....</a>
-  </body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejempo 1</title>
+</head>
+<body>
+
+    <!-- Párrafo. Al pulsar en el texto se ejecuta
+         el código javascript indicado en el atributo onclick -->
+    <p onclick="console.log('Pulsado sobre Párrafo');">
+      Párrafo. ¡Haz click sobre mi!
+    </p>
+
+    <!-- Enlace: Al pulsar el enlace se ejecuta el código javascript 
+         indicado en el atributo href -->
+    <a href="javascript:console.log('Pulsado sobre el enlace');">
+         Enlace: Haz click sobre mi!!
+    </a>
+</body>
 </html>
 ```
 Dentro del cuerpo se han definido un **párrafo** y un **enlace**. En el párrafo se ha cambiado el valor del atributo **onclick**:
 
 ```
-onclick="console.log('Pulsado sobre Párrafo')"
+onclick="console.log('Pulsado sobre Párrafo');"
 ```
 Esto significa que cada vez que se genere el **evento click** sobre este **párrafo**, se ejecutará el código javascript que está entrecomillado
 
 Para probarlo lo **abrimos en el navegador**, y sacamos la **consola**
+
+-----------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-03.png)
 
