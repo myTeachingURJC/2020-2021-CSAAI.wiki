@@ -182,7 +182,7 @@ Igual que hemos comentado en el caso anterior, **NO ES UNA BUENA PRÁCTICA** col
 
 ### Javascript en un fichero externo
 
-Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamjos el **atributo src** de la etiqueta <script> para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **hello-03.js**
+Esta es la forma recomendada de hacer: Situar el código javascript en un **fichero separado**. Usamos el **atributo src** de la etiqueta `<script>` para especificar el fichero javascript. En este ejemplo HTML se invoca el código javascript que está situado en el fichero **Ej-03.js**
 
 ```html
 <!DOCTYPE html>
