@@ -488,13 +488,13 @@ test.onclick = () => {
 }
 ```
 
------------------
-
 ## Modificando elementos HTML
 
 Una vez que hemos localizado el **elemento html**, no sólo podemos **leer sus propiedades**, sino que las **podemos modificar**. He incluso se pueden **añadir nuevos elementos HTML** para que se incorporen al **árbol**
 
 ### Ejemplo 9: Escribiendo texto en un párrafo
+
+-----------------
 
 Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre otro párrafo. En el **HTML** definimos **dos párrafos**, identificados como **test1** y **test2**:
 
