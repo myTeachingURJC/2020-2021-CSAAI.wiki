@@ -23,7 +23,7 @@
 * 1997 sale el primer estándar: ECMAScript 
 * Javascript está en el top 1 de lenguajes más usados, en github ([Octoverse, 2020](https://octoverse.github.com/))
 
-TODO: Logo de js
+TODO: Logo de js (intro-01.svg)
 
 -----------------------------------------
 
