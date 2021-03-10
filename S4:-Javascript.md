@@ -323,9 +323,13 @@ Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
 
 ## Accediento a los elementos HTML
 
-Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**
+Desde el **código javascript** tenemos acceso a todos los elementos del árbol HTML mediante el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model): **Modelo de Objetos del documento**. Accedemos a ellos mediante el objeto `document` que tenemos disponible. Este objeto tiene una serie de métodos para localizar los elementos de nuestro interés. Estos son algunos ejemplos:
 
-### Ejemplo 1: Leyendo un párrafo
+* **document.getElementById(id)**: Obtener el elemento cuyo identificador es id. Devuelve un único elemento, ya que este identificador debe ser único
+* **document.getElementsByClassName(nombre)**: Obtener un array con todos los elementos que pertenecen a la clase nombre
+* **document.getelementsByTagName(nombre)**: Obtener un array con todos los elementos que tienen un nombre de etiqueta igual al indicado
+
+### Ejemplo 5: Leyendo un párrafo
 
 Partimos de este **fichero HTML** donde hay un párrafo identificado como "test". Vamos a leerlo desde javascript
 
