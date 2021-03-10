@@ -28,7 +28,7 @@
 
 ## Usos de Javascript
 
-Hay un **nucleo de js** común a todos los usos: la propia definición del lenguaje (ECMAscript 6)
+Hay un **nucleo de js** común a todos los usos: la propia definición del lenguaje ([ECMAscript](https://en.wikipedia.org/wiki/ECMAScript))
 
 Los **usos** son:
 
