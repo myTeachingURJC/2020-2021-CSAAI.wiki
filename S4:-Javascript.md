@@ -95,6 +95,8 @@ Existen **tres formas** de enlazar nuestro código javascript con el HTML
 
 El código javascript lo podemos empotrar directamente en las etiquetas HTML. Por un lado podemos **ejecutar el código** cuando ocurra un **evento**, como un **click** de ratón (onclick).  Por otro lado podemos ejecutarlo al **pinchar sobre un enlace**. En este documento se muestran ambas posibilidades:
 
+* **Ejemplo 1**
+
 ```html
 <!-- Ejemplo 1: Código javascript empotrado en las
      etiquetas de HTML -->
@@ -132,15 +134,15 @@ Esto significa que cada vez que se genere el **evento click** sobre este **párr
 
 Para probarlo lo **abrimos en el navegador**, y sacamos la **consola**
 
------------------------------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-03.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-03.png)
 
 Al hacer **click** sobre el párrafo y sobre el enlace obtenemos los mensajes en la consola
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-04.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-04.gif)
 
 Aunque podemos incluir javascript dentro del HTML, **NO ES BUENA PRÁCTICA HACERLO**. Nosotros siempre situaremos nuestro código en un **fichero separado**. Este estilo empotrado sólo lo utilizaremos una vez en nuestros código: para **llamar a nuestro programa principal** (main)
+
+-----------------------------------------
 
 #### Usando la etiqueta <script> 
 
