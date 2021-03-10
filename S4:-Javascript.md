@@ -80,11 +80,11 @@ console.log("¡¡Hola Mundo!!")
 
 Al ejecutarlo muestra el mensaje "**¡¡Hola mundo!!**" en la consola del navegador. El objeto `console`, que pone el navegador a neustra disposición, contiene el método `log()` para imprimir mensajes en la consola. Para probarlo abrimos el navegador (Por ejemplo Firefox) y en el menú superior derecho pinchamos abrimos la opción de **web developer/Web console**
 
------------------------------------------
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-01.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S04/Images/js-01.gif)
 
 Esto nos abre una console con el **intérprete de Javascript** listo. Ahí escribimos nuestro código javascript para probarlo
+
+-----------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-02.png)
 
