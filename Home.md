@@ -62,7 +62,6 @@
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00)
-* [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
@@ -78,6 +77,7 @@
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco 
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/)). . 2021-Marzo-15: CV en blanco
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer) ([CV](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
+* [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid) ([CV](https://claudio07madrid.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
