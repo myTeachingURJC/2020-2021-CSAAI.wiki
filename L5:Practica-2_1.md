@@ -38,7 +38,7 @@ Programar una **calculadora** en Javascript. Para la interfaz se usará un fiche
 
 La calculadora deberá disponer de un controlador básico que **impida introducir expresiones erroneas** como por ejemplo "1++2". Todas las expresiones a calcular deberán ser de la forma <Número> <Operador> <Número>. El controlador se encargará de no permitir que se introduzcan otras expresiones. 
 
-Deberás incluir en el fichero **README.md** de la práctica 2 un **manual de usuario básico** indicando el funcionamiento de tu calculadora e indicando explícitamente las mejoras que has introducido
+Deberás incluir en el fichero **README.md** de la práctica 2 un **manual de usuario básico** indicando el funcionamiento de tu calculadora e **indicando explícitamente** las **mejoras** que has introducido
 
 ### Mejoras
 
