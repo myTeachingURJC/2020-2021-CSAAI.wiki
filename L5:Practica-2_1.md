@@ -12,6 +12,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Enunciado de la práctica 2 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-2-especificaciones)  
+  * [Mejoras](#mejoras)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Prepara la plantilla para tu CV](#prepara-la-plantilla-para-tu-cv)
