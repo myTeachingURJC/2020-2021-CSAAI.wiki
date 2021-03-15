@@ -59,9 +59,6 @@
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta. Retraso de 10 días
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/)). 2021-Marzo-15 (sin CSS)
-* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
-* [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
-* [FERNANDEZ TORRES, SARA](https://github.com/saraft31) 
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-03: CV: Un encabezado y un párrafo de prueba
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV: (sin estilo). Encabezado y párrafo
@@ -83,8 +80,17 @@
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV. Tarea 2: URL entregada no es la pedida
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Tarea 1. Entrega con retraso de 3 días. Tarea 2: Entrega con retraso ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con con 2 encabezados y 5 párrafos. Sin rellenar 
-* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo con configurado como página web
+
+### Repo no configurado como página web
+
+* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11). Tarea 2: URL incorrecta. No tiene el repo configurado como página web
+
+### URL de la web de las prácticas no enviada
+
+* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara). Tarea 2: No enviada
+* [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar). Tarea 2: No enviada
+* [FERNANDEZ TORRES, SARA](https://github.com/saraft31). Tarea 2: No enviada 
 
 ### A Falta de enviar usuario github
 
