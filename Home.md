@@ -67,10 +67,12 @@
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97)
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc)
+* [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
+
 
 ### A Falta de enviar usuario github
 
-* [ARRIBAS GARCÍA-MAROTO, PABLO]()
+
 * [BARRADO VICENTE, JORGE]()
 * [BEJARANO SIGUENZA, JOSE ANTONIO]()
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO]()
