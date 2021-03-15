@@ -43,6 +43,7 @@
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV](https://christianabadgonzalez.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
@@ -62,7 +63,6 @@
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita)
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26)
-* [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017)
 * [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc)
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97)
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
