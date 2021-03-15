@@ -40,6 +40,7 @@
 ([CV]())
 ([WEB]())
 
+* [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV]())
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
@@ -49,7 +50,6 @@
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis)
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh)
 * [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban)
-* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016)
 * [FERNANDEZ TORRES, SARA](https://github.com/saraft31)
 * [GABARI URIZ, JAVIER](https://github.com/jgabari)
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099)
@@ -77,12 +77,12 @@
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
-* [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
+* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
-* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Entrega con Retraso (10h)
+* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. 2021-Marzo-15: CV en blanco
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Entrega con retraso de 3 días
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Entrega con retraso (6 días)
 
