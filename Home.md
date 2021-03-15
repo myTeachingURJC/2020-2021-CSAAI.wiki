@@ -46,6 +46,7 @@
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96) ([CV](https://narroyoc96.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([CV](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP) ([CV](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P1/))  
+* [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
@@ -59,7 +60,6 @@
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00)
-* [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita)
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26)
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97)
