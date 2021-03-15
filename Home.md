@@ -68,20 +68,20 @@
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
-* [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Entrega con retraso de 3 días
-* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Entrega con Retraso (10h)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera)
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda)
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97)
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz)
-* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Entrega con retraso (6 días)
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario)
+* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Entrega con Retraso (10h)
+* [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Entrega con retraso de 3 días
+* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Entrega con retraso (6 días)
 
 ### A Falta de enviar usuario github
 
