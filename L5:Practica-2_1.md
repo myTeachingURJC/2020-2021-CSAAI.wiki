@@ -126,7 +126,11 @@ Cada vez que **pulsemos sobre el párrafo**, se **cambia el color del fondo**. S
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-01.gif)
 
+Con el ejemplo anterior cargado, si **pinchamos** en el nombre del programa en js, en la parte de la derecha o bien en la pestaña **Debugger** aparece el **depurador**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-02.png)
+
+En el **panel central** vemos el **código javascript**. Al hacer **clicks** en los **números de línea** se establecen **puntos de ruptura** (Breakpoints). Son los luegares donde queremos que la ejecución se detenga y entre en modo paso a paso. **Ponemos uno** en la **línea 8**
 
 
 
