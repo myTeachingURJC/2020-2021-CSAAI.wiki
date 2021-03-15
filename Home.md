@@ -73,7 +73,6 @@
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera)
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda)
-
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz)
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
