@@ -79,7 +79,7 @@
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
-* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([WEB](https://perto97.github.io/2020-2021-CSAAI-Practicas/)) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
+* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Entrega con Retraso (10h)
