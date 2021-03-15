@@ -43,9 +43,10 @@
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV](https://christianabadgonzalez.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96) ([CV](https://narroyoc96.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
+* [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
-* [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
@@ -56,8 +57,6 @@
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox)
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
-* [KANDEL , NIRTIKA](https://github.com/nirtika)
-* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano)
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00)
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita)
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
@@ -80,6 +79,7 @@
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
+* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
