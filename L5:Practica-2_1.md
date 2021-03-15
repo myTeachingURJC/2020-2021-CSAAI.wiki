@@ -50,7 +50,7 @@ Puedes introducir las mejoras adicionales que consideres necesarias. Algunas pro
 
 ## Comprobando elementos en la consola
 
-La **consola del navegador** nos permite **ver el contenido **de todos los **elementos** creados y **modificar** sus valores. Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
+La **consola del navegador** nos permite **ver el contenido** de todos los **elementos** creados y **modificar** sus valores. Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
 
 
 -------------------------------------------
