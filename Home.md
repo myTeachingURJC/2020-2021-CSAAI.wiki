@@ -60,9 +60,7 @@
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/)). 2021-Marzo-15 (sin CSS)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
-* [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
-* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [FERNANDEZ TORRES, SARA](https://github.com/saraft31) 
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-03: CV: Un encabezado y un párrafo de prueba
@@ -78,6 +76,7 @@
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. CV: No tiene web del CV
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla) ([CV](https://raulruizsevilla.github.io/2020-2021-CSAAI-Practicas-/P1/)). 2021-Marzo-15. CV: No tiene web del CV
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid) ([CV](https://claudio07madrid.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
+* [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
@@ -85,6 +84,7 @@
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Tarea 1. Entrega con retraso de 3 días. Tarea 2: Entrega con retraso ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con con 2 encabezados y 5 párrafos. Sin rellenar 
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo con configurado como página web
+* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11). Tarea 2: URL incorrecta. No tiene el repo configurado como página web
 
 ### A Falta de enviar usuario github
 
