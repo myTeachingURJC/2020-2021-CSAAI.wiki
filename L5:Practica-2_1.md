@@ -14,6 +14,7 @@
 * [Enunciado de la práctica 2 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-2-especificaciones)  
   * [Mejoras](#mejoras)  
 * [Comprobando elementos en la consola](#comprobando-elementos-en-la-consola)  
+* [Usando el depurador del navegador](#usando-el-depurador-del-navegador)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Prepara la plantilla para tu CV](#prepara-la-plantilla-para-tu-cv)
