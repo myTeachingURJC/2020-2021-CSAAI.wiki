@@ -53,7 +53,6 @@
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/)). Taarea 2: Entrega una URL no correcta
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
-* [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099)
@@ -79,6 +78,7 @@
 * [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban) ([CV](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco 
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco 
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/)). . 2021-Marzo-15: CV en blanco
+* [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer) ([CV](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [FERNANDEZ TORRES, SARA](https://github.com/saraft31) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV. Tarea 2: URL entregada no es la pedida
