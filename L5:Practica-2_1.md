@@ -57,7 +57,7 @@ La **consola del navegador** nos permite **ver el contenido** de todos los **ele
 -------------------------------------------
 
 
-## Actividades NO guiadas
+## ¡A practicar!
 
 TODO
 
