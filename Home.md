@@ -37,7 +37,10 @@
 
 # Estudiantes
 
-* [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez)
+([CV]())
+([WEB]())
+
+* [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV]())
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
@@ -63,7 +66,6 @@
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26)
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017)
 * [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc)
-* [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97)
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc)
@@ -71,14 +73,16 @@
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera)
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda)
-* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97)
+
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz)
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
-* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario)
+* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([WEB](https://perto97.github.io/2020-2021-CSAAI-Practicas/)) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
+* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
+* [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Entrega con Retraso (10h)
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Entrega con retraso de 3 días
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Entrega con retraso (6 días)
