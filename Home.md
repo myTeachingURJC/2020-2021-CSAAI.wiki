@@ -62,7 +62,6 @@
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00)
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26)
-* [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97)
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
@@ -75,6 +74,7 @@
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-03: CV: Un encabezado y un párrafo de prueba
+* [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV: (sin estilo). Encabezado y párrafo
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
