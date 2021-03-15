@@ -77,6 +77,59 @@ Y por supuesto también podemos **cambiar** directamente **la propiedades del es
 
 ## Usando el depurador del navegador
 
+El navegador incorpora un **depurador** (Debugger) de Javascript que nos permite **ejecutar las instrucciones paso a paso** y comprobar qué está sucenciendo. Es una **herramienta clave** para entender cómo funcionan nuestros programas y sobre todo **encontrar los fallos**
+
+Para mostrar su uso vamos a usar esta **página HTML**, que guardamos en el **fichero Ej-10.html**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 10</title>
+    <script src="Ej-10.js" defer></script>
+</head>
+<body>
+    <p id="test">Haz click en este Párrafo...</p>
+</body>
+</html>
+```
+
+ Y su correspondiente Javascript en el **fichero Ej-10.js**
+
+```js
+console.log("Ejecutnado JS...");
+
+//-- Obtener el párrafo
+const test = document.getElementById('test');
+
+//-- Funcion de retrollamada de la pulsación del párrafo
+test.onclick = () => {
+    console.log("Click!");
+
+    //-- Cambiar el color del fondo...
+    //-- Si no tenía color asignado ponemos amarillo
+    if (test.style.backgroundColor == "") {
+        test.style.backgroundColor = "yellow";
+    }
+    //-- Si ya tiene color se lo quitamos
+    else {
+        test.style.backgroundColor = "";
+    }
+
+}
+```
+
+Cada vez que **pulsemos sobre el párrafo**, se **cambia el color del fondo**. Se alterna entre blanco y amarillo. En esta **animación** lo vemos en funcioamiento
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-01.gif)
+
+
+
+
+
 -------------------------------------------
 
 
