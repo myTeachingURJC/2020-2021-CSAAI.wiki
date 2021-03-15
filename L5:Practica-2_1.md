@@ -11,16 +11,8 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Enunciado de la práctica 1 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-1-especificaciones)  
-* [Github Pages](#github-pages)
-* [La URL principal de tus prácticas](#la-url-principal-de-tus-pr%C3%A1cticas)  
-  * [Añadir la URL a la página principal de tu repositorio](#a%C3%B1adir-la-url-a-la-p%C3%A1gina-principal-de-tu-repositorio)  
-  * [Envíame la URL de tus prácticas por Aula Virtual](#env%C3%ADame-la-url-de-tus-pr%C3%A1cticas-por-aula-virtual)  
-* [Poniendo en marcha el hola_mundo](#poniendo-en-marcha-el-hola_mundo)  
-* [Herramientas para desarrolladores en el navegador](#herramientas-para-desarrolladores-en-el-navegador)  
-  * [Viviendo el código html de las páginas](#viendo-el-c%C3%B3digo-html-de-las-p%C3%A1ginas)  
-  * [Viendo las peticiones y respuestas del protocolo HTTP](#viendo-las-peticiones-y-respuestas-del-protocolo-http)  
-* [Hola Mundo 2](#hola-mundo-2)  
+* [Enunciado de la práctica 2 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-2-especificaciones)  
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
   * [Prepara la plantilla para tu CV](#prepara-la-plantilla-para-tu-cv)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
