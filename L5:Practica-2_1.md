@@ -15,9 +15,7 @@
   * [Mejoras](#mejoras)  
 * [Comprobando elementos en la consola](#comprobando-elementos-en-la-consola)  
 * [Usando el depurador del navegador](#usando-el-depurador-del-navegador)  
-* TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-  * [Prepara la plantilla para tu CV](#prepara-la-plantilla-para-tu-cv)
+* [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
