@@ -130,12 +130,39 @@ Con el ejemplo anterior cargado, si **pinchamos** en el nombre del programa en j
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-02.png)
 
-En el **panel central** vemos el **código javascript**. Al hacer **clicks** en los **números de línea** se establecen **puntos de ruptura** (Breakpoints). Son los luegares donde queremos que la ejecución se detenga y entre en modo paso a paso. **Ponemos uno** en la **línea 8**
+En el **panel central** vemos el **código javascript**. Al hacer **clicks** en los **números de línea** se establecen **puntos de ruptura** (Breakpoints). Son los luegares donde queremos que la ejecución **se detenga** y entre en **modo paso a paso**. Ponemos uno en la **línea 8**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-03.png)
 
+Ahora, cuando se vaya a ejecutar esa línea, **el programa se detendrá**. Lo comprobamos haciendo **click en el párrafo**
 
--------------------------------------------
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-04.png)
 
+Aparece un mensaje indicando que l**a ejecución está detenida+*. Está en la línea 8. Esa línea todavía no se ha ejecutado. Pinchamos en el icono de **Step Over** en la parte superior del panel derecho
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-05.png)
+
+La instrucción **se ejecuta** y se marca la **siguiente instrucción** a ejecutar. A esta acción de ejecutar una instrucción y pasar a la siguiente se le denomina **dar un paso**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-06.png)
+
+Si ahora pinchamos en la **pestaña de la consola**, veremos que efectivamente se ha impreso el mensaje "Click!"
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-07.png)
+
+Volvemos al depurador. **Avanzamos un par de pasos+*, pinchando en **STEP OVER** dos veces, y el fondo del párrafo se pone **amarillo**
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-08.png)
+
+Para **continuar** con la ejecución pulsamos el **botón triangular** situado a la izquierda de step over
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-09.png)
+
+El **breakpoint** sigue en la línea 8, por lo que cuando se reciba otro **evento de click** se **volverá a detener**. Para quitarlo volvemos a pinchar en la línea 8
+
+En esta **animación** se muestra el proceso completo:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-10.gif)
 
 ## ¡A practicar!
 
