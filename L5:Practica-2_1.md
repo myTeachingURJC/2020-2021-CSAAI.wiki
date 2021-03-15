@@ -6,7 +6,8 @@
 * **Fecha**: Martes, 16 de Marzo de 2021
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 2
-  * TODO
+  * Toma de contacto con Javascript
+  * Probar y entender todos los ejemplos vistos
 
 ## Contenido
 
