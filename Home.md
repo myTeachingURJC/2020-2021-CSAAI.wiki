@@ -50,12 +50,12 @@
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda) ([CV](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/)). Taarea 2: Entrega una URL no correcta
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
-* [GARRIDO JUEZ, MARTA](https://github.com/marta6099)
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10)
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
