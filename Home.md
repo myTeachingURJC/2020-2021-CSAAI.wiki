@@ -42,20 +42,18 @@
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV]())
+* [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV](https://christianabadgonzalez.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96)
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
-* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh)
 * [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban)
 * [FERNANDEZ TORRES, SARA](https://github.com/saraft31)
 * [GABARI URIZ, JAVIER](https://github.com/jgabari)
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099)
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10)
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox)
-* [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go)
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
 * [KANDEL , NIRTIKA](https://github.com/nirtika)
@@ -78,6 +76,8 @@
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
+* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
+* [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
