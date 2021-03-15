@@ -48,6 +48,7 @@
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP) ([CV](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P1/))  
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [GARCIA PINEDA, THALIA](https://github.com/thaliapineda) ([CV](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
@@ -67,7 +68,6 @@
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera)
-* [GARCIA PINEDA, THALIA](https://github.com/thaliapineda)
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz)
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
