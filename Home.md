@@ -44,7 +44,8 @@
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV](https://christianabadgonzalez.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96) ([CV](https://narroyoc96.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([WEB](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([CV](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP) ([CV](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P1/))  
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap)
@@ -70,7 +71,6 @@
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda)
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz)
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
-* [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats)
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
