@@ -52,33 +52,21 @@ Puedes introducir las mejoras adicionales que consideres necesarias. Algunas pro
 
 La **consola del navegador** nos permite **ver el contenido** de todos los **elementos** creados y **modificar** sus valores. Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
 
+## Usando el depurador del navegador
 
 -------------------------------------------
 
 
 ## Actividades NO guiadas
 
-### Prepara la plantilla para tu CV
-
-* Tu CV debe estar en la URL: 
-
-> https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/
-
-Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
-
-* Créalo desde 0 (igual que el hola_mundo2.html), para que se vea bien desde el móvil también
-
-* En el cuerpo mete de momento **etiquetas h1** con los diferentes apartados y **etiquetas p** con los párrafos
-* Según vayamos aprendiendo html y css, lo vas completando
+TODO
 
 ## Resumen de tareas a realizar
 
+TODO
+
 - [ ] **Configura** tu repositorio de prácticas como página web
-- [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
-- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual**
-- [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
-- [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
-- [ ] Haz la plantilla de tu CV en **P1/index.html**
+
 
 ## Conclusiones
 
