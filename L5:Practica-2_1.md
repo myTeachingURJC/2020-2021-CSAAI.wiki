@@ -52,6 +52,28 @@ Puedes introducir las mejoras adicionales que consideres necesarias. Algunas pro
 
 La **consola del navegador** nos permite **ver el contenido** de todos los **elementos** creados y **modificar** sus valores. Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
 
+Abrimos la consola del navegador (Ctrl-Shift-K) y tecleamos `test`
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-01.png)
+
+Nos indica que el **elemento test** es un párrafo (tipo p). Si pasamos le curso por encima se resalta el párrafo en el navegador y si se pincha sobre él se abre la pestaña de **Inspector** y tenemos acceso a su estilo
+
+Desde la consola tenemos acceso a **todas las propiedades** del párrafo test. Si escribimos `test.innerHTML` vemos en la consola el contenido del párrafo
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-02.png)
+
+Si **asignamos** un valor nuevo a esta propiedad, el párrafo cambiará:  `test.innerHTML="Párrafo cambiado!!!!"`
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-03.png)
+
+Utilizando el operador `+=` de Javascript podemos añadir otra cadena: `test.innerHTML+="Trozo añadido"`
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-04.png)
+
+Y por supuesto también podemos **cambiar** directamente **la propiedades del estilo**. Por ejemplo vamos a poner **fondo amarillo**: `test.style.background="yellow"`
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-05.png)
+
 ## Usando el depurador del navegador
 
 -------------------------------------------
