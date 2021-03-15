@@ -164,20 +164,42 @@ En esta **animación** se muestra el proceso completo:
 
 ## ¡A practicar!
 
-TODO
+Para practicar con **Javascript** haz desde cero los ejemplos mostrados en la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P2/S4** de tus prácticas. Comprueba su funcionamiento y estúdialos. **Súbelos** al repositorio
+
+Comprueba también el ejemplo 10 mostrado en esta sesión y practica con el depurador
+
+Para seguir avanzando se proponen los siguientes **ejercicios**:
+
+### Ejercicio 1: Botón
+
+Coloca un botón y haz que se imprima un mensaje en la consola cada vez que se pulse
+
+### Ejercicio 2: Botón y párrafo
+
+Modifica el programa anterior para que se imprima un mensaje en un párrafo HTML
+
+### Ejercicio 3: Botón y dígito 1
+
+Modifica el programa anterior para que se añada un '1' al final del párrafo cada vez que se pulse el botón
+
+### Ejercicio 4: Botón y dígito 2
+
+Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por ejemplo el 2). 
+
+Esto todavía no es una calculadora, pero se va acercando 🙂
 
 ## Resumen de tareas a realizar
 
-TODO
-
-- [ ] **Configura** tu repositorio de prácticas como página web
+- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript) en P2/S4
+- [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
+- [ ] Haz el ejemplo 10
+- [ ] Haz los ejercicios del 1 al 4 propuestos en la práctica
+- [ ] Con lo que llevas hecho, piensa cómo podrías hacer una calculadora
 
 
 ## Conclusiones
 
-Ya sabemos cómo configurar nuestro repositorio como servidor web, y colocar fichero html para que sean visibles desde cualquier parte de internet. También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprendiendo html y css
-
-¡¡Ya lo tenemos todo listo para empezar nuestro viaje al mundo web!!
+Ya sabemos **ejecutar** nuestros primeros **programas en Javascript** y cómo mostrar información en la consola. Sabemos cómo añadir texto y cómo depurar los programas. Y también hemos aprendido a reaccionar al evento de **onclick**
 
 # Autor
 
