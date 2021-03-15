@@ -1,14 +1,12 @@
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Portada/Portada.png)
 
-# Sesión Laboratorio 2: Práctica 1-1
+# Sesión Laboratorio 5: Práctica 2-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 18 de Febrero de 2021
+* **Fecha**: Martes, 16 de Marzo de 2021
 * **Objetivos de la sesión**:
-  * Enunciado de la práctica 1
-  * Configuración del respositorio como página web
-  * Tener el "hola mundo" accesible como página web de github
-  * Preparar la plantilla para el CV
+  * Enunciado de la práctica 2
+  * TODO
 
 ## Contenido
 
@@ -33,13 +31,16 @@
 
 ## Introducción
 
-Para familiarizarnos con **HTML**, **CSS**, **Github** y **VSCode** crearemos una página web sencilla: **Tu Currículum**. Será una página pública y accesible a cualquiera desde Github. No incluyas datos personales. Si prefieres no hablar sobre tí, puedes hacer el currículum de un **personaje público** o de **ficción**
+TODO
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/Intro-cv-hermione.png)
+## Enunciado de la Práctica 2 (ESPECIFICACIONES)
 
-En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/index.html) (De la saga de Harry Potter) realizado por [Elena Mª del Río Galera](https://github.com/Elenadr) en el curso 2019-2020 
 
-## Enunciado de la Práctica 1 (ESPECIFICACIONES)
+
+
+
+-------------------------------------------
+
 
 Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2020-2021-CSAAI-Practicas/P1/**
 
