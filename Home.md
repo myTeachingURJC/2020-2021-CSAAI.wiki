@@ -84,7 +84,7 @@
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Tarea 1. Entrega con retraso de 3 días. Tarea 2: Entrega con retraso ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con con 2 encabezados y 5 párrafos. Sin rellenar 
-* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Entrega con retraso (6 días)
+* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo con configurado como página web
 
 ### A Falta de enviar usuario github
 
