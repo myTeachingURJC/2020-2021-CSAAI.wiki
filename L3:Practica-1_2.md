@@ -12,7 +12,6 @@
 ## Contenido
 
 * [¡A practicar!](#a-practicar)
-* [Actividades NO guiadas](#actividades-no-guiadas)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
