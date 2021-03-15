@@ -50,10 +50,12 @@
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda) ([CV](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/)). Taarea 2: Entrega una URL no correcta
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta. Retraso de 10 días
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
+* [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/)). 2021-Marzo-15 (sin CSS)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10)
@@ -61,8 +63,6 @@
 * [IGALLA , HANAE](https://github.com/hanaiga)
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00)
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid)
-* [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26)
-* [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
