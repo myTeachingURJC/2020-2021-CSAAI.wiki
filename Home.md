@@ -65,7 +65,6 @@
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar)
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
-* [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018)
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla)
 * [FERNANDEZ TORRES, SARA](https://github.com/saraft31) 
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: Poco avanzado
@@ -79,7 +78,8 @@
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV en blanco 
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/)). . 2021-Marzo-15: CV en blanco
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer) ([CV](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15. No tiene web del CV
-* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 2021-Marzo-15: No tiene web del CV
+* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([WEB](https://github.com/beavicario/2020-2021-CSAAI-Practicas)). 
+* [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([WEB](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/)). 2021-Marzo-15: No tiene web del CV
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: No tiene web del CV. Tarea 2: URL entregada no es la pedida
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
