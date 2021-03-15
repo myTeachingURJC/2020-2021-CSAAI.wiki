@@ -41,6 +41,7 @@
 ([WEB]())
 
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ABAD GONZALEZ, CHRISTIAN](https://github.com/ChristianAbadGonzalez) ([CV](https://christianabadgonzalez.github.io/2020-2021-CSAAI-Practicas/P1/))
@@ -57,7 +58,6 @@
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15 (Sin CSS)
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/)). 2021-Marzo-15 (sin CSS)
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
-* [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29)
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10)
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry)
 * [IGALLA , HANAE](https://github.com/hanaiga)
