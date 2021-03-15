@@ -31,11 +31,13 @@
 
 ## Introducción
 
-Vamos a practicar la creación de **páginas web interactivas** programando una **calculadura en Javascript**. 
+Vamos a practicar la creación de **páginas web interactivas** programando una **calculadora en Javascript**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/Intro-01.png)
 
+En esta imagen puedes ver [la calculadora](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P2/) creada por [Andres López Recio](Andrea) en el curso 2019-2020. En esta **animación** se muestra su funcionamiento
 
-TODO
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/Intro-02.gif)
 
 ## Enunciado de la Práctica 2 (ESPECIFICACIONES)
 
