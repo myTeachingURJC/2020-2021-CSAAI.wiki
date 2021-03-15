@@ -31,6 +31,10 @@
 
 ## Introducción
 
+Vamos a practicar la creación de **páginas web interactivas** programando una **calculadura en Javascript**. 
+
+
+
 TODO
 
 ## Enunciado de la Práctica 2 (ESPECIFICACIONES)
