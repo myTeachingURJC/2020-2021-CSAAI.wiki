@@ -51,6 +51,7 @@
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry) ([CV](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [FERNANDEZ TORRES, SARA](https://github.com/saraft31) ([CV](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/)). Tarea 2: No enviada 
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta. Retraso de 10 días
@@ -97,7 +98,6 @@
 
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara). Tarea 2: No enviada
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar). Tarea 2: No enviada
-* [FERNANDEZ TORRES, SARA](https://github.com/saraft31). Tarea 2: No enviada 
 
 ### A Falta de enviar usuario github
 
