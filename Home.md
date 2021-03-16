@@ -55,11 +55,11 @@
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/))
 
 ### Páginas CV sin css y apenas contenido
 
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/))
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))
