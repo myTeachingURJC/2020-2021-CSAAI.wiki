@@ -41,6 +41,8 @@ La calculadora deberá disponer de un controlador básico que **impida introduci
 
 Deberás incluir en el fichero **README.md** de la práctica 2 un **manual de usuario básico** indicando el funcionamiento de tu calculadora e **indicando explícitamente** las **mejoras** que has introducido
 
+La calculadora deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P2/** 
+
 ### Mejoras
 
 Puedes introducir las mejoras adicionales que consideres necesarias. Algunas propuestas de mejora son:
