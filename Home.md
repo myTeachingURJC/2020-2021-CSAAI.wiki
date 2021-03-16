@@ -64,9 +64,10 @@
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
 
-### Página CV no empezada a 2021-Marzo-15
+### Página CV no empezado a 2021-Marzo-15
 
 
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))
@@ -81,19 +82,14 @@
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/)).
-* [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: URL entregada no es la pedida
+* [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))
-
-### Entregas retrasadas
-
-* [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) Tarea 1: Entrega con Retraso (10h). ([WEB](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/)). Tarea 2: Entrega con retraso. URL Web entregada no es la pedida. ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con un encabezado y tres párrafos
-* [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado). Tarea 1. Entrega con retraso de 3 días. Tarea 2: Entrega con retraso ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)). 2021-Marzo-15: CV con con 2 encabezados y 5 párrafos. Sin rellenar 
 
 ### Repo no configurado como página web
 
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario). Tarea 2: URL incorrecta. No tiene repo configurado como página web
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
-
 
 ### URL de la web de las prácticas no enviada
 
