@@ -51,10 +51,10 @@
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry) ([CV](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [FERNANDEZ TORRES, SARA](https://github.com/saraft31) ([CV](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/)). Tarea 2: No enviada 
-* [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
-* [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta
-* [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: Entrega una URL no correcta. Retraso de 10 días
+* [FERNANDEZ TORRES, SARA](https://github.com/saraft31) ([CV](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/))
+* [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))
 
 ### Páginas CV sin css y apenas contenido
 
@@ -82,6 +82,7 @@
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/)).
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/)). Tarea 2: URL entregada no es la pedida
+* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))
 
 ### Entregas retrasadas
 
@@ -92,7 +93,7 @@
 
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario). Tarea 2: URL incorrecta. No tiene repo configurado como página web
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
-* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11). Tarea 2: URL incorrecta. No tiene el repo configurado como página web
+
 
 ### URL de la web de las prácticas no enviada
 
