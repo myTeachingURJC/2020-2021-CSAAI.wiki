@@ -57,6 +57,9 @@
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))
+* [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))
+
 
 ### Páginas CV sin css y apenas contenido
 
@@ -71,12 +74,10 @@
 
 
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban) ([CV](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer) ([CV](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla) ([CV](https://raulruizsevilla.github.io/2020-2021-CSAAI-Practicas-/P1/))
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid) ([CV](https://claudio07madrid.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))
