@@ -65,7 +65,7 @@
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))
-* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) 2021-Marzo-15. CV en blanco
+* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/))
 
 ### Página CV no empezado a 2021-Marzo-15
 
