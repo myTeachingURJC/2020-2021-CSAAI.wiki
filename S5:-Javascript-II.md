@@ -630,36 +630,28 @@ Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. 
 Este es un ejemplo de **array de cadenas**:
 
 ```javascript
-var identificador = ["display", "boton1", "boton2"];
+const identificador = ["display", "boton1", "boton2"];
 ```
 
 Accedemos a los elementos usando su **índice**. El primer elemento es el 0. Así, el elemento identificador[0] representa a la cadena "display". El atributo **length** nos da su tamaño
 
 Los arrays los podemos **recorrer** de diversas formas. Este ejemplo recorre los tres identificadores anteriores e imprime sus cadenas
 
-```javascript
-for (i=0; i<identificador.length; i++) {
+```js
+for (i=0; i < identificador.length; i++) {
   console.log(identificador[i])
 }
 ```
+O utilizando el método **forEach()**, que ejecuta la función de callback para cada elemento del array
 
-Otras forma es con **forEach**. Es un método que invoca a la función de retrollamada para cada uno de los elementos
+```js
 
-```javascript
-function mi_funcion(value) 
-{
-  console.log(value);
-}
-identificador.forEach(mi_funcion);
+identificador.forEach((element, index)=>{
+  console.log(element);
+});
 ```
 
-Esto se puede poner de forma **más compacta** así:
-
-```javascript
-identificador.forEach((value) => {console.log(value)})
-```
-
-* **Más información** sobre los arrays en [El tutorial del W3School](https://www.w3schools.com/js/js_arrays.asp)
+El **número de elementos** de un array lo obtenemos con el **método length**
 
 ## Calculadora
 
