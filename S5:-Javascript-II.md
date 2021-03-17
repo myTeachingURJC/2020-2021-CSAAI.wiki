@@ -133,9 +133,11 @@ En esta **animación** lo vemos en acción:
 
 Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**
 
-Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **estructurar nuestro código** para que sea **más fácilmente reutilizable**
+Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **estructurar nuestro código** para que sea **más fácilmente reutilizable**. Se pueden crear de tres maneras:
 
-Los objetos se pueden crear directamente en el código javascript: **objetos literales**, o bien a través de **funciones constructoras**
+* Directamente al **crear una variable**, utilizando las llaves `{}`. Se denominan **objetos literales**
+* Mediante una **función constructora**
+* Mediante una **clase**
 
 ### Objetos literales
 
