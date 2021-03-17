@@ -142,25 +142,45 @@ Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **e
 
 ### Objetos literales
 
-Partimos del ejemplo anterior del **contador** y lo rehacemos de la siguiente manera. Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**
+Los objetos literales se crean al definir variables (let) o constantes (const). Entre llaves `{}` se sitúan los pares `nombre:valor`. La sintáxis genérica es la siguiente:
 
-Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo
+```js
+{
+  nombre1: valor,
+  nombre2: valor2,
+  nombre3: valor3,
+  ...
+}
+```
+
+Donde los **valores** puede ser **variables**, **constantes**, otros **objetos** o **funciones**. Las funciones situadas dentro de un objeto se denominan **métodos**
+
+#### Ejemplo 3: Contador con objeto literal
+
+Vamos a **reestructurar** el Ejemplo 1 para usar objetos. Antes usábamos la variable **cont** para almacenar el contador. Ahora lo rehacemo de la siguiente manera:
+
+* Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**
+
+* Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo
 
 El **fichero HTML** sigue siendo el mismo que antes:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Contador 03</title>
-    <script src="counter-03.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-03.js" defer></script>
+    <title>Ejemplo 3</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" id="boton">INC</button>
-  </body>
+</body>
 </html>
+
 ```
 
 y este es el fichero **javascript**:
@@ -194,6 +214,8 @@ gui.boton.onclick = () => {
 La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decremente**, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
 
 Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meterlas dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+
+-----------------------------------------------
 
 ### Añadiendo un botón de decremento
 
