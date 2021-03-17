@@ -21,6 +21,7 @@
 * [Trabajando con objetos](#trabajando-con-objetos)  
   * [Objetos literales](#objetos-literales)  
     * [Ejemplo 3: Contador con objeto literal](#ejemplo-3-contador-con-objeto-literal)  
+    * [Ejemplo 4: Contador de incremento/decremento](#ejemplo-4-contador-de-incrementodecremento)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
