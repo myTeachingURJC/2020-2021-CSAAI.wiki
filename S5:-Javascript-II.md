@@ -25,6 +25,7 @@
   * [Constructores](#constructores)  
     * [Ejemplo 5: Dos contadores con incremento/decremento](#ejemplo-5-dos-contadores-con-incrementodecremento)  
   * [Clases](#clases)  
+    * [Ejemplo 6: Clase counter](#ejemplo-6-clase-counter)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
