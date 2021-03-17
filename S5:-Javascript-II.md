@@ -482,7 +482,7 @@ clearInterval(t1)
 
 Vamos a implementar un cronómetro que me muestre en la pantalla el número **centésimas**, **segundos** y **minutos** transcurridos. En este cronómetro definimos tres acciones: Comenzar (start), parar (stop) y poner a cero (reset). Lo modelamos como una **clase** que tiene con estos tres **métodos definidos**
 
-Esta clase la metemos en el fichero **crono.js**:
+Esta **clase** la metemos en el fichero **crono.js**:
 
 ```js
 //-- Clase cronómetro
