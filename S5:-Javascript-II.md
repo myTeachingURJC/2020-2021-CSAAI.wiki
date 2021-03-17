@@ -33,24 +33,22 @@ Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que
 
 ### Ejemplo 1: Contador de pulsaciones de un botón
 
-----------------------------------------------------------------------------
-
-
  En el fichero **HTML** tenemos un párrafo que hace las veces de **display**, y un **botón** para incrementar el contador
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Contador 1</title>
-    <script src="counter-01.js" defer>
-    </script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-01.js" defer></script>
+    <title>Ejemplo 1</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" id="boton">INC</button>
-  </body>
+</body>
 </html>
 ```
 
@@ -84,6 +82,9 @@ boton.onclick = () => {
 Primero obtenemos todos los elementos de la **interfaz gráfica** que necesitamos: el **display** y el **pulsador**. Luego definimos una **variable contador**, inicializada a **0**. Finalmente modificamos la **función de retrollamada** del botón para que cada vez que se apriete se **incremente el contador** y se introduzca su valor en el display
 
 Lo **lanzamos** en el navegador, y tras darle cuatro veces al pulsador tendríamos lo siguiente:
+
+
+----------------------------------------------------------------------------
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-01.png)
 
