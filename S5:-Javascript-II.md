@@ -23,17 +23,18 @@
 
 ## Introducción
 
-
-
-----------------------------------------------------------------------------------------
-
-## Introducción
-
 Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a poco ampliando
 
 ## Contando clicks
 
-Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**. En el fichero **HTML** tenemos un párrafo que hace las veces de **display**, y un **botón** para incrementar el contador
+Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**.
+
+### Ejemplo 1: Contador de clicks en la consola
+
+----------------------------------------------------------------------------
+
+
+ En el fichero **HTML** tenemos un párrafo que hace las veces de **display**, y un **botón** para incrementar el contador
 
 ```html
 <!DOCTYPE html>
