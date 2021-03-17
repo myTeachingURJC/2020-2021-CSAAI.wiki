@@ -28,6 +28,7 @@
     * [Ejemplo 6: Clase counter](#ejemplo-6-clase-counter)  
 * [Cronometrando con Setinterval](#cronometrando-con-setinterval)  
   * [Ejemplo 7: Cronómetro](#ejemplo-7-cron%C3%B3metro)  
+* [Arrays](#Arrays)
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
