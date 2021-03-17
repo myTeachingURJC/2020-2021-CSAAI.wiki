@@ -288,33 +288,35 @@ Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y
 
 Los objetos literales son muy cómodos, pero son **únicos**. Sólo hay uno por cada declaración. En muchas ocasiones necesitaremos utilizar **más copias** del mismo objeto. O incluso crear los **objetos bajo demanda**, según los vayamos necesitando
 
------------------------------------------------
+#### Ejemplo 5: Dos contadores con incremento/decremento
 
-El **objeto contador** lo hemos declarado como un **objeto literal**: sólo hay uno. Se suele hacer así cuando hay que estructurar un elemento que es único. Sin embargo, lo normal es tener que crear **varios objetos**. Modificaremos el ejemplo anterior para tener **2 contadores**, cada uno controlado por sus 2 teclas de incremento y decremento. Los constructores se definen como **funciones**, y se crean usando la palabra reservada **new**
+Modificaremos el ejemplo anterior para incluir **dos contadores**, cada uno controlado con sus propias teclas de incremento/decremento. Para ello hay que definir el **constructor** del contador y luego crear los objetos a través de ese constructor, usando la palabra reservada **new**
 
 El fichero **HTML** es:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Contador 05</title>
-    <script src="counter-05.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-05.js" defer></script>
+    <title>Ejemplo 5</title>
+</head>
+<body>
     <p id="display1">0</p>
     <button type="button" id="boton_inc1">INC</button>
     <button type="button" id="boton_dec1">DEC</button>
+    
     <p id="display2">0</p>
     <button type="button" id="boton_inc2">INC</button>
     <button type="button" id="boton_dec2">DEC</button>
-  </body>
+</body>
 </html>
 ```
 
 Y este es el nuevo **javascript**. La **función counter** es el **constructor**. Devuelve un objeto contador. Como argumento se le pasa el **display** a usar para cada contador creado. Se almacena en el interior del objecto y se usa cada vez que se llama al **método inc** para modificar su valorjs
-
 
 ```js
 console.log("Ejecutando JS...");
@@ -376,7 +378,6 @@ gui.boton_inc2.onclick = () => {
 gui.boton_dec2.onclick = () =>{
   c2.inc(-1);
 }
-
 ```
 Esta es la pinta que tiene la **interfaz**
 
@@ -387,6 +388,8 @@ y en esta **animación** se muestra su **funcionamiento**
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-06.gif)
 
 Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**
+
+-----------------------------------------------
 
 ## Cronometrando con setInterval
 
