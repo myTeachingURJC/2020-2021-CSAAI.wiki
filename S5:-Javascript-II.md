@@ -132,7 +132,6 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-02.gif)
 
-----------------------------------------------------------------------------
 
 ## Trabajando con objetos
 
@@ -389,6 +388,63 @@ y en esta **animación** se muestra su **funcionamiento**
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-06.gif)
 
 Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**
+
+### Clases
+
+A partir del 2015, se incluyó la posibilidad de **utilizar clases**, que nos permiten definir la estructura de los objetos, de forma similar a como se hace en otros lenguajes de programación
+
+La **sintáxis** de la clase es la siguiente:
+
+```js
+class nombre_clase {
+  
+  //-- Constructor de la clase
+  constructor() {
+    //.....
+    //... Definición de las propiedades
+  }
+
+  //-- Métodos
+  metodo1() {
+    //...
+  }
+
+  metodo2() {
+    //...
+  }
+
+}
+``` 
+
+#### Ejemplo 6: Clase counter
+
+Vamos a modificar el ejemplo 5 para utilizar la **clase counter**. Sólo tenemos que sustituir la **función constructora counter** que teníamos antes por la nueva clase. El resto del código es igual
+
+```js
+//-- Clase counter para crear contadores
+//-- Hay que pasarle como parámetro en el constructor  
+//-- el display usado
+class counter {
+
+    //-- Constructor del objeto
+    //-- Inicializacion de las propiedades
+    constructor(display) {
+
+        //-- Valor del contador
+        this.valor = 0;
+
+        //-- Almacenar su display
+        this.display = display;
+    }
+
+    //-- Método inc para actualizar el contador
+    //-- Y mostrarlo en el display
+    inc(value) {
+        this.valor += value;
+        this.display.innerHTML = this.valor;
+    }
+}
+``` 
 
 -----------------------------------------------
 
