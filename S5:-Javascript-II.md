@@ -217,8 +217,6 @@ La **función de retrollamada** del botón ahora sólo tiene que llamar al méto
 
 Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meterlas dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
 
------------------------------------------------
-
 #### Ejemplo 4: Contador de incremento/decremento
 
 Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada vez que se pulse. Por un lado **modificamos el HTML** para añadir el nuevo elemento:
@@ -226,17 +224,19 @@ Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Contador 04</title>
-    <script src="counter-04.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-04.js" defer></script>
+    <title>Ejemplo 4</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" id="boton_inc">INC</button>
     <button type="button" id="boton_dec">DEC</button>
-  </body>
+</body>
 </html>
 ```
 
@@ -282,6 +282,8 @@ En la interfaz aparecen ahora los **dos botones**:
 Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y decrementamos el contador
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-4.gif)
+
+-----------------------------------------------
 
 ### Constructores
 
