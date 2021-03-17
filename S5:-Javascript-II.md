@@ -218,7 +218,7 @@ Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por 
 
 -----------------------------------------------
 
-### Añadiendo un botón de decremento
+#### Ejemplo 4: Contador de incremento/decremento
 
 Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada vez que se pulse. Por un lado **modificamos el HTML** para añadir el nuevo elemento:
 
