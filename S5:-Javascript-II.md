@@ -619,7 +619,7 @@ Por último, en el **fichero HTML** tenemos que indicarle que cargue los **dos f
 
 Este es un ejemplo de **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/crono-01.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S05/Images/crono-01.gif)
 
 -----------------------------------------------
 
