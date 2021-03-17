@@ -639,7 +639,7 @@ Accedemos a los elementos usando su **√≠ndice**. El primer elemento es el 0. As√
 Los arrays los podemos **recorrer** de diversas formas. Este ejemplo recorre los tres identificadores anteriores e imprime sus cadenas
 
 ```js
-for (i=0; i < identificador.length; i++) {
+for (let i=0; i < identificador.length; i++) {
   console.log(identificador[i])
 }
 ```
