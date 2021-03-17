@@ -18,6 +18,7 @@
 * [Contando clicks](#contando-clicks)  
   * [Ejemplo 1: Contador de pulsaciones de un botón](#ejemplo-1-contador-de-pulsaciones-de-un-bot%C3%B3n)  
   * [Ejemplo 2: Añadiendo los clicks al párrafo](#ejemplo-2-a%C3%B1adiendo-los-clicks-al-p%C3%A1rrafo)  
+* [Trabajando con objetos](#trabajando-con-objetos)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
