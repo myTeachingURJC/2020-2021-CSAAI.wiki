@@ -20,6 +20,7 @@
   * [Ejemplo 2: Añadiendo los clicks al párrafo](#ejemplo-2-a%C3%B1adiendo-los-clicks-al-p%C3%A1rrafo)  
 * [Trabajando con objetos](#trabajando-con-objetos)  
   * [Objetos literales](#objetos-literales)  
+    * [Ejemplo 3: Contador con objeto literal](#ejemplo-3-contador-con-objeto-literal)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
