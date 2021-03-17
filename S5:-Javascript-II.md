@@ -17,6 +17,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Contando clicks](#contando-clicks)  
   * [Ejemplo 1: Contador de pulsaciones de un botón](#ejemplo-1-contador-de-pulsaciones-de-un-bot%C3%B3n)  
+
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -91,9 +92,9 @@ Y en esta **animación** lo vemos en **acción**:
 
 ----------------------------------------------------------------------------
 
-### Añadiendo los clicks al párrafo
+### Ejemplo 2: Añadiendo los clicks al párrafo
 
-Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. Basta con usar el **operador de añadir** cadenas **+=**
+Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. Basta con usar el **operador de añadir** cadenas: `+=`
 
 ```js
 //-- Contador de clicks de boton
