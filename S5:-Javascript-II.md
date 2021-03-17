@@ -31,6 +31,7 @@
 * [Arrays](#Arrays)  
 * [Calculadora](#calculadora)  
   * [Agrupando los botones por clase](#agrupando-los-botones-por-clase)  
+  * [Ejemplo 8: Agrupando los botones por clase](#ejemplo-8-agrupando-los-botones-por-clase)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
