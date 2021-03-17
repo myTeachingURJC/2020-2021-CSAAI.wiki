@@ -286,6 +286,8 @@ Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y
 
 ### Constructores
 
+Los objetos literales son muy cómodos, pero son **únicos**. Sólo hay uno por cada declaración. En muchas ocasiones necesitaremos utilizar **más copias** del mismo objeto. O incluso crear los **objetos bajo demanda**, según los vayamos necesitando
+
 -----------------------------------------------
 
 El **objeto contador** lo hemos declarado como un **objeto literal**: sólo hay uno. Se suele hacer así cuando hay que estructurar un elemento que es único. Sin embargo, lo normal es tener que crear **varios objetos**. Modificaremos el ejemplo anterior para tener **2 contadores**, cada uno controlado por sus 2 teclas de incremento y decremento. Los constructores se definen como **funciones**, y se crean usando la palabra reservada **new**
