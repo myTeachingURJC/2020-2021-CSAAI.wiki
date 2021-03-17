@@ -550,7 +550,7 @@ class Crono {
 }
 ```
 
-El objeto crono tiene cuatro métodos: 
+El objeto crono tiene **cuatro métodos**: 
 * **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
 * **start()**: Arrancar el cronómetro. Se encarga de llamar a **setInterval**, pero sólo una vez. e usa el atributo timer para saber si ya estaba en marcha o no
 * **stop()**: Parar el cronómetro. Se elimina el temporizador, si es que estaba lanzado
