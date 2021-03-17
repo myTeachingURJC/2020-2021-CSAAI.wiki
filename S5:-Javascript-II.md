@@ -711,7 +711,7 @@ Al **ejecutarlo**, vemos en la **consola** sus valores:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-01.png)
 
-### Estableciendo la misma función de retrollamada para los miembros de una clase
+### Ejemplo 9: Función de retrollamada para todos los miembros de una clase
 
 Ahora que sabemos recorrer todos los elementos de la misma clase, basta con **establecer la función de retrollamada** dentro del **bucle**. Así conseguimos que se llame a esa función cuando se pulse cualquier de los botones de la misma clase
 
