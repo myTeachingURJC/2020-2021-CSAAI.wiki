@@ -90,8 +90,6 @@ Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
-----------------------------------------------------------------------------
-
 ### Ejemplo 2: Añadiendo los clicks al párrafo
 
 Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. Basta con usar el **operador de añadir** cadenas: `+=`
@@ -115,8 +113,8 @@ boton.onclick = () => {
   //-- Incrementar contador
   cont += 1;
 
-  //-- Añadir el numero al párrafo
-  display.innerHTML += " " + cont;
+  //-- Actualizar el display
+  display.innerHTML += ' ' + cont;
 }
 ```
 
@@ -127,6 +125,8 @@ Lo que veremos en el párrafo es similar a esto. Cada vez que hacemos click el *
 En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-02.gif)
+
+----------------------------------------------------------------------------
 
 ## Creando objetos
 
