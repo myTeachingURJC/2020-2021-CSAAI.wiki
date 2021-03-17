@@ -729,12 +729,12 @@ function digito(value)
   console.log("Valor: " + value);
 }
 
-for (let i=0; i<botones.length; i++) {
+for (let boton of botones) {
 
   //-- Establecer la funcion de llamada del boton i
   //-- El parámetro ev.target contiene el boton
   //-- que ha recibido el click
-  botones[i].onclick = (ev) => {
+  boton.onclick = (ev) => {
     digito(ev.target.value)
   }
 }
@@ -748,18 +748,20 @@ Lo interesante de este método, es que ahora podemos **añadir otro botón** de 
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Prueba de Botones</title>
-    <script src="botones-02.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-09.js" defer></script>
+    <title>Ejemplo 9</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" value="1" class="digito">1</button>
     <button type="button" value="2" class="digito">2</button>
     <button type="button" value="3" class="digito">3</button>
-  </body>
+</body>
 </html>
 ```
 
@@ -767,9 +769,6 @@ Simplemente hemos añadido un nuevo botón en el HTML. Ahora **recargamos** la p
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-03.png)
 
-
-
-----------------------------------------------------------------------------------------
 
 # El rincón Friki
 
