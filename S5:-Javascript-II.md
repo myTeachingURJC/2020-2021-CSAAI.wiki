@@ -128,9 +128,15 @@ En esta **animación** lo vemos en acción:
 
 ----------------------------------------------------------------------------
 
-## Creando objetos
+## Trabajando con objetos
 
 Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**
+
+Los **objetos** los usamos para **organizar datos**, **agrupar variables** y **estructurar nuestro código** para que sea **más fácilmente reutilizable**
+
+Los objetos se pueden crear directamente en el código javascript: **objetos literales**, o bien a través de **funciones constructoras**
+
+### Objetos literales
 
 Partimos del ejemplo anterior del **contador** y lo rehacemos de la siguiente manera. Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**
 
