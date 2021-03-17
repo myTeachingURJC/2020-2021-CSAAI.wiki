@@ -651,7 +651,7 @@ identificador.forEach((element, index)=>{
 });
 ```
 
-O con esta construcciones, que recorre todo los objetos del array:
+O con esta construcción, que recorre todo los objetos del array:
 
 ```js
 for (let element of identificador) {
