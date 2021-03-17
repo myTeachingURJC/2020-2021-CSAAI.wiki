@@ -559,7 +559,7 @@ El objeto crono tiene tres métodos:
 La aplicación del cronómetro la definimos en el fichero **Ej-07.js**
 
 ```js
-/-- Elementos de la gui
+//-- Elementos de la gui
 const gui = {
     display : document.getElementById("display"),
     start : document.getElementById("start"),
