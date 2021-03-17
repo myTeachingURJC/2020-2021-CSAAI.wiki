@@ -449,8 +449,6 @@ class counter {
 }
 ``` 
 
------------------------------------------------
-
 ## Cronometrando con setInterval
 
 En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto **tiempo**
@@ -479,7 +477,11 @@ Para **desactivarlo** hay que llamar a la **funcion clearInterval** y pasarle co
 clearInterval(t1)
 ```
 
-### Ejemplo: Cronómetro
+### Ejemplo 7: Cronómetro
+
+-----------------------------------------------
+
+
 
 Vamos a usar **setInterval** para crear un **cronómetro con dos botones**, uno para **arrancar** y otro para **parar**. Para ponerlo a cero hay que **recargar la página**. Empezamos por el **html**:
 
