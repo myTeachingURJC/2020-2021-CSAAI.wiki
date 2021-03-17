@@ -480,117 +480,148 @@ clearInterval(t1)
 
 ### Ejemplo 7: Cronómetro
 
------------------------------------------------
+Vamos a implementar un cronómetro que me muestre en la pantalla el número **centésimas**, **segundos** y **minutos** transcurridos. En este cronómetro definimos tres acciones: Comenzar (start), parar (stop) y poner a cero (reset). Lo modelamos como una **clase** que tiene con estos tres **métodos definidos**
 
-
-
-Vamos a usar **setInterval** para crear un **cronómetro con dos botones**, uno para **arrancar** y otro para **parar**. Para ponerlo a cero hay que **recargar la página**. Empezamos por el **html**:
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Cronometro 1</title>
-    <script src="crono-01.js" defer></script>
-  </head>
-  <body>
-    <p id="display">0</p>
-    <button type="button" id="start">Start</button>
-    <button type="button" id="stop">Stop</button>
-  </body>
-</html>
-```
-
-Sólo definimos un párrafo que hace de **display**, y los **dos botones**, identificador como **start** y **stop**. El código **javascript** es el siguiente:
+Esta clase la metemos en el fichero **crono.js**:
 
 ```js
-//-- Cronometro
-console.log("Ejecuitando JS...");
+//-- Clase cronómetro
+class Crono {
 
-//-- Elementos de la gui
-const gui = {
-  display : document.getElementById("display"),
-  start : document.getElementById("start"),
-  stop : document.getElementById("stop"),
-}
+    //-- Constructor. Hay que indicar el 
+    //-- display donde mostrar el cronómetro
+    constructor(display) {
+        this.display = display;
 
-//-- Objeto cronometro
-const crono = {
-
-  //-- Elemento donde mostrar el cronometro
-  display : gui.display,
-
-  //-- Tiempo
-  cent : 0,  //-- Centesimas
-  seg: 0,    //-- Segundos
-  min: 0,    //-- Minutos
-
-  //-- Temporizador
-  timer : null,
-
-  //-- Funcion que se ejecuta cada centesima
-  tic : function() {
-
-    //-- Incrementar en una centesima
-    this.cent += 1;
-
-    //-- 100 centésimas hacen 1 segundo
-    if (this.cent == 100) {
-      this.seg += 1;
-      this.cent = 0;
+        //-- Tiempo
+        this.cent = 0, //-- Centésimas
+        this.seg = 0,  //-- Segundos
+        this.min = 0,  //-- Minutos
+        this.timer = 0;  //-- Temporizador asociado
     }
 
-    //-- 60 segundos hacen un minuto
-    if (this.seg == 60) {
-      this.min = 1;
-      this.seg = 0;
+    //-- Metodo que se ejecuta cada centésima
+    tic() {
+        //-- Incrementar en una centesima
+        this.cent += 1;
+
+        //-- 100 centésimas hacen 1 segundo
+        if (this.cent == 100) {
+        this.seg += 1;
+        this.cent = 0;
+        }
+
+        //-- 60 segundos hacen un minuto
+        if (this.seg == 60) {
+        this.min = 1;
+        this.seg = 0;
+        }
+
+        //-- Mostrar el valor actual
+        this.display.innerHTML = this.min + ":" + this.seg + ":" + this.cent
     }
 
-    //-- Mostrar el valor actual
-    this.display.innerHTML = this.min + ":" + this.seg + ":" + this.cent
-  },
-
-  start : function() {
-    if (!this.timer) {
-      //-- Lanzamos el temporizador
-      this.timer = setInterval(()=>{this.tic()}, 10);
+    //-- Arrancar el cronómetro
+    start() {
+        if (!this.timer) {
+            //-- Lanzar el temporizador
+            this.timer = setInterval( () => {
+                this.tic();
+            });
+        }
     }
-  },
 
-  stop : function() {
-    if (this.timer) {
-      clearInterval(this.timer);
-      this.timer = null;
+    //-- Parar el cronómetro
+    stop() {
+        if (this.timer) {
+            clearInterval(this.timer);
+            this.timer = null;
+        }
     }
-  }
 
+    //-- Reset del cronómetro
+    reset() {
+        this.cent = 0;
+        this.seg = 0;
+        this.min = 0;
+
+        this.display.innerHTML = "0:0:0";
+    }
 }
-
-//-- Arranque del cronometro
-gui.start.onclick = () => {
-  console.log("Start!!");
-  crono.start();
-}
-
-//-- Detener el cronómetro
-gui.stop.onclick = () => {
-  console.log("Stop!");
-  crono.stop();
-}
-
 ```
-
-Creamos el objeto **gui** que contine a todos los elementos de la interfaz html: el display y los dos botones. Luego creamos el **objeto crono** que almacena las propiedades **cent**, **seg** y **min** con las centésimas, segundos y minutos transcurridos. Este objeto también almacena el **identificador del temporizador** (timer) devuelto por setInterval. Esto nos permitirá **desactivarlo**
 
 El objeto crono tiene tres métodos: 
 * **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
 * **start()**: Arrancar el cronómetro. Se encarga de llamar a **setInterval**, pero sólo una vez. e usa el atributo timer para saber si ya estaba en marcha o no
 * **stop()**: Parar el cronómetro. Se elimina el temporizador, si es que estaba lanzado
+* **reset()**: Poner a cero el cronómetro
+
+La aplicación del cronómetro la definimos en el fichero **Ej-07.js**
+
+```js
+/-- Elementos de la gui
+const gui = {
+    display : document.getElementById("display"),
+    start : document.getElementById("start"),
+    stop : document.getElementById("stop"),
+    reset : document.getElementById("reset")
+}
+
+console.log("Ejecuitando JS...");
+
+//-- Definir un objeto cronómetro
+const crono = new Crono(gui.display);
+
+//---- Configurar las funciones de retrollamada
+
+//-- Arranque del cronometro
+gui.start.onclick = () => {
+    console.log("Start!!");
+    crono.start();
+}
+  
+//-- Detener el cronómetro
+gui.stop.onclick = () => {
+    console.log("Stop!");
+    crono.stop();
+}
+
+//-- Reset del cronómetro
+gui.reset.onclick = () => {
+    console.log("Reset!");
+    crono.reset();
+}
+```
+
+Creamos el objeto **gui** que contine a todos los elementos de la interfaz html: el **display** y los **tres botones**. Luego creamos el **objeto crono** y configuramos las funciones de retrollamada de los botones de la interfaz.
+
+Por último, en el **fichero HTML** tenemos que indicarle que cargue los **dos ficheros javascript**. Primero el de la clase y luego el principal:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="crono.js"></script>
+    <script src="Ej-07.js" defer></script>
+    <title>Ejemplo 7</title>
+</head>
+<body>
+    <p id="display">0:0:0</p>
+    <button type="button" id="start">Start</button>
+    <button type="button" id="stop">Stop</button>
+    <button type="button" id="reset">Reset</button>
+</body>
+</html>
+```
 
 Este es un ejemplo de **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/crono-01.gif)
+
+-----------------------------------------------
 
 ## Arrays
 
