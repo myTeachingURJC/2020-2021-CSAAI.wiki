@@ -720,7 +720,7 @@ function digito(value)
   console.log("Valor: " + value);
 }
 
-for (i=0; i<botones.length; i++) {
+for (let i=0; i<botones.length; i++) {
 
   //-- Establecer la funcion de llamada del boton i
   //-- El parámetro ev.target contiene el boton
