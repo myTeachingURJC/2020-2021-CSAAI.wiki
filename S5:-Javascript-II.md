@@ -623,8 +623,6 @@ Este es un ejemplo de **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S05/Images/crono-01.gif)
 
------------------------------------------------
-
 ## Arrays
 
 Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objecto...
@@ -644,7 +642,7 @@ for (let i=0; i < identificador.length; i++) {
   console.log(identificador[i])
 }
 ```
-O utilizando el método **forEach()**, que ejecuta la función de callback para cada elemento del array
+Utilizando el método **forEach()**, que ejecuta la función de callback para cada elemento del array
 
 ```js
 
@@ -653,7 +651,13 @@ identificador.forEach((element, index)=>{
 });
 ```
 
-El **número de elementos** de un array lo obtenemos con el **método length**
+O con esta construcciones, que recorre todo los objetos del array:
+
+```js
+for (let element of identificador) {
+  console.log(element);
+}
+```
 
 ## Calculadora
 
