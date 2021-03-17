@@ -30,7 +30,7 @@ Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a
 
 Vamos a hacer un programa en javascript que lleve la **cuenta** de las veces que hacemos **click** sobre un **botón**.
 
-### Ejemplo 1: Contador de clicks en la consola
+### Ejemplo 1: Contador de pulsaciones de un botón
 
 ----------------------------------------------------------------------------
 
