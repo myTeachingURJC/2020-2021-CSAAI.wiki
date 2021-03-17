@@ -663,13 +663,13 @@ for (let element of identificador) {
 
 Vamos a ver algunas cosas **útiles** para hacer la calculadora de la práctica 2
 
-### Agrupando los botones por clase
+### Ejemplo 8: Agrupando los botones por clase
 
 Las **funciones de retrollamada** de los **botones** de la calculadora se pueden establecer como ya sabemos: asignamos un **identificador único** (id) a cada botón y utilizamos el método **document.getElementByID()** para acceder al componente
 
 Sin embargo, en aplicaciones en las que hay **muchos botones**, este método es poco recomendable. Es mejor automatizarlo, haciendo un **bucle** que lea todos los botones y que establezca sus funciones de retrollamada
 
-Así, todos los botones que representan **números** en nuestra calculadora, lo podemos agrupar en la **clase dígito**
+Así, todos los botones que representan **números** en nuestra calculadora, lo podemos agrupar en la **clase dígito**. A través del método `document.getElementsByClassName()` obtenemos una colección con todos los elementos que pertenecen a esa clase. Es decir, todos los botones que representan un dígito
 
 Además, la **etiqueta button** permite usar el **atributo value** para asignar un valor a cada botón
 
@@ -677,17 +677,19 @@ En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Prueba de Botones</title>
-    <script src="botones-01.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-08.js" defer></script>
+    <title>Ejemplo 8</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" value="1" class="digito">1</button>
     <button type="button" value="2" class="digito">2</button>
-  </body>
+</body>
 </html>
 ```
 
@@ -696,10 +698,10 @@ Este **programa javascript**  recorre los dos botones y muestra sus valores:
 ```js
 console.log("Ejecutando JS...");
 
-const botones = document.getElementsByClassName("digito")
+const botones = document.getElementsByClassName("digito");
 
-for (i=0; i<botones.length; i++) {
-  console.log("Boton " + i+ "--> Valor: " + botones[i].value);
+for (let boton of botones) {
+    console.log("Boton: " +  boton.value)
 }
 ```
 
