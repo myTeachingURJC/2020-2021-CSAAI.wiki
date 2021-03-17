@@ -30,6 +30,7 @@
   * [Ejemplo 7: Cronómetro](#ejemplo-7-cron%C3%B3metro)  
 * [Arrays](#Arrays)  
 * [Calculadora](#calculadora)  
+  * [Agrupando los botones por clase](#agrupando-los-botones-por-clase)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
