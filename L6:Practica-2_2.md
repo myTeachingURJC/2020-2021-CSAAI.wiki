@@ -250,8 +250,6 @@ En el **HTML** metemos a los botones 1 y 2 en dentro de la **clase dígito**:
 
 Y en el **programa javascript** usamos el método **getElementsByClassName()** para obtener una colección de todos los botones de tipo dígito:
 
-------------------------------------
-
 ```js
 console.log("Ejecutando JS...");
 
@@ -260,15 +258,23 @@ suma = document.getElementById("suma")
 igual = document.getElementById("igual")
 clear = document.getElementById("clear")
 
-//-- Crear un array con todos los elementos
+//-- Obtener una colección con todos los elementos
 //-- de la clase digito
-digito = document.getElementsByClassName("digito")
+digitos = document.getElementsByClassName("digito")
 
-for (i=0; i<digito.length; i++) {
-  digito[i].onclick = (ev) => {
-    display.innerHTML += ev.target.value;
-  }
+//-- Establecer la misma función de retrollamada
+//-- para todos los botones de tipo dígito
+for (let boton of digitos) {
+
+    //-- Se ejecuta cuando se pulsa un boton
+    //-- que es un dígito
+    boton.onclick = (ev) => {
+        display.innerHTML += ev.target.value;
+        console.log("DIGITO!!!");
+    }
 }
+
+//-------- Resto de funciones de retrollamada
 
 //-- Insertar simbolo de sumar
 suma.onclick = (ev) => {
@@ -296,11 +302,11 @@ En la calculadora no sólo es importante **qué teclas** se aprieta, sino **cúa
 
 Una forma de resolver este tipo de problemas es usando una **máquina de estados**. Definimos los **estados posibles** de la calculadora y las **transiciones** entre unos y otros según las entradas recibidas. Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que se espera la llegada del primer operando completo
 
-Esto lo dibujamos en un **diagrama de estados**
+Esto lo dibujamos en un **diagrama de estados**. Los diagramas de estado no son únicos: a cada uno se le puede ocurrir uno diferentes. Este sería un ejemplo de uno que tiene **5 estados**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc1-01.png)
 
-En el programa en javascript, los estados de la máquina los implementamos mediante un objeto cuyas propiedades son los estados, y a los que asinamos un número diferente:
+En el programa en javascript, los estados de la máquina los implementamos mediante un **objeto** cuyas **propiedades son los estados**, y a los que asinamos un número diferente:
 
 ```js
 //-- Estados de la calculadora
