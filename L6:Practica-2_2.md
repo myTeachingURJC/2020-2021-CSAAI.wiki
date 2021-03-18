@@ -52,17 +52,17 @@ Usaremos **botones HTML** para las teclas (etiqueta `<button>`). Cada tecla tien
 
 Este es el fichero HTML: **calc0-01.html**:
 
------------------------------------
-
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Calculadora 0</title>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="calc0-01.js" defer></script>
-  </head>
-  <body>
+    <title>Calculadora 0</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" id="boton1">1</button>
     <button type="button" id="boton2">2</button>
@@ -71,21 +71,30 @@ Este es el fichero HTML: **calc0-01.html**:
     <br>
     <button type="button" id="clear">AC</button>
     <button type="button" id="igual">=</button>
-  </body>
+</body>
 </html>
 ```
+
+El **programa en Javascript** obtiene todos los elementos del interfaz: display + botones y establece las **funciones de retrollamada** para cada botón
 
 * Fichero javacript: **calc0-01.js**
 
 ```js
 console.log("Ejecutando JS...");
 
+
+//-- Elementos de la interfaz de la calculadora
 display = document.getElementById("display")
 boton1 = document.getElementById("boton1")
 boton2 = document.getElementById("boton2")
 suma = document.getElementById("suma")
 igual = document.getElementById("igual")
 clear = document.getElementById("clear")
+
+//-- Funciones de retrollamada de los botones
+//-- Cada vez que se aprieta un boton se actua
+//-- sobre la cadena: añadiendo digito, operador +
+//-- poniendo a cero o evaluando la expresión
 
 // -- Insertar digito 1
 boton1.onclick = () => {
@@ -118,6 +127,8 @@ Al apretarse las teclas 1,2 y suma, se insertan en el **párrafo display** cada 
 El **botón de igual** es el que llama a la **función de evaluación**, leyendo la expresión insertada en el párrafo y colocando el resultado
 
 Y finalmente el **botón de AC** lo que hace es elminar la expresión que hubiese sustituyéndola por el carácter "0"
+
+-----------------------
 
 Lo **previsualizamos** en el Atom y lo probamos
 
