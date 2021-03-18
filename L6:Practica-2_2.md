@@ -44,13 +44,15 @@ Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve 
 
 El problema de la calculadora se reduce ahora a ser capaces de **generar una cadena** con la **expresión** que queremos luego evaluar
 
-------------------------------------------------
-
 ### Calculadora de dos dígitos
 
-Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para poner **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**
+Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**
+
+Usaremos **botones HTML** para las teclas (etiqueta `<button>`). Cada tecla tiene su propio identificador
 
 Este es el fichero HTML: **calc0-01.html**:
+
+-----------------------------------
 
 ```html
 <!DOCTYPE html>
