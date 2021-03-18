@@ -306,7 +306,12 @@ Esto lo dibujamos en un **diagrama de estados**. Los diagramas de estado no son 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc1-01.png)
 
-En el programa en javascript, los estados de la máquina los implementamos mediante un **objeto** cuyas **propiedades son los estados**, y a los que asinamos un número diferente:
+El significado es el siguiente. Inicialmente la calculadora está en el estado `INIT`. En este estado sólo procesa dígitos. Si llega algo que no es un dígito: se ignora o se informa de error. Sólo en caso de que llegue un dígito pasamos al estado `OP1`. En este estado pueden llegar un dígito o bien un operador. Si llega un dígito lo procesamos y nos quedamos en el mismo estado. Pero si llega un operador significa que el primer operando ya ha sido introducido
+
+Tras la introducción del operador pasamos al estado `OP2_INT`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erroneo, o la tecla igual). El siguiente estado `OP2` es el estado final. Si llegamos aquí es que el usuario ha introducido el operando 1, el operador y al dígitos del operando 2.  El usuario puede seguir introduciendo dígitos o bien pulsar la tecla igual
+
+**¿Cómo se programa esto en Javascript? **De muchas formas. Será neceario tener una **variable de estado**, que contenga el estado actual. Para determinalo podemos usar constantes asignadas a números: así a cada estado le damos un número diferente
+
 
 ```js
 //-- Estados de la calculadora
@@ -319,7 +324,17 @@ const ESTADO = {
 }
 ```
 
+Luego definimos nuestra variable de estado, que inicialmente deberá tener el valor del estado inicial:
+
+```js
+//-- Variable de estado
+//-- Por defecto su valor será el del estado inicial
+let estado = ESTADO.INIT;
+```
+
 Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**
+
+-----------------------------------
 
 Este sería un fragmento de la función de retrollamada de cuando llega un dígito:
 
