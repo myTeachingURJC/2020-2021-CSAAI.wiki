@@ -19,7 +19,6 @@
   * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
 * [Calculadora versión 1: Estados](#calculadora-versi%C3%B3n-1-estados)
   * [Ejemplo: Acción especial en el estado inicial](#ejemplo-acci%C3%B3n-especial-en-el-estado-inicial)  
-* TODO
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
