@@ -25,7 +25,7 @@
 
 [L5: Probando Javascript](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L5:Practica-2_1)   
 [L6: Calculadora simple](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L6:Practica-2_2)  
-L7: ¡Practica!
+[L7: ¡Practica!](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L7:Practica-2_3)  
 
 ## Práctica 3: Videojuego retro
 
