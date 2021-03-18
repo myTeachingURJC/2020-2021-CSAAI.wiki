@@ -25,6 +25,7 @@
 
 [L5: Probando Javascript](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L5:Practica-2_1)   
 L6  
+L7
 
 ## Práctica 3: Videojuego retro
 
