@@ -444,25 +444,30 @@ Para que el código sea más legible, se usa la función digito como función de
 
 En cualquier momento, si se aprieta la **tecla AC**, se muestra un 0 en el display y se vuelve al **estado inicial**
 
-(Animación)
+En esta **animación** se muestra el funcionamiento
 
-------------------
-
-Implementando el diagrama de estados logramos que la calculadora sólo permita la entrada de expresiones correctas
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc1-01.gif)
 
 
 ## ¡A practicar!
 
+Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calcula, sino en aprender y practicar con Javascript. Para ello comienza haciendo todos los ejemplos que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
+
+Luego analiza detenidamente los **ejemplos** que se han mostrado aquí. Asegúrate de entenderlos bien y de probarlos. Súbelos al repositorio en la **carpeta P2/L6**
+
+A partir de ahí ya puedes implementar la calculadora. Intenta primero lograr la **funcionalidad pedida**. Para ello tendrás que implementar la **máquina de estados**. Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. Te propongo como reto que uses el estilo para que tu calculadora sea usable desde el teléfono móvil
+
 
 ## Resumen de tareas a realizar
 
-- [ ] TODO
-
+- [ ] Haz los ejemplos del 1 al 9 de la sesión de Teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos al repo en P2/S5
+- [ ] Haz los ejemplos mostrados en esta sesión del laboratorio. Súbelos al repo  en P2/L6
+- [ ] Asimila toda la información y piensa sobre tu calculadora. Impleméntala
 
 
 ## Conclusiones
 
-
+Ya tenemos todos los conocimientos necesarios para implementar la calculadora. ¡A por ella!
 
 # Autor
 
