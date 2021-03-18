@@ -1,9 +1,9 @@
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Portada/Portada.png)
 
-# Sesión Laboratorio 6: Práctica 2-2
+# Sesión Laboratorio 6: Práctica 2-3
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 18 de Marzo de 2021
+* **Fecha**: Martes, 23 de Marzo de 2021
 * **Objetivos de la sesión**:
   * TODO
 
