@@ -5,37 +5,11 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 23 de Marzo de 2021
 * **Objetivos de la sesión**:
-  * TODO
-
-## Contenido
-
-* [Introducción](#introducci%C3%B3n)
-* TODO
-* [¡A practicar!](#a-practicar)
-* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
-* [Conclusiones](#conclusiones)
-* [Autores](#autores)
-* [Licencia](#licencia)
-* [Enlaces](#enlaces)
-
-## Introducción
-
-TODO
-
-
+  * Trabajar en la calculadora
 
 ## ¡A practicar!
 
-
-## Resumen de tareas a realizar
-
-- [ ] TODO
-
-
-
-## Conclusiones
-
-
+En la próxima sesión del laboratorio empezamos con la práctica 3. Aprovecha para avanzar tu calculadora todo lo puedas
 
 # Autor
 
