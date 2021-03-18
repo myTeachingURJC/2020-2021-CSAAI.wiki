@@ -167,8 +167,6 @@ Modificamos el HTML:
 
 Y este es el nuevo programa en Javascript. Es muy parecido al anterior
 
------------------------
-
 * Fichero **calc0-02.j2**
 
 ```js
@@ -216,8 +214,6 @@ clear.onclick = () => {
 
 Ahora no tenemos "valores mágicos" para  las **funciones de retrollamada** de los botones, sino que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
 
---------------------------------------------------
-
 ### Leyendo el elemento target de los eventos
 
 Hasta ahora no lo hemos usado, pero cuando ocurre el **evento de click**, el navegador prepara un **objeto** llamado **ev** que contiene **información** sobre ese **evento**. En concreto, la propiedad **ev.target** contiene el **elemento html** sobre el que se ha hecho click
@@ -252,7 +248,9 @@ En el **HTML** metemos a los botones 1 y 2 en dentro de la **clase dígito**:
   <button type="button" id="boton2" value="2" class="digito">2</button>
 ```
 
-Y en el **programa javascript** usamos el método **getElementsByClassName()** para obtener el Array de todos los botones de tipo dígito:
+Y en el **programa javascript** usamos el método **getElementsByClassName()** para obtener una colección de todos los botones de tipo dígito:
+
+------------------------------------
 
 ```js
 console.log("Ejecutando JS...");
