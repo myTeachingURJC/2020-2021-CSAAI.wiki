@@ -442,6 +442,8 @@ clear.onclick = () => {
 
 Para que el código sea más legible, se usa la función digito como función de callback de los dígitos, en lugar de utilizar su versión compacta. En esta función, según el estado en el que se encutre la calculadora, el dígito recibido se procesa de una forma u otra: Si es el primer dígito se asigna a display.innerHTML. Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
 
+En cualquier momento, si se aprieta la **tecla AC**, se muestra un 0 en el display y se vuelve al **estado inicial**
+
 (Animación)
 
 ------------------
