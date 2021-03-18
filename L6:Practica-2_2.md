@@ -310,7 +310,7 @@ El significado es el siguiente. Inicialmente la calculadora está en el estado `
 
 Tras la introducción del operador pasamos al estado `OP2_INT`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erroneo, o la tecla igual). El siguiente estado `OP2` es el estado final. Si llegamos aquí es que el usuario ha introducido el operando 1, el operador y al dígitos del operando 2.  El usuario puede seguir introduciendo dígitos o bien pulsar la tecla igual
 
-**¿Cómo se programa esto en Javascript? **De muchas formas. Será neceario tener una **variable de estado**, que contenga el estado actual. Para determinalo podemos usar constantes asignadas a números: así a cada estado le damos un número diferente
+**¿Cómo se programa esto en Javascript?** De muchas formas. Será neceario tener una **variable de estado**, que contenga el estado actual. Para determinalo podemos usar constantes asignadas a números: así a cada estado le damos un número diferente
 
 
 ```js
@@ -332,9 +332,8 @@ Luego definimos nuestra variable de estado, que inicialmente deberá tener el va
 let estado = ESTADO.INIT;
 ```
 
-Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**
 
------------------------------------
+Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**. Para cada una de ellas habrá que comprobar el estado de la calculadora y determinar qué operaciones se pueden o no se pueden hacer
 
 Este sería un fragmento de la función de retrollamada de cuando llega un dígito:
 
@@ -351,11 +350,102 @@ function number(num)
 }
 ```
 
+### Ejemplo: Acción especial en el estado inicial
+
+Como ejemplo de un programa que usa estados vamos a hacer que no aparezca el "0" inicial al introducir el primer dígito. Cuando arranca la culadora en el display está el valor "0". Sin embargo, al introducir el primer dígito, como se añade al display, lo que nos aparece es "01"
+
+El **primer dígito** introducido es por tanto **especial**. En vez de añadirlo hay que asignarlo directametne a **display.innerHTML**. En este código se muestra cómo está solucionado usando la máquina de estados:
+
+```js
+console.log("Ejecutando JS...");
+
+display = document.getElementById("display")
+suma = document.getElementById("suma")
+igual = document.getElementById("igual")
+clear = document.getElementById("clear")
+
+//-- Estados de la calculadora
+const ESTADO = {
+    INIT: 0,
+    OP1: 1,
+    OPERATION: 2,
+    OP2_INIT: 3,
+    OP2: 4
+}
+ 
+ //-- Variable de estado de la calculadora
+ //-- Al comenzar estamos en el estado incial
+ let estado = ESTADO.INIT;   
+
+//-- Función de retrollamada de los digitos
+function digito(ev)
+{
+    //-- Se ha recibido un dígito
+    //-- Según en qué estado se encuentre la calculadora
+    //-- se hará una cosa u otra
+
+    //-- Si es el primer dígito, no lo añadimos,
+    //-- sino que lo mostramos directamente en el display
+    if (estado == ESTADO.INIT) {
+
+        display.innerHTML = ev.target.value;
+
+        //-- Pasar al siguiente estado
+        estado = ESTADO.OP1;
+
+    } else {
+       
+        //--En cualquier otro estado lo añadimos
+        display.innerHTML += ev.target.value;
+
+        //-- Y nos quedamos en el mismo estado
+    } 
+    
+}
+
+
+//-- Obtener una colección con todos los elementos
+//-- de la clase digito
+digitos = document.getElementsByClassName("digito")
+
+//-- Establecer la misma función de retrollamada
+//-- para todos los botones de tipo dígito
+for (let boton of digitos) {
+
+    //-- Se ejecuta cuando se pulsa un boton
+    //-- que es un dígito. Para que el código sea 
+    //-- mas legible la función de retrollamada se
+    //-- escribe como una función normal (digito)
+    boton.onclick = digito;
+}
+
+//-------- Resto de funciones de retrollamada
+
+//-- Insertar simbolo de sumar
+suma.onclick = (ev) => {
+  display.innerHTML += ev.target.value;
+}
+
+//-- Evaluar la expresion
+igual.onclick = () => {
+  display.innerHTML = eval(display.innerHTML);
+}
+
+//-- Poner a cero la expresion
+//-- Y volver al estado inicial
+clear.onclick = () => {
+  display.innerHTML = "0";
+  estado = ESTADO.INIT;
+}
+```
+
+Para que el código sea más legible, se usa la función digito como función de callback de los dígitos, en lugar de utilizar su versión compacta. En esta función, según el estado en el que se encutre la calculadora, el dígito recibido se procesa de una forma u otra: Si es el primer dígito se asigna a display.innerHTML. Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
+
+(Animación)
+
+------------------
+
 Implementando el diagrama de estados logramos que la calculadora sólo permita la entrada de expresiones correctas
-
-
-
-
 
 
 ## ¡A practicar!
