@@ -12,6 +12,12 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Calculadora versión 0](#calculadora-versi%C3%B3n-0)
+  * [La función eval](#la-funcion-eval)  
+  * [Calculadora de dos dígitos](#calculadora-de-dos-d%C3%ADgitos)  
+  * [Leyendo el elemento target de los eventos](#leyendo-el-elemento-target-de-los-eventos)  
+  * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
+* [Calculadora versión 1: Estados](#calculadora-versi%C3%B3n-1-estados)
 * TODO
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -22,15 +28,14 @@
 
 ## Introducción
 
-TODO
-
-------------------------------------------------
+Seguimos trabajando en nuestra calculadora. En esta sesión puedes encontrar las pistas y los elementos necesarios para implementar una **primera versión simple** de la calculadora. Tu objetivo será entender bien lo que se está haciendo, y luego refinarlo y pulir los detalles
 
 ## Calculadora Versión 0
 
 Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**
 
 ### La funcion eval
+
 Un enfoque sencillo para implementar la calculadora es usar la función **eval()**. Lo que hace es evaluar la expresión contenida en la cadena que se le pasa como parámetro y devolver el número calculo
 
 Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3. Lo comprobamos en la **consola javascript** del navegador
@@ -38,6 +43,8 @@ Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-01.png)
 
 El problema de la calculadora se reduce ahora a ser capaces de **generar una cadena** con la **expresión** que queremos luego evaluar
+
+------------------------------------------------
 
 ### Calculadora de dos dígitos
 
