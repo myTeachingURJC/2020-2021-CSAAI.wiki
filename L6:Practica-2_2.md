@@ -128,34 +128,31 @@ El **botón de igual** es el que llama a la **función de evaluación**, leyendo
 
 Y finalmente el **botón de AC** lo que hace es elminar la expresión que hubiese sustituyéndola por el carácter "0"
 
------------------------
+En esta **animacion** vemos el funcionamiento:
 
-Lo **previsualizamos** en el Atom y lo probamos
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-02.png)ç
-
-En esta **animación** lo vemos en funcionamiento
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-03.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc0-01.gif)
 
 Todavía hay que pulir muchos detalles, pero con muy poquitas líneas de código hemos conseguido tener algo que empieza a comportarse como una calculadora 🙂
 
 ### Usando el atributo value de los botones
 
 Los **botones de HTML** tienen un atributo que se llama **value**. Su función es asignar un valor a cada botón. Este valor lo podemos **leer** en cualquier momento. Lo vamos a utilizar para dar un **valor a cada tecla**. Así, las teclas numéricas tendrán un valor igual a su número. La tecla de la suma tendrá un valor igual a **"+"** 
+
 Modificamos el HTML:  
 
 * Fichero **calc0-02.html**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Calculadora 0</title>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="calc0-02.js" defer></script>
-  </head>
-  <body>
+    <title>Calculadora 0.2</title>
+</head>
+<body>
     <p id="display">0</p>
     <button type="button" id="boton1" value="1">1</button>
     <button type="button" id="boton2" value="2">2</button>
@@ -164,21 +161,32 @@ Modificamos el HTML:
     <br>
     <button type="button" id="clear">AC</button>
     <button type="button" id="igual">=</button>
-  </body>
+</body>
 </html>
 ```
+
+Y este es el nuevo programa en Javascript. Es muy parecido al anterior
+
+-----------------------
 
 * Fichero **calc0-02.j2**
 
 ```js
 console.log("Ejecutando JS...");
 
+
+//-- Elementos de la interfaz de la calculadora
 display = document.getElementById("display")
 boton1 = document.getElementById("boton1")
 boton2 = document.getElementById("boton2")
 suma = document.getElementById("suma")
 igual = document.getElementById("igual")
 clear = document.getElementById("clear")
+
+//-- Funciones de retrollamada de los botones
+//-- Cada vez que se aprieta un boton se actua
+//-- sobre la cadena: añadiendo digito, operador +
+//-- poniendo a cero o evaluando la expresión
 
 // -- Insertar digito 1
 boton1.onclick = () => {
@@ -208,11 +216,13 @@ clear.onclick = () => {
 
 Ahora no tenemos "valores mágicos" para  las **funciones de retrollamada** de los botones, sino que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
 
+--------------------------------------------------
+
 ### Leyendo el elemento target de los eventos
 
 Hasta ahora no lo hemos usado, pero cuando ocurre el **evento de click**, el navegador prepara un **objeto** llamado **ev** que contiene **información** sobre ese **evento**. En concreto, la propiedad **ev.target** contiene el **elemento html** sobre el que se ha hecho click
 
-Esto nos permite **unificar** el código javascrip un poquito más, haciendo que la **implementación** de las **retrollamadas** de los botones 1, 2 y "+" sea **exactamente igual**:
+Esto nos permite **unificar** el código javascript un poquito más, haciendo que la **implementación** de las **retrollamadas** de los botones 1, 2 y "+" sea **exactamente igual**:
 
 ```js
 // -- Digito 1
