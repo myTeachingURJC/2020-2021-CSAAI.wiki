@@ -298,17 +298,17 @@ Esto mismo lo podemos hacer con los **botones de tipo operación**: suma, resta,
 
 ## Calculadora Versión 1: Estados
 
-En la calculadora no sólo es importante **qué teclas** se aprieta, sino **cúando** se aprieta. El **orden importa** mucho. Por ejemplo, tras el reset (botón AC) hay que introducir un número. No sería válido introducir un operador. En este **estado inicial**, las entradas de **operadores** se deben ignorar. También la entrada de la tecla "=", porque no hay nada que calcular todavía
+En la calculadora no sólo es importante **qué tecla** se aprieta, sino **cuándo** se aprieta. El **orden importa** mucho. Por ejemplo, tras el reset (botón AC) hay que introducir un número. No sería válido introducir un operador. En este **estado inicial**, las entradas de **operadores** se deben **ignorar**. También la entrada de la tecla "=", porque no hay nada que calcular todavía
 
-Una forma de resolver este tipo de problemas es usando una **máquina de estados**. Definimos los **estados posibles** de la calculadora y las **transiciones** entre unos y otros según las entradas recibidas. Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que se espera la llegada del primer operando completo
+Una forma de resolver este tipo de problemas es usando una **máquina de estados**. Hay un **estado inicial** y para poder realizar el cálculo hay que llegar al **estado final**. Entre medias hay una serie de **estado posibles** y sus **transiciones**. Sólo se pasa de un estado a otro cuando se reciben entradas (en nuestro ejemplo pulsaciones de teclas).  Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que tenemos una expresión que tiene un dígito del primer operando
 
-Esto lo dibujamos en un **diagrama de estados**. Los diagramas de estado no son únicos: a cada uno se le puede ocurrir uno diferentes. Este sería un ejemplo de uno que tiene **5 estados**
+Esto lo dibujamos en un **diagrama de estados**. Los diagramas de estado no son únicos: a cada uno se le puede ocurrir uno diferentes. Este sería un ejemplo de uno que tiene **4 estados**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/diagrama-estados.svg)
 
 El significado es el siguiente. Inicialmente la calculadora está en el estado `INIT`. En este estado sólo procesa dígitos. Si llega algo que no es un dígito: se ignora o se informa de error. Sólo en caso de que llegue un dígito pasamos al estado `OP1`. En este estado pueden llegar un dígito o bien un operador. Si llega un dígito lo procesamos y nos quedamos en el mismo estado. Pero si llega un operador significa que el primer operando ya ha sido introducido
 
-Tras la introducción del operador pasamos al estado `OP2_INT`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erroneo, o la tecla igual). El siguiente estado `OP2` es el estado final. Si llegamos aquí es que el usuario ha introducido el operando 1, el operador y al dígitos del operando 2.  El usuario puede seguir introduciendo dígitos o bien pulsar la tecla igual
+Tras la introducción del operador pasamos al estado `OPERATION`, donde sólo esperamos recibir un dígito (si se recibe otro operador sería erroneo, o la tecla igual). El siguiente estado `OP2` es el **estado final**. Si llegamos aquí es que el usuario ha introducido el **operando 1**, el **operador** y **al menos un dígitos del operando 2**.  El usuario puede seguir introduciendo dígitos o bien pulsar la **tecla igual**. Sólo en este estado es donde **la expresión que tenemos es correcta**, y por tanto se puede **calcular**
 
 En cualquier momento, si se pulsa la **tecla AC**, se vuelve al **estado inicial**
 
@@ -321,8 +321,7 @@ const ESTADO = {
   INIT: 0,
   OP1: 1,
   OPERATION: 2,
-  OP2_INIT: 3,
-  OP2: 4,
+  OP2: 3,
 }
 ```
 
@@ -371,8 +370,7 @@ const ESTADO = {
     INIT: 0,
     OP1: 1,
     OPERATION: 2,
-    OP2_INIT: 3,
-    OP2: 4
+    OP2: 3
 }
  
  //-- Variable de estado de la calculadora
@@ -401,6 +399,9 @@ function digito(ev)
         display.innerHTML += ev.target.value;
 
         //-- Y nos quedamos en el mismo estado
+        //-- Ojo! Este ejemplo sólo implementa el primer
+        //-- estado del diagrama. Habría que tener en 
+        //-- cuenta el resto... lo debes hacer en tu práctica
     } 
     
 }
@@ -423,14 +424,30 @@ for (let boton of digitos) {
 
 //-------- Resto de funciones de retrollamada
 
-//-- Insertar simbolo de sumar
+//-- Operación de sumar
 suma.onclick = (ev) => {
-  display.innerHTML += ev.target.value;
+
+    //-- Insertar simbolo de sumar
+    display.innerHTML += ev.target.value;
+
+    //-- ¡Ojo! Aquí se inserta el + siempre!
+    //-- Para que la calculadora funcione bien
+    //-- sólo se debe permitir insertar el operador
+    //-- en el estado OP1, y debe cambiar el estado
+    //-- a OPERATION (según el diagrama de estados)
+  
 }
 
 //-- Evaluar la expresion
 igual.onclick = () => {
-  display.innerHTML = eval(display.innerHTML);
+  
+    //-- Calcular la expresión y añadirla al display
+    display.innerHTML = eval(display.innerHTML);
+
+    //-- ¡Ojo! Aquí se hace siempre!
+    //-- Sólo se debe permitar que eso se haga
+    //-- si se está en el estado final (OP2)
+  
 }
 
 //-- Poner a cero la expresion
@@ -441,7 +458,7 @@ clear.onclick = () => {
 }
 ```
 
-Para que el código sea más legible, se usa la función digito como función de callback de los dígitos, en lugar de utilizar su versión compacta. En esta función, según el estado en el que se encutre la calculadora, el dígito recibido se procesa de una forma u otra: Si es el primer dígito se asigna a display.innerHTML. Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
+Para que el código sea más legible, se usa la **función digito** como función de **callback** de los dígitos, en lugar de utilizar su versión compacta. En esta función, según el estado en el que se encuentre la calculadora, el dígito recibido se procesa de una forma u otra: Si es el primer dígito se asigna a display.innerHTML. Si NO es el primer dígito entonces se añade, manteniendo lo que antes hubiese en el display
 
 En cualquier momento, si se aprieta la **tecla AC**, se muestra un 0 en el display y se vuelve al **estado inicial**
 
@@ -452,7 +469,7 @@ En esta **animación** se muestra el funcionamiento
 
 ## ¡A practicar!
 
-Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. Para ello comienza haciendo todos los ejemplos que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
+Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. Para ello comienza haciendo **todos los ejemplos** que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
 
 Luego analiza detenidamente los **ejemplos** que se han mostrado aquí. Asegúrate de entenderlos bien y de probarlos. Súbelos al repositorio en la **carpeta P2/L6**
 
