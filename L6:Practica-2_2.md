@@ -452,11 +452,11 @@ En esta **animación** se muestra el funcionamiento
 
 ## ¡A practicar!
 
-Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calcula, sino en aprender y practicar con Javascript. Para ello comienza haciendo todos los ejemplos que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
+Recuerda: hacer la calculadora es la excusa para aprender javascript. No te centres sólo en la calculadora, sino en aprender y practicar con Javascript. Para ello comienza haciendo todos los ejemplos que vimos en la sesión de teoría: [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II). Súbelos a tu repositorio en la **carpeta P2/S5**
 
 Luego analiza detenidamente los **ejemplos** que se han mostrado aquí. Asegúrate de entenderlos bien y de probarlos. Súbelos al repositorio en la **carpeta P2/L6**
 
-A partir de ahí ya puedes implementar la calculadora. Intenta primero lograr la **funcionalidad pedida**. Para ello tendrás que implementar la **máquina de estados**. Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. Te propongo como reto que uses el estilo para que tu calculadora sea usable desde el teléfono móvil
+A partir de ahí ya puedes implementar la calculadora. Intenta primero lograr la **funcionalidad pedida**. Para ello tendrás que implementar la **máquina de estados**. Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. Te propongo como **reto** que uses el **estilo** para que tu **calculadora sea usable desde el teléfono móvil**
 
 
 ## Resumen de tareas a realizar
