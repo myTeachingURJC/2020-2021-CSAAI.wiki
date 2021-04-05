@@ -311,9 +311,7 @@ El **resultado** es:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-05.png)
 
---------
-
-### Ejemplo 7: Poniendo textos
+### Ejemplo 6: Poniendo textos
 
 En el canvas podemos colocar **dos tipos de texto**, igual que el resto de objetos: **Texto sólido** (que está rellenado) y **texto** definido sólo por su **trazo** exterior (sin rellenado). En este ejemplo se escriben en el canvas ambos texto. Usamos los métodos **fillText()** y **strokeText()**. Con la propiedad **font** establecemos el **tamaño** y el **tipo de letra**
 
@@ -342,7 +340,10 @@ ctx.strokeText("Texto trazo", 5, 80);
 
 Este es el **resultado**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-06.png)
+
+--------
+
 
 ### Ejemplo 8: Poniendo imágenes
 
