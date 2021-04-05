@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S05/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Portada/Portada.png)
 
 # Sesión 6: Animaciones
 
