@@ -528,6 +528,8 @@ Donde canvas es el elemento HTML del canvas
 
 ### Ejemplo 8: Animando un objeto en reposo
 
+En este primer ejemplo mostraremos el **esquema de animación**, pero aplicado a un objeto que está en **reposo**, es decir, con **velocidad 0**, por lo que no se mueve. Sin embargo el **bucle principal** de la animación sí está activo. La posición del elemento la podemos cambiar manualmente, desde la consola del navegador
+
 
 --------
 
