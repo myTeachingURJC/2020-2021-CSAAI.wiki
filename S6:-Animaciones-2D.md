@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Animaciones](#animaciones)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
