@@ -29,9 +29,13 @@ En este [(cutre) vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver
 
 [![Click to see the youtube video](http://img.youtube.com/vi/dep0qnVeh-s/0.jpg)](https://www.youtube.com/watch?v=dep0qnVeh-s)
 
-Esto mismo lo podemos hacer digitalmente. Basta con hacer una serie de dibujos, generar las imágenes correspondientes y visualizarlas una detrás de otra. Por ejemplo, podemos tener la siguiente secuencia de imágenes:
+Esto mismo lo podemos hacer **digitalmente**. Basta con hacer una serie de **dibujos**, generar las **imágenes** correspondientes y **visualizarlas** una detrás de otra. Por ejemplo, podemos tener la siguiente secuencia de imágenes:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-fotogramas-2.svg)
+
+A partir de ellas podemos tener un **gif animado**, o las podemos **reproducir manualmente**
+
+
 
 -----
 
