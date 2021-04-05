@@ -24,6 +24,7 @@
 * [Programando animaciones en Javascript](#programando-animaciones-en-javascript)  
   * [Bucle principal: requestAnimationFrame()](#bucle-principal-requestanimationframe)  
   * [Actualización de elementos: Física](#actualizaci%C3%B3n-de-elementos-f%C3%ADsica)  
+  * [Borrado del canvas](#borrado-del-canvas)
   * [Ejemplo 8: Animando un objeto en reposo](#ejemplo-8-animando-un-objeto-en-reposo)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
