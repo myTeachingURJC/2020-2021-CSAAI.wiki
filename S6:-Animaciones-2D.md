@@ -269,10 +269,7 @@ Este es el **resultado**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-04.png)
 
-------
-
-
-### Ejemplo 6: Dibujando círculos
+### Ejemplo 5: Dibujando círculos
 
 Para dibujar **círculos**, **circunferencias** y **arcos** usamos el **método arc()**. Primero hay que invocar el **método beginPath()**, y luego se dibujan las curvas. En este ejemplo se dibuja un **círculo** con relleno **amarillo** y **trazo azul**
 
@@ -306,7 +303,9 @@ ctx.fill()
 
 El **resultado** es:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-05.png)
+
+--------
 
 ### Ejemplo 7: Poniendo textos
 
