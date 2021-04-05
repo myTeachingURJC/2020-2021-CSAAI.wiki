@@ -51,6 +51,20 @@ Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 6
 
 Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elementos que se mueven), podría ocurrir que se no se tenga suficiente tiempo con 17ms para recalcularlo todo y pintarlo. Si eso ocurre la frecuencia de la animación (frames/seg) será menor de 60 y el movimiento no se verá tan fluido
 
+### Ejemplo: Cálculo de los frames por segundo
+
+Un juego programado en javascript tarda los siguientes tiempos en realizar una serie de acciones:
+
+* Cálculo de la física del juego: posiciones, velocidades y acelaraciones de los objetos: 10ms
+* Borrado de la pantalla: 4ms
+* Pintar cada frame: 6ms
+
+¿Cuáles será la frecuencia de referesco? (fps)
+
+#### Solución:
+
+El tiempo total que se requiere para obtener cada frame es de: 10 + 4 + 6 = 20ms. Por tanto, la frecuencia de refresco será de 1/20ms = 0.05Khz = 50Hz
+
 -----
 
 
