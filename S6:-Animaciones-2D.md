@@ -18,6 +18,7 @@
   * [Ejemplo 2: Dibujando el trazo de un rectángulo](#ejemplo-2-dibujando-el-trazo-de-un-rect%C3%A1ngulo)  
   * [Ejemplo 3: Trazos y relleno](#ejemplo-3-trazos-y-relleno)  
   * [Ejemplo 4: Tirando líneas](#ejemplo-4-tirando-l%C3%ADneas)  
+  * [Ejemplo 5: Dibujando círculos](#ejemplo-5-dibujando-c%C3%ADrculos)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
