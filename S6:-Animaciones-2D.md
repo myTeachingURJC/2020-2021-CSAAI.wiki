@@ -186,50 +186,9 @@ Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro de
 
 -------
 
-### Ejemplo 3: Rellenando el rectángulo
+### Ejemplo 3: Trazos y relleno
 
-Todos los **objetos del canvas** tienen dos partes, el **trazo** y el **relleno interior**. Una vez definido un objeto, se pueden mostrar su **trazo**, su **relleno** o **ambos**. En este ejemplo creamos un **rectángulo rojo**
-
-El **color del relleno** se define con la **propiedad fillStyle**. Y mediante el **método fill()** se dibuja el relleno
-
-```javascript
- ctx.fillStyle = 'red';
-  ctx.fill()
-```
-
-El **programa javascript** completo es el siguiente:
-
-
-```javascript
-console.log("Ejecutando JS...");
-
-const canvas = document.getElementById("canvas");
-
-//-- Definir el tamaño del convas
-canvas.width = 200;
-canvas.height = 100;
-
-//-- Obtener el contexto del canvas
-const ctx = canvas.getContext("2d");
-
-//-- Definir un rectangulo de dimensiones 100x50,
-//-- cuya esquina superior izquierda está en (5,5)
-ctx.rect(5,5, 100, 50);
-
-//-- Dibujar
-ctx.fillStyle = 'red';
-
-//-- Rellenar
-ctx.fill();
-```
-
-El **resultado** es el siguiente:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-03.png)
-
-### Ejemplo 4: Trazos y relleno
-
-Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. En este ejemplo añadimos el trazo del rectángulo, y modificamos su grosor para que sea mayor. El grosor del trazo se establece con la propiedad **lineWidth**
+Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. En este ejemplo modificamos el grosor del trazo para que sea mayor, utilizando la propiedad `lineWidth`
 
 ```javascript
 //-- Cambiar el tamaño de la linea del trazo
@@ -269,7 +228,13 @@ ctx.stroke()
 ```
 El **resultado** es este:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-04.png)
+
+```
+El **resultado** es este:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-03.png)
+
+------
 
 ### Ejemplo 5: Tirando líneas
 
