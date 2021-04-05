@@ -471,6 +471,49 @@ update();
 ```
 ### Actualización de elementos: Física
 
+Para tener **elementos móviles** en nuestra animación, y que parezcan reales, utilizamos las **ecuaciones de la cinemática** de partículas. En cada itración del **bucle principal** estas ecuacioens se deben **recalcular** para obtener las **variables de estado** de nuestros elementos: posiciones, velocidades, etc...
+
+El movimiento más sencillo de implementar es el **rectilínea uniforme**. Si nuestro elemento se está moviendo horizontalmente hay que actualizar su posición x sumándole la velocidad, que será una constante. Si la velocidad está definida en la constante `VELX`, el cálculo a realizar es una simple suma:
+
+```javascript
+//-- Fisica del movimiento rectilíneo uniforme horizontal
+x = x + VELX;
+```
+
+El **signo de la velocidad** determina hacia dónde se desplaza el elemento: En el sentido positivo del eje de las Xs o en el negativo
+
+En el caso del **movimiento rectilíneo uniforme bidimensional** (y no sólo en línea recta) bastará con incrementar de manera independientes sus variables x,y con las velocidades en el eje vertical y horizontal: VELX, VELY:
+
+```javascript
+//-- Física del movimiento rectilineo uniforme bidimensional
+x = x + VELX;
+y = y + VELY;
+```
+
+Si lo que queremos implementar es un movimiento rectilíneo uniformemente acelerado, necesitamos una constante nueva: la aceleración en los ejes X e Y: ACCELX, ACCELY.  Ahora las velocidades NO son constantes, sino que van aumentando debido a la aceleración. Los cálculos a realizar son los siguientes:
+
+```javascript
+//-- Física del movimiento uniformemente acelerado bidimensional
+
+//-- Actualizar las posiciones según la velocidad actual
+x = x + velx;
+y = y + vely;
+
+//-- Actualizar las velocidades según las aceleraciones
+velx = velx + ACCELX;
+vely = vely + ACCELY;
+```
+
+Mezclando ambos tipos de movimientos: el uniformemente acelerado y el rectilíneo uniforme obtenemos otros, como el **tiro parabólico**
+
+Además de las ecuaciones que describen el tipo de movimiento, necesitamos **condiciones especiales adicionales** para **detectar colisiones** y **realizar rebotes**
+
+La **física del rebote** es también muy sencilla de programar: basta con **comprobar la posición del elemento**, y si ha llegado a la **pared límite** hay que cambiar el **signo de su velocidad**. Así por ejemplo si hay una bola que se mueve horizontalmente hacia una pared situada en la derecha, con velocidad velx, al llegar a la posición de la pared deberemos cambiar el signo de la velocidad en el eje horizontal:
+
+```
+//-- Rebote en pared vertical: cambiar el signo de la velocidad x
+velx = -velx;
+```
 
 --------
 
