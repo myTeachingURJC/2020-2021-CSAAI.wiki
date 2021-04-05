@@ -519,7 +519,12 @@ velx = -velx;
 
 ### Borrado del canvas
 
+El **borrado del canvas**, para poder pintar el siguiente frame, se realiza con el método `ctx.clearRect()` al que le pasamos como argumentos la **posición del origen** y de la **esquina inferior derecha**. Este método se usa para borrar un área del cavas, pero si le pasamos el área completa lo borrará todo. La instrucción a ejecutar siempre será esta:
 
+```javascript
+ctx.clearRect(0, 0, canvas.width, canvas.height);
+```
+Donde canvas es el elemento HTML del canvas
 
 ### Ejemplo 8: Animando un objeto en reposo
 
