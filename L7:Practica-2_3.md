@@ -3,7 +3,7 @@
 # Sesión Laboratorio 7: Práctica 2-3
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 25 de Marzo de 2021
+* **Fecha**: Jueves, 25 de Marzo de 2021
 * **Objetivos de la sesión**:
   * Trabajar en la calculadora
 
