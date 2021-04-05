@@ -15,6 +15,7 @@
   * [Ejemplo: Cálculo de los frames por segundo](#ejemplo-c%C3%A1lculo-de-los-frames-por-segundo)  
 * [Elemento Canvas: Dibujando gráficos 2D](#elemento-canvas-dibujando-gr%C3%A1ficos-2d)
   * [Ejemplo 1: Creando el canvas](#ejemplo-1-creando-el-canvas)  
+  * [Ejemplo 2: Dibujando el trazo de un rectángulo](#ejemplo-2-dibujando-el-trazo-de-un-rect%C3%A1ngulo)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -68,8 +69,6 @@ Un **juego** programado en javascript tarda los siguientes tiempos en realizar u
 
 El tiempo total que se requiere para obtener cada frame es de: 10 + 4 + 6 = 20ms. Por tanto, la frecuencia de refresco será de 1/20ms = 0.05Khz = 50Hz
 
---------
-
 ## Elemento canvas: Dibujando gráficos 2D
 
 En **HTML** disponemos de un elementos para hacer dibujos en él: **El canvas** (Lienzo). Dentro de un canvas podemos realizar el dibujo que queramos, incluir texto, figuras geométricas, rectas, curvas, imágenes...
@@ -77,10 +76,6 @@ En **HTML** disponemos de un elementos para hacer dibujos en él: **El canvas** 
 Aprenderemos a usarlo mediante **ejemplos**
 
 ### Ejemplo 1: Creando el canvas
-
-
-------------------
-
 
 Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el documento HTML, dándole un identificador (display en nuestro ejemplo). En el **documento HTML** situamos el elemento y su identificador, pero **NO** establecemos su tamaño ni su estilo. El canvas se define mediante la **etiqueta \<canvas\>**
 
