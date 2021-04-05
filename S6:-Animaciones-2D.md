@@ -22,6 +22,7 @@
   * [Ejemplo 6: Poniendo textos](#ejemplo-6-poniendo-textos)  
   * [Ejemplo 7: Poniendo imágenes](#ejemplo-7-poniendo-im%C3%A1genes)  
 * [Programando animaciones en Javascript](#programando-animaciones-en-javascript)  
+  * [Bucle principal: requestAnimationFrame()](#bucle-principal-requestanimationframe)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
