@@ -18,7 +18,20 @@
 
 ## Introducción
 
+## Animaciones
 
+Las **animaciones** se realizan dibujando **elementos** en cada **fotograma**. Si estos fotogramas se muestran con una **frecuencia** suficientemente alta, se obtendrá una **animación suave**. Si la frecuencia no es tan alta, la animación irá "a saltos".
+
+-----
+
+El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mueven **suavemente** por la pantalla consiste en estos pasos:
+
+* **Actualizar** las posiciones de los objetos. Cada objeto móvil tendrá unas coordenadas que van evolucionando con el tiempo. Hay que calcular sus nuevas posiciones
+* **Borrar** el canvas
+* **Pintar** en el canvas todos los objetos visibles
+* **Repetir**
+
+Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
 
 # El rincón Friki
 
