@@ -54,11 +54,11 @@ Si nuestra escena a animar requiere de **muchos cálculos** (hay muchos elemento
 
 ### Ejemplo: Cálculo de los frames por segundo
 
-Un juego programado en javascript tarda los siguientes tiempos en realizar una serie de acciones:
+Un **juego** programado en javascript tarda los siguientes tiempos en realizar una serie de acciones:
 
-* Cálculo de la física del juego: posiciones, velocidades y acelaraciones de los objetos: 10ms
-* Borrado de la pantalla: 4ms
-* Pintar cada frame: 6ms
+* **Cálculo de la física del juego**: posiciones, velocidades y acelaraciones de los objetos: 10ms
+* **Borrado de la pantalla**: 4ms
+* **Pintar cada frame**: 6ms
 
 ¿Cuáles será la frecuencia de referesco? (fps)
 
