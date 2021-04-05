@@ -86,22 +86,24 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Canvas 01</title>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="canvas-01.js" defer></script>
     <link rel="stylesheet" href="canvas-01.css">
-  </head>
-  <body>
+    <title>Canvas 01</title>
+</head>
+<body>
     <h2>Canvas</h2>
     <canvas id="canvas"></canvas>
-  </body>
+</body>
 </html>
 
 ``` 
 
-En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo
+En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo. También redondeamos sus esquinas
 
 ```css
 /* Estilo del canvas
@@ -109,11 +111,12 @@ En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una l�
   azul para distinguirlo
 */
 
-  canvas {
+canvas {
     background-color: lightblue;
     border-style: solid;
     border-width: 1px;
     border-color: black;
+    border-radius: 5px;
   }
 
 ```
@@ -127,11 +130,12 @@ const canvas = document.getElementById("canvas");
 //-- Definir el tamaño del convas
 canvas.width = 300;
 canvas.height = 100;
-
 ```
 Esto es lo que nos aparece al abrirlo en el **navegador**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-01.png)
+
+-------
 
 ### Ejemplo 2: Dibujando el trazo de un rectángulo
 
