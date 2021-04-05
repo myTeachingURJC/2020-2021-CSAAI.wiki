@@ -23,6 +23,7 @@
   * [Ejemplo 7: Poniendo imágenes](#ejemplo-7-poniendo-im%C3%A1genes)  
 * [Programando animaciones en Javascript](#programando-animaciones-en-javascript)  
   * [Bucle principal: requestAnimationFrame()](#bucle-principal-requestanimationframe)  
+  * [Actualización de elementos: Física](#actualizaci%C3%B3n-de-elementos-f%C3%ADsica)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
