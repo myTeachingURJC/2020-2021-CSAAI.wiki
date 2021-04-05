@@ -23,6 +23,14 @@
 
 Las **animaciones** se realizan dibujando **elementos** en cada **fotograma**. Si estos fotogramas se muestran con una **frecuencia** suficientemente alta, se obtendrá una **animación suave**. Si la frecuencia no es tan alta, la animación irá "a saltos".
 
+Seguro que alguna vez has hecho una **animación** en las **hojas de un cuaderno**. Basta con pintar en cada una de ellas un dibujo, y que entre dos hojas consecutivas el personaje o elemento **cambie ligeramente de posición**. Luego  al pasar las hojas rápidamente se nos genera la ilusión de la animación
+
+En este [(cutre) vídeo](https://www.youtube.com/watch?v=dep0qnVeh-s) puedes ver un ejemplo
+
+[![Click to see the youtube video](http://img.youtube.com/vi/dep0qnVeh-s/0.jpg)](https://www.youtube.com/watch?v=dep0qnVeh-s)
+
+
+
 -----
 
 El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mueven **suavemente** por la pantalla consiste en estos pasos:
