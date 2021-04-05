@@ -185,8 +185,6 @@ Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro de
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-02.png)
 
--------
-
 ### Ejemplo 3: Trazos y relleno
 
 Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propiedades. En este ejemplo modificamos el grosor del trazo para que sea mayor, utilizando la propiedad `lineWidth`
@@ -225,10 +223,6 @@ ctx.fill();
 
 //-- Dibujar el trazo
 ctx.stroke()
-
-```
-El **resultado** es este:
-
 
 ```
 El **resultado** es este:
