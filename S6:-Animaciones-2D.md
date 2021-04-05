@@ -19,6 +19,7 @@
   * [Ejemplo 3: Trazos y relleno](#ejemplo-3-trazos-y-relleno)  
   * [Ejemplo 4: Tirando líneas](#ejemplo-4-tirando-l%C3%ADneas)  
   * [Ejemplo 5: Dibujando círculos](#ejemplo-5-dibujando-c%C3%ADrculos)  
+  * [Ejemplo 6: Poniendo textos](#ejemplo-6-poniendo-textos)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
