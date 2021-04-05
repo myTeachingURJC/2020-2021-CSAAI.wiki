@@ -423,9 +423,53 @@ Este es el **resultado** en el **navegador**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-07.png)
 
---------
-
 ## Programando animaciones en Javascript
+
+Como ya sabemos pintar en el **canvas**, podemos empezar a hacer **animaciones**, y **mover objetos** por el canvas
+
+### Bucle principal: requestAnimationFrame()
+
+En el **bucle principal** de la animación se tienen que realizar las tareas comentadas en el apartado inicial, que recordamos aquí:
+
+1. **Actualizar las posiciones** de los elementos: Cálculos relativos a la **fisica** del movimiento
+2. **Borrar el canvas**
+3. **Pintar los elementos visibles**
+4. **Repetir**
+
+En el **objeto window** que nos proporciona la **interfaz del navegador** existe un método llamado `requestAnimationFrame()` al que se le pasa como parámetro la **función** que hace de bucle principal, que típicamente la denominamos la función de **update** (actualización)
+
+Este método se encarga de **garantizar** que la actualización se hace a una frecuencia de 60Hz (siempre que sea posible)
+
+El esqueleto de nuestros programas de animación será siempre así:
+
+```javascript
+//-- Declaración de variables y objetos
+
+//-- Obtención del canvas y de los elementos HTML a usar
+
+//-- Función principal de actualización
+function update() 
+{
+  //-- Implementación del algoritmo de animación:
+
+  //-- 1) Actualizar posicion de los elementos
+
+  //-- 2) Borrar el canvas
+
+  //-- 3) Pintar los elementos en el canvas
+
+  //-- 4) Repetir
+  requestAnimationFrame(update);
+}
+
+//-- Otras funciones....
+
+//-- ¡Que comience la fiesta! Hay que llamar a update la primera vez
+update();
+```
+
+
+--------
 
 Con el canvas se pueden realizar **animaciones**, por ejemplo para hacer **videojuegos 2D**. Para hacer las animaciones es necesario actualizar el canvas a una **frecuencia de 50Hz** o más, o lo que es lo mismo, **refrescarlo cada 20ms** o menos
 
