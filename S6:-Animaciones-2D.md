@@ -515,7 +515,7 @@ La **física del rebote** es también muy sencilla de programar: basta con **com
 velx = -velx;
 ```
 
-### Ejemplo 8: Animando un objeto parado
+### Ejemplo 8: Animando un objeto en reposo
 
 
 --------
