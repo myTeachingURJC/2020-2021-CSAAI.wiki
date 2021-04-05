@@ -35,18 +35,22 @@ Esto mismo lo podemos hacer **digitalmente**. Basta con hacer una serie de **dib
 
 A partir de ellas podemos tener un **gif animado**, o las podemos **reproducir manualmente**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-fotograma-3.gif)
+
+### Fases
+
+El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mueven **suavemente** por la pantalla consiste en estos pasos:
+
+* **Actualizar** las posiciones de los objetos. Cada objeto móvil tendrá unas coordenadas que van evolucionando con el tiempo. Hay que **calcular** sus nuevas posiciones
+* **Borrar** la pantalla
+* **Pintar** en la pantalla todos los objetos visibles
+* **Repetir**
+
+Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
 
 
 -----
 
-El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mueven **suavemente** por la pantalla consiste en estos pasos:
-
-* **Actualizar** las posiciones de los objetos. Cada objeto móvil tendrá unas coordenadas que van evolucionando con el tiempo. Hay que calcular sus nuevas posiciones
-* **Borrar** el canvas
-* **Pintar** en el canvas todos los objetos visibles
-* **Repetir**
-
-Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
 
 # El rincón Friki
 
