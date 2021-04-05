@@ -424,7 +424,7 @@ Este es el **resultado** en el **navegador**:
 
 --------
 
-## Animaciones
+## Programando animaciones en Javascript
 
 Con el canvas se pueden realizar **animaciones**, por ejemplo para hacer **videojuegos 2D**. Para hacer las animaciones es necesario actualizar el canvas a una **frecuencia de 50Hz** o más, o lo que es lo mismo, **refrescarlo cada 20ms** o menos
 
