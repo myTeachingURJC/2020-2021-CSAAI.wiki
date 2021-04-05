@@ -130,8 +130,6 @@ Esto es lo que nos aparece al abrirlo en el **navegador**:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-01.png)
 
--------
-
 ### Ejemplo 2: Dibujando el trazo de un rectángulo
 
 Vamos a dibujar un **rectángulo** en el interior del canvas. Utilizaremos el mismo HTML y CSS que en el ejemplo anterior, pero cambiamos el código **javascript**
@@ -142,17 +140,13 @@ Para poder dibujar en el canvas hay que obtener un **objeto HTML especial** que 
 const ctx = canvas.getContext("2d");
 ```
 
-Ahora ya podemos dibujar usando los **métodos del contexto**. Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **cordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  El **origin de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas
+Ahora ya podemos dibujar usando los **métodos del contexto**. Cada una de los objetos a dibujar los delimitaremos por los métodos `ctx.beginPath()` y `ctx.closePath()`. Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **cordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  El **origin de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas
 
 ```javascript
 ctx.rect(5,5, 100, 50);
 ```
 
-Finalmente, para que aparezca el dibujo hay que invocar a alguno de los **métodos de dibujo**. Si sólo queremos que se dibuje el **trazo del rectángulo**, llamamos al método **stroke()**
-
-```javascript
-ctx.stroke()
-```
+Cada elemento tiene una parte interna: el relleno (fill) y un trazo (stroke). Para mostrar el interior usamos el método `ctx.fill()` y para mostrar el trazo el método `ctx.stroke()`
 
 El **código javascript** completo es el siguiente:
 
@@ -168,18 +162,29 @@ canvas.height = 100;
 //-- Obtener el contexto del canvas
 const ctx = canvas.getContext("2d");
 
-//-- Definir un rectangulo de dimensiones 100x50,
-//-- cuya esquina superior izquierda está en (5,5)
-ctx.rect(5,5, 100, 50);
+//-- Cada objeto a dibujar lo delimitaremos 
+//-- por los métodos beginPath() y closePath()
+ctx.beginPath();
+  //-- Definir un rectangulo de dimensiones 100x50,
+  //-- cuya esquina superior izquierda está en (5,5)
+  ctx.rect(5,5, 100, 50);
 
-//-- Dibujar
-ctx.stroke();
+  //-- Color de relleno del rectángulo
+  ctx.fillStyle = 'blue';
 
+  //-- Mostrar el relleno
+  ctx.fill();
+
+  //-- Mostrar el trazo del rectángulo
+  ctx.stroke();
+ctx.closePath();
 ```
 
 Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro del canvas:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-02.png)
+
+-------
 
 ### Ejemplo 3: Rellenando el rectángulo
 
