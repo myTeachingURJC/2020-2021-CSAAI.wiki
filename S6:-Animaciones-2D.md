@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Animaciones](#animaciones)  
   * [Fases](#fases)  
+  * [Ejemplo: Cálculo de los frames por segundo](#ejemplo-c%C3%A1lculo-de-los-frames-por-segundo)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
