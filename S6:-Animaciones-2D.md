@@ -510,21 +510,17 @@ Además de las ecuaciones que describen el tipo de movimiento, necesitamos **con
 
 La **física del rebote** es también muy sencilla de programar: basta con **comprobar la posición del elemento**, y si ha llegado a la **pared límite** hay que cambiar el **signo de su velocidad**. Así por ejemplo si hay una bola que se mueve horizontalmente hacia una pared situada en la derecha, con velocidad velx, al llegar a la posición de la pared deberemos cambiar el signo de la velocidad en el eje horizontal:
 
-```
+```javascript
 //-- Rebote en pared vertical: cambiar el signo de la velocidad x
 velx = -velx;
 ```
 
+### Ejemplo 8: Animando un objeto parado
+
+
 --------
 
-Con el canvas se pueden realizar **animaciones**, por ejemplo para hacer **videojuegos 2D**. Para hacer las animaciones es necesario actualizar el canvas a una **frecuencia de 50Hz** o más, o lo que es lo mismo, **refrescarlo cada 20ms** o menos
 
-El **algoritmo** para hacer las animaciones es el siguiente:
-
-* **Borrar el canvas**, usando la función **clearRect()** (especificando el rectángulo a borrar)
-* **Actualizar** la posición de los objetos
-* **Dibujar** los objetos
-* Estas acciones se deben **repetir** cada **20 ms**, usando **setInterval()**
 
 ### Ejemplo 9: Movimiento horizontal de un rectángulo
 
