@@ -229,9 +229,7 @@ El **resultado** es este:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-03.png)
 
-------
-
-### Ejemplo 5: Tirando líneas
+### Ejemplo 4: Tirando líneas
 
 Para dibujar **líneas** en el canvas se usan los **métodos moveTo()** y **lineTo()**. Con el primero se define el **punto inicial** de la línea. Y con el segundo se **pinta la línea** hasta el punto destino. El **grosor de los trazos** de las líneas se define con la **propiedad lineWidth** y el **color** con **strokeStyle**
 
@@ -268,7 +266,10 @@ ctx.stroke()
 
 Este es el **resultado**:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/canvas-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/canvas-04.png)
+
+------
+
 
 ### Ejemplo 6: Dibujando círculos
 
