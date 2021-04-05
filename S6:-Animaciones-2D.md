@@ -21,6 +21,7 @@
   * [Ejemplo 5: Dibujando círculos](#ejemplo-5-dibujando-c%C3%ADrculos)  
   * [Ejemplo 6: Poniendo textos](#ejemplo-6-poniendo-textos)  
   * [Ejemplo 7: Poniendo imágenes](#ejemplo-7-poniendo-im%C3%A1genes)  
+* [Programando animaciones en Javascript](#programando-animaciones-en-javascript)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
