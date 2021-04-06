@@ -964,6 +964,8 @@ En la animación vemos el resultado. Nuestro objeto se mueve también verticalme
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-05.gif)
 
 
+### Ejemplo 13: Rectángulo rebotando dentro del canvas en 2D
+
 # El rincón Friki
 
 TODO
