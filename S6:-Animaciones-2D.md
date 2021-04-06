@@ -26,6 +26,7 @@
   * [Actualización de elementos: Física](#actualizaci%C3%B3n-de-elementos-f%C3%ADsica)  
   * [Borrado del canvas](#borrado-del-canvas)
   * [Ejemplo 8: Animando un objeto en reposo](#ejemplo-8-animando-un-objeto-en-reposo)  
+  * [Ejemplo 9: Movimiento horizontal de un rectángulo](#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo)  
 * TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
@@ -713,6 +714,8 @@ Al recargar la página veremos cómo el **rectángulo rojo** se mueve hacia la *
 Desde la consola podemos controlar su física. Asignamos el valor x = 0 para volver al inicio, y cambiamos la velocidad a diferentes valores para comprobar que efectivamente se mueve más rápidamente: velx = 2, velx = 5,...
 
 ¡Ya tenemos nuestra primera animación! 😀️
+
+
 
 # El rincón Friki
 
