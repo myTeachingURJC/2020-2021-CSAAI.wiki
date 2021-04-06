@@ -57,44 +57,43 @@ Puedes introducir las mejoras adicionales que consideres necesarias. Algunas pro
 
 ## ¡A practicar!
 
------
+Para **orientarte** en el diseño del videojuego se proponen las siguientes actividades:
 
-Para practicar con **Javascript** haz desde cero los ejemplos mostrados en la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P2/S4** de tus prácticas. Comprueba su funcionamiento y estúdialos. **Súbelos** al repositorio
+* Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D). Asegúrate de probarlos y entenderlos. Guárdalos en el **directorio P3/S6** de tus prácticas. Si los subes al repositorio serán la prueba objetiva de que has estado trabajando
 
-Comprueba también el ejemplo 10 mostrado en esta sesión y practica con el depurador
+* Haz los siguientes ejercicios para practicar y pensar sobre la práctica. Guárdalos en el **directorio P3/L8**. Dale los nombres que consideres
 
-Para seguir avanzando se proponen los siguientes **ejercicios**:
+### Ejercicio 1: Escenario
 
-### Ejercicio 1: Botón
+Implementa funciones para dibujar el escenario: Los puntos, las vidas, los ladrillos, la raqueta, la bola... Así te harás una idea de cómo va quedando y practicarás con el canvas
 
-Coloca un botón y haz que se imprima un mensaje en la consola cada vez que se pulse
+### Ejercicio 2: Bola rebotando
 
-### Ejercicio 2: Botón y párrafo
+En este escenario inicial, implementa la animación de una bola que rebote en las paredes. De momento haz que sólo rebote en las paredes límites del juego (ni en los ladrillos ni en la raqueta)
 
-Modifica el programa anterior para que se imprima un mensaje en un párrafo HTML
+### Ejercicio 3: Saque con un botón de start
 
-### Ejercicio 3: Botón y dígito 1
+Añade un botón de saque que inicie el movimiento de la bola y elimina el rebote en la parte inferior. Puedes hacer que inicialmente la bola arranque hacia arriba. Cuando la bola alcance la parte inferior se vuelve al punto inicial: hasta que no se pulse el botón no se lanza la siguiente bola. Piensa en cómo programar este comportamiento
 
-Modifica el programa anterior para que se añada un '1' al final del párrafo cada vez que se pulse el botón
+### Ejercicio 4: Botones de movimiento de la raqueta
 
-### Ejercicio 4: Botón y dígito 2
+Añade un par de botones que te permitan mover la raqueta con ellos (más adelante lo moveremos con las teclas, pero de momento hazlo con los botones que ya sabes manejar). ¿Eres capaz de implementar el rebote de la bola en la raqueta? ¡Inténtalo! ¡Piénsalo!
 
-Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por ejemplo el 2). 
+### Ejercicio 5: Contador de vidas
 
-Esto todavía no es una calculadora, pero se va acercando 🙂
+Modifica el ejemplo anterior para que cada vez que la bola rebase la parte inferior se decremente el contador de vidas en 1, y se dibuje en la pantalla 
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript) en P2/S4
+- [ ] [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D) en P3/S6
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
-- [ ] Haz el ejemplo 10
-- [ ] Haz los ejercicios del 1 al 4 propuestos en la práctica
-- [ ] Con lo que llevas hecho, piensa cómo podrías hacer una calculadora
+- [ ] Haz los ejercicios del 1 al 5 propuestos en la práctica. Súbelos con los nombres que quieras al directorio P3/L8
+- [ ] Con lo que llevas hecho, piensa cómo podrías implementar las partes que quedan del juego
 
 
 ## Conclusiones
 
-Ya sabemos **ejecutar** nuestros primeros **programas en Javascript** y cómo mostrar información en la consola. Sabemos cómo añadir texto y cómo depurar los programas. Y también hemos aprendido a reaccionar al evento de **onclick**
+Ya sabemos **hacer animaciones** en javascript, y tenemos una ligera idea de cómo usarlas para crear un juego sencillo. Pintar en el canvas ya no tiene secretos...
 
 # Autor
 
