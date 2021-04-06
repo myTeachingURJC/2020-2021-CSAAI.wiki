@@ -85,9 +85,9 @@ Modifica el ejemplo anterior para que cada vez que la bola rebase la parte infer
 
 ## Resumen de tareas a realizar
 
-- [ ] [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D) en P3/S6
+- [ ] Haz los ejemplos de la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D) en P3/S6
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
-- [ ] Haz los ejercicios del 1 al 5 propuestos en la práctica. Súbelos con los nombres que quieras al directorio P3/L8
+- [ ] Haz los ejercicios del 1 al 5 propuestos en esta sesión (L8). Súbelos con los nombres que quieras al directorio P3/L8
 - [ ] Con lo que llevas hecho, piensa cómo podrías implementar las partes que quedan del juego
 
 
