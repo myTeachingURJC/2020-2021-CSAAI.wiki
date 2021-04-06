@@ -26,13 +26,15 @@
 
 Para practicar la **generación de animaciones** vamos a implementar un videojuego retro sencillo: una versión del [Breakout](https://en.wikipedia.org/wiki/Breakout_(video_game)), creado por Atari en 1976
 
-En [este vídeo de youtube](https://www.youtube.com/watch?v=hW7Sg5pXAok) puedes ver en funcionamiento el juego original. Está influienciado por el [Pong](https://es.wikipedia.org/wiki/Pong), uno de los primeros videojuegos
+En [este vídeo de youtube](https://www.youtube.com/watch?v=hW7Sg5pXAok) puedes ver en funcionamiento el juego original. Está influenciado por el [Pong](https://es.wikipedia.org/wiki/Pong), uno de los primeros videojuegos
 
 [![Click to see the youtube video](http://img.youtube.com/vi/hW7Sg5pXAok/0.jpg)](https://www.youtube.com/watch?v=hW7Sg5pXAok)
 
-El juegador mueve una raqueta horizontalmente, que golpea una pelota que rebota en las paredes y rompe unos ladrillos situados en la parte superior
+El juegador mueve una **raqueta** horizontalmente, que golpea una **pelota** que rebota en las paredes y rompe unos **ladrillos** situados en la parte superior
 
 ## Enunciado de la Práctica 3 (ESPECIFICACIONES)
+
+---------
 
 Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro fichero separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: **suma**, **resta**, **producto** y **división**, y el **botón de =** para **calcular** el resultado. Deberá haber un botón de **AC** para llevar la calculadora al **estado inicial** (Reset). Habrá un **botón de DEL** para borrar el último carácter introducido
 
