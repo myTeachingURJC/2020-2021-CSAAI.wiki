@@ -5,7 +5,8 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 6-Abril-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Manejo básico del canvas
+  * Animaciones en el canvas
 
 ## Contenido
 
