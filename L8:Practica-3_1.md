@@ -34,139 +34,30 @@ El juegador mueve una **raqueta** horizontalmente, que golpea una **pelota** que
 
 ## Enunciado de la Práctica 3 (ESPECIFICACIONES)
 
----------
+Programar en **javascript**, en el navegador, una versión del juego retro **Breakout**. La raqueta se debe mover con las **flechas** del teclado. Al apretar la **tecla espacio** aparecerá la pelota y comenzará la partida. En esta **versión básica** el ángulo de rebote de la pelota sobre la raqueta se puede dejar constante (por ejemplo a 45 grados)
 
-Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro fichero separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: **suma**, **resta**, **producto** y **división**, y el **botón de =** para **calcular** el resultado. Deberá haber un botón de **AC** para llevar la calculadora al **estado inicial** (Reset). Habrá un **botón de DEL** para borrar el último carácter introducido
+Deberá haber al menos **9 columnas** de ladrillos, de al menos **5 filas** cada una (un mínimo de 45 ladrillos). La puntuación de cada ladrillo será de 1 (en este versión básica). Se dispondrá en total de 3 vidas. Cada vez que no se consiga golpear la bola el jugador perderá una vida. En la parte superior debe figurar la puntuación y el número de vidas que quedan
 
-La calculadora deberá disponer de un controlador básico que **impida introducir expresiones erroneas** como por ejemplo "1++2". Todas las expresiones a calcular deberán ser de la forma `<Número> <Operador> <Número>`. Es decir, las operaciones siempre serán sólo entre dos números. Así, la expresión "1+2+3" no es válida. Para calcularla habrá que hacer primero "1+2" y darle al igual. A este resultado ahora ya le podemos sumar el 3. El controlador se encargará de no permitir que se introduzcan otras expresiones. 
+En esta versión básica, no hace falta que tenga sonido
 
-Deberás incluir en el fichero **README.md** de la práctica 2 un **manual de usuario básico** indicando el funcionamiento de tu calculadora e **indicando explícitamente** las **mejoras** que has introducido
+Deberás incluir en el fichero **README.md** de la práctica 3 un **manual de usuario básico** indicando el funcionamiento de tu juego e **indicando explícitamente** las **mejoras** que has introducido
 
-La calculadora deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P2/** 
+El juego deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P3/** 
 
 ### Mejoras
 
 Puedes introducir las mejoras adicionales que consideres necesarias. Algunas propuestas de mejora son:
 
-* **Botones de cambio de base** para realizar operaciones con números en binario, en hexadecimal o ambos
-* **Creación del teclado** directamente desde javascript, insertando las teclas en el DOM (en vez de tenerlas definidas en el HTHML)
-
-## Comprobando elementos en la consola
-
-La **consola del navegador** nos permite **ver el contenido** de todos los **elementos** creados y **modificar** sus valores. Vamos a probar el [Ejemplo 5 de la sesión S4](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript#ejemplo-5-leyendo-un-p%C3%A1rrafo)
-
-Abrimos la consola del navegador (Ctrl-Shift-K) y tecleamos `test`
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-01.png)
-
-Nos indica que el **elemento test** es un párrafo (tipo p). Si pasamos le curso por encima se resalta el párrafo en el navegador y si se pincha sobre él se abre la pestaña de **Inspector** y tenemos acceso a su estilo
-
-Desde la consola tenemos acceso a **todas las propiedades** del párrafo test. Si escribimos `test.innerHTML` vemos en la consola el contenido del párrafo
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-02.png)
-
-Si **asignamos** un valor nuevo a esta propiedad, el párrafo cambiará:  `test.innerHTML="Párrafo cambiado!!!!"`
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-03.png)
-
-Utilizando el operador `+=` de Javascript podemos añadir otra cadena: `test.innerHTML+="Trozo añadido"`
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-04.png)
-
-Y por supuesto también podemos **cambiar** directamente **la propiedades del estilo**. Por ejemplo vamos a poner **fondo amarillo**: `test.style.background="yellow"`
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/consola-05.png)
-
-## Usando el depurador del navegador
-
-El navegador incorpora un **depurador** (Debugger) de Javascript que nos permite **ejecutar las instrucciones paso a paso** y comprobar qué está sucenciendo. Es una **herramienta clave** para entender cómo funcionan nuestros programas y sobre todo **encontrar los fallos**
-
-Para mostrar su uso vamos a usar esta **página HTML**, que guardamos en el **fichero Ej-10.html**
-
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejemplo 10</title>
-    <script src="Ej-10.js" defer></script>
-</head>
-<body>
-    <p id="test">Haz click en este Párrafo...</p>
-</body>
-</html>
-```
-
- Y su correspondiente Javascript en el **fichero Ej-10.js**
-
-```js
-console.log("Ejecutnado JS...");
-
-//-- Obtener el párrafo
-const test = document.getElementById('test');
-
-//-- Funcion de retrollamada de la pulsación del párrafo
-test.onclick = () => {
-    console.log("Click!");
-
-    //-- Cambiar el color del fondo...
-    //-- Si no tenía color asignado ponemos amarillo
-    if (test.style.backgroundColor == "") {
-        test.style.backgroundColor = "yellow";
-    }
-    //-- Si ya tiene color se lo quitamos
-    else {
-        test.style.backgroundColor = "";
-    }
-
-}
-```
-
-Cada vez que **pulsemos sobre el párrafo**, se **cambia el color del fondo**. Se alterna entre blanco y amarillo. En esta **animación** lo vemos en funcioamiento
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-01.gif)
-
-Con el ejemplo anterior cargado, si **pinchamos** en el nombre del programa en js, en la parte de la derecha o bien en la pestaña **Debugger** aparece el **depurador**
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-02.png)
-
-En el **panel central** vemos el **código javascript**. Al hacer **clicks** en los **números de línea** se establecen **puntos de ruptura** (Breakpoints). Son los luegares donde queremos que la ejecución **se detenga** y entre en **modo paso a paso**. Ponemos uno en la **línea 8**
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-03.png)
-
-Ahora, cuando se vaya a ejecutar esa línea, **el programa se detendrá**. Lo comprobamos haciendo **click en el párrafo**
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-04.png)
-
-Aparece un mensaje indicando que l**a ejecución está detenida+*. Está en la línea 8. Esa línea todavía no se ha ejecutado. Pinchamos en el icono de **Step Over** en la parte superior del panel derecho
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-05.png)
-
-La instrucción **se ejecuta** y se marca la **siguiente instrucción** a ejecutar. A esta acción de ejecutar una instrucción y pasar a la siguiente se le denomina **dar un paso**
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-06.png)
-
-Si ahora pinchamos en la **pestaña de la consola**, veremos que efectivamente se ha impreso el mensaje "Click!"
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-07.png)
-
-Volvemos al depurador. **Avanzamos un par de pasos+*, pinchando en **STEP OVER** dos veces, y el fondo del párrafo se pone **amarillo**
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-08.png)
-
-Para **continuar** con la ejecución pulsamos el **botón triangular** situado a la izquierda de step over
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-09.png)
-
-El **breakpoint** sigue en la línea 8, por lo que cuando se reciba otro **evento de click** se **volverá a detener**. Para quitarlo volvemos a pinchar en la línea 8
-
-En esta **animación** se muestra el proceso completo:
-
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-10.gif)
+* Añadir los sonidos de rebote de la bola y la destrucción de los ladrillos
+* Puntuación variable de los ladrillos: Los situados más arriba tendrán puntuaciones mayores que los de las primeras filas
+* Cambio del ángulo de rebote: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
+* Velocidad y ángulo aleatorios de la bola en el saque: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible
+* Añadir un cronómetro de la duración del juego: Al sacar se pone en marcha. Con cada vida perdida se para
+* ¿Se te ocurren otras mejoras? ¡Adelante! ¡Usa tu creatividad para añadir nuevas funcionalidades a tu juego retro!
 
 ## ¡A practicar!
+
+-----
 
 Para practicar con **Javascript** haz desde cero los ejemplos mostrados en la [sesión 4 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript). Guárdalos en **ficheros independientes** y sitúalos en el **directorio P2/S4** de tus prácticas. Comprueba su funcionamiento y estúdialos. **Súbelos** al repositorio
 
