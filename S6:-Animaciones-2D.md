@@ -715,6 +715,88 @@ Desde la consola podemos controlar su física. Asignamos el valor x = 0 para vol
 
 ¡Ya tenemos nuestra primera animación! 😀️
 
+### Ejemplo 10: Rebote del rectángulo
+
+Vamos a **modificar la física** para que cuando el rectángulo alcance la **posición de la derecha** del canvas, **rebote** y vuelva hacia atrás. Para lograr este rebote hay que detectar primero **cuándo** se alcanza el borde derecho y luego **cambiar de signo su velocidad**
+
+Añadimos esto en la **física**:
+
+```javascript
+//-- Comprobar colisión con borde derecho
+  //-- Si se alcanza la anchura del canvas, se cambia la velocidad
+  //-- de signo (rebote)
+  if (x >= canvas.width) {
+    velx = -velx;
+  }
+```
+
+También modificamos la velocidad inicial a 2, para que vaya más rápido. El código final que nos queda es este:
+
+```javascript
+console.log("Ejecutando JS...");
+
+const canvas = document.getElementById("canvas");
+
+//-- Definir el tamaño del canvas
+canvas.width = 300;
+canvas.height = 100;
+
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
+
+//-- Coordenadas del objeto
+let x = 0;
+let y = 10;
+
+//-- Velocidad horizontal del objeto
+let velx = 2;
+
+//-- Funcion principal de animacion
+function update() 
+{
+  console.log("test");
+  //-- Algoritmo de animacion:
+  //-- 1) Actualizar posicion del  elemento
+  //-- (física del movimiento rectilineo uniforme)
+
+  //-- Comprobar colisión con borde derecho
+  //-- Si se alcanza la anchura del canvas, se cambia la velocidad
+  //-- de signo (rebote)
+  if (x >= canvas.width) {
+    velx = -velx;
+  }
+
+  //-- Actualizar la posición
+  x = x + velx;
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Dibujar los elementos visibles
+  ctx.beginPath();
+    ctx.rect(x, y, 20, 20);
+
+    //-- Dibujar
+    ctx.fillStyle = 'red';
+
+    //-- Rellenar
+    ctx.fill();
+
+    //-- Dibujar el trazo
+    ctx.stroke()
+  ctx.closePath();
+
+  //-- 4) Volver a ejecutar update cuando toque
+  requestAnimationFrame(update);
+}
+
+//-- ¡Que empiece la función!
+update();
+```
+
+Al **recargar** la página vemos su funcionamiento. Efectivamente ahora el **rectángulo rebota** al llegar al extremo derecho del canvas:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-03.gif)
 
 
 # El rincón Friki
