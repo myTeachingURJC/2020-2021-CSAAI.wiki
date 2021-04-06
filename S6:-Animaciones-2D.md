@@ -29,6 +29,7 @@
   * [Ejemplo 9: Movimiento horizontal de un rectángulo](#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo)  
   * [Ejemplo 10: Rebote del rectángulo](#ejemplo-10-rebote-del-rect%C3%A1ngulo)  
   * [Ejemplo 11: Rectángulo confinado horizontalmente](#ejemplo-11-rect%C3%A1ngulo-confinado-horizontalmente)  
+  * [Ejemplo 12: Movimiento rectilíneo uniforme bidimensional](#ejemplo-12-movimiento-rectilineo-uniforme-bidimensional)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
