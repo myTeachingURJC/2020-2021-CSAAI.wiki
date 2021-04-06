@@ -13,8 +13,6 @@
 * [Introducción](#introducci%C3%B3n)
 * [Enunciado de la práctica 3 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-3-especificaciones)  
   * [Mejoras](#mejoras)  
-* [Comprobando elementos en la consola](#comprobando-elementos-en-la-consola)  
-* [Usando el depurador del navegador](#usando-el-depurador-del-navegador)  
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
