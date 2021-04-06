@@ -28,7 +28,6 @@
   * [Ejemplo 8: Animando un objeto en reposo](#ejemplo-8-animando-un-objeto-en-reposo)  
   * [Ejemplo 9: Movimiento horizontal de un rectángulo](#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo)  
   * [Ejemplo 10: Rebote del rectángulo](#ejemplo-10-rebote-del-rect%C3%A1ngulo)  
-* TODO
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
