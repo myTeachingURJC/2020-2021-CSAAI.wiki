@@ -37,15 +37,16 @@ S11
 
 L8  
 L9  
+L10
 
 ## Práctica 4: Procesado de imagen
 
-L10  
+L11  
 
 ## Práctica 5: Vídeo
 
-L11  
 L12  
+L13  
 
 
 
