@@ -530,6 +530,109 @@ Donde canvas es el elemento HTML del canvas
 
 En este primer ejemplo mostraremos el **esquema de animación**, pero aplicado a un objeto que está en **reposo**, es decir, con **velocidad 0**, por lo que no se mueve. Sin embargo el **bucle principal** de la animación sí está activo. La posición del elemento la podemos cambiar manualmente, desde la consola del navegador
 
+En los ficheros html y css tenemos lo mismo que en los ejemplos anteriores:
+
+* **Fichero Ej-08.html**:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="anim-01.js" defer></script>
+    <link rel="stylesheet" href="anim-01.css">
+    <title>Ejemplo 8: Animación</title>
+</head>
+<body>
+    <h2>Canvas</h2>
+    <canvas id="canvas"></canvas>
+</body>
+</html>
+```
+
+* **Fichero anim-01.css**
+
+```css
+/* Estilo del canvas
+  Lo bordeamos con una línea negra y le damos fondo
+  azul para distinguirlo
+*/
+
+canvas {
+    background-color: lightblue;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    border-radius: 5px;
+  }
+```
+
+* **Fichero anim-01.js**
+
+```javascript
+console.log("Ejecutando JS...");
+
+const canvas = document.getElementById("canvas");
+
+//-- Definir el tamaño del canvas
+canvas.width = 300;
+canvas.height = 100;
+
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
+
+//-- Posición del elemento a animar
+let x = 0;
+let y = 0;
+
+//-- Funcion principal de animacion
+function update() 
+{
+  console.log("test");
+  //-- Algoritmo de animacion:
+  //-- 1) Actualizar posiciones de los elementos
+  //-- Por hacer
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Dibujar los elementos visibles
+  ctx.beginPath();
+    ctx.rect(x, y, 20, 20);
+
+    //-- Dibujar
+    ctx.fillStyle = 'red';
+
+    //-- Rellenar
+    ctx.fill();
+
+    //-- Dibujar el trazo
+    ctx.stroke()
+  ctx.closePath();
+
+  //-- 4) Volver a ejecutar update cuando toque
+  requestAnimationFrame(update);
+}
+
+//-- ¡Que empiece la función!
+update();
+```
+
+Se definen las variables x,y para almacenar la posición del elemento. En la función principal (update) se imprime un mensaje en la constola (test) para comprobar que está funcionando. Como el elemento está en reposo, no se actualiza su posición. O visto de otra manera, al ser la velocidad 0 la actualización de sus coordenadas sería:
+
+```javascript
+//-- El objeto está en reposo (velocidad = 0)
+x = x + 0;
+y = y + y;
+```
+
+El elemento a animar está constantemente siendo redibujado, pero siempre en la misma posición, por eso no vemos movimiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-01.gif)
+
+Al ejecutarlo observamos en la consola que efectivamente el mensaje de **test** está siendo constantemente actualizado. Si ahora desde la consola cambiamos las coordenadas del objeto, asignando valores a x,y, veremos cómo efectivamente cambia de posición, aunque sigue en reposo, sin moverse
 
 --------
 
