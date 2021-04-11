@@ -50,7 +50,7 @@ L13
 
 ## Examenes
 
-* [2019-Mayo-09: Ordinario](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-05-09-Ordinario/2019-mayo-09-teoria-csaai.pdf)
+* **2019-Mayo-09: Ordinario**: [Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-05-09-Ordinario/2019-mayo-09-teoria-csaai.pdf), [Sol](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2019-05-09-Ordinario/2019-mayo-09-teoria-csaai-sol.pdf)
 
 
 
