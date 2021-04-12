@@ -209,8 +209,273 @@ Y en esta **animación** se muestra en funcionamiento:
 
 El Audio funciona exactamente igual que el vídeo. Para más información y ejemplos se puede consultar este [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
 
+--------
 
+## Manejando las teclas
 
+Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript accediendo al objeto **window**
+
+Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
+
+### Ejemplo 1: Detectando una tecla
+
+En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. El color se modifica al cambiar la activación de la **clase color** 
+
+* Fichero **teclas-01.html:**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 01</title>
+    <script src="teclas-01.js" defer></script>
+    <link rel="stylesheet" href="teclas-01.css">
+  </head>
+  <body>
+    <p>Pulsa la tecla ESPACIO</p>
+  </body>
+</html>
+```
+
+* Fichero **teclas-01.css**:
+
+```css
+/*
+   Clase color. Cambiar el color
+   del fondo
+*/
+.color {
+  background: lightblue;
+}
+```
+
+* Fichero **teclas-01.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Acceder al cuerpo del documento HTML
+//-- Es el primer elemento, porque sólo hay un cuerpo
+body = document.getElementsByTagName('body')[0]
+
+//-- Funcion de retrollamada de tecla pulsada
+window.onkeydown = (e) => {
+  
+  //-- Comprobar si la tecla es un espacio
+  if (e.key == ' ') {
+
+    //-- Cambiar la activación de la clase color
+    body.classList.toggle("color");
+  }
+}
+```
+Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById()
+
+La tecla pulsada se detecta comprobando el valor de la propiedad **e.key**. Si es igual a un espacio ' ' entonces cambiamos el color
+
+Fíjate en el método **classList.toggle("color")** aplicado sobre body. La primera vez que se llama, añade el **elemento body** a la **clase css "color"**, por lo que el navegador le aplica las propiedades de esa clase: pone el **fondo azul**. La siguiente vez que se llame hace lo contrario: saca a body de la clase color, y el navegador aplica el estilo por defecto, que es sin color de fondo
+
+En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-01.gif)
+
+### Ejemplo 2: Detectando pulsaciones y liberaciones de teclas
+
+Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. Esto nos será muy útil para un mejor control de las raqueas del pong
+
+En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-02.gif)
+
+* Fichero **teclas-02.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 2</title>
+    <script src="teclas-02.js" defer></script>
+  </head>
+  <body>
+    <p>Pulsa una tecla</p>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+* Fichero: **teclas-02.js**
+
+```js
+console.log("Ejecutando JS...");
+
+const display = document.getElementById("display");
+
+//-- Tecla pulsada: Mostrar su información
+window.onkeydown = (e)=> {
+  display.innerHTML = `Tecla: ${e.key}. Código: ${e.keyCode}`
+}
+
+//-- Tecla liberada: Borrar el párrafo
+window.onkeyup = (e) => {
+  display.innerHTML = ""
+}
+```
+### Pong: Haciendo el saque con la tecla ESPACIO
+
+Partimos de la **última versión** del PONG que teníamos en la sesión anterior. Sustituiremos el **botón de saque** por la **tecla ESPACIO**. Al apretarla, la bola comenzará a moverse. Así es como nos queda:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-01.gif)
+
+El **fichero HTML** es similar, pero quitando el botón y colocando un párrafo indicando que se pulse el ESPACIO para sacar
+
+* Fichero **pong-11.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-11.js" defer></script>
+    <title>PONG 11</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <p>Pulsa ESPACIO para sacar</p>
+  </body>
+</html>
+```
+
+En el **fichero javascript** hay que añadir la **función de retrollamada** del teclado. Usamos un *case* porque añadiremos más teclas en las siguientes versiones:
+
+```js
+//-- Retrollamada de las teclas
+window.onkeydown = (e) => {
+
+  //-- Según la tecla se hace una cosa u otra
+  switch (e.key) {
+
+    //-- Tecla ESPACIO: Saque
+    case " ":
+      bola_x = 50;
+      bola_vx = 6;
+  }
+}
+```
+Por comodida para hacer las pruebas, aquí está el fichero completo:
+
+* Fichero: **pong-11.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//-- Variables para la bola
+let bola_x = 50;
+let bola_vx = 0;
+
+//-- Pintar todos los objetos en el canvas
+function draw() {
+
+  //----- Dibujar la Bola
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- x,y, anchura, altura
+  ctx.rect(bola_x, 200, 10, 10);
+  ctx.fill();
+
+  //------- Dibujar las raquetas
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- Raqueta izquierda
+  ctx.rect(50, 100, 10, 40);
+
+  //-- Raqueta derecha
+  ctx.rect(540, 300, 10, 40);
+
+  //-- Pintar!
+  ctx.fill();
+
+  //--------- Dibujar la red
+  ctx.beginPath();
+
+  //-- Estilo de la linea: discontinua
+  //-- Trazos de 10 pixeles, y 10 de separacion
+  ctx.setLineDash([10, 10]);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 2;
+  //-- Punto superior de la linea. Su coordenada x está en la mitad
+  //-- del canvas
+  ctx.moveTo(canvas.width/2, 0);
+
+  //-- Dibujar hasta el punto inferior
+  ctx.lineTo(canvas.width/2, canvas.height);
+  ctx.stroke();
+
+  //------ Dibujar el tanteo
+  ctx.font = "100px Arial";
+  ctx.fillStyle = "white";
+  ctx.fillText("0", 200, 80);
+  ctx.fillText("1", 340, 80);
+}
+
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+
+  //-- Comprobar si la bola ha alcanzado el límite derecho
+  //-- Si es así, se cambia de signo la velocidad, para
+  // que "rebote" y vaya en el sentido opuesto
+  if (bola_x >= canvas.width) {
+    //-- Hay colisión. Cambiar el signo de la bola
+    bola_vx = bola_vx * -1;
+  }
+
+  //-- Actualizar coordenada x de la bola, en funcion de
+  //-- su velocidad
+  bola_x += bola_vx;
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+
+//-- Arrancar la animación
+setInterval(()=>{
+  animacion();
+},16);
+
+//-- Retrollamada de las teclas
+window.onkeydown = (e) => {
+
+  //-- Según la tecla se hace una cosa u otra
+  switch (e.key) {
+
+    //-- Tecla ESPACIO: Saque
+    case " ":
+      bola_x = 50;
+      bola_vx = 6;
+  }
+}
+```
 
 # Autor
 
