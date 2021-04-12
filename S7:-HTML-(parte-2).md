@@ -10,7 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* TODO
+* [Elementos de interfaz con usuario](#elementos-de-interfaz-con-usuario)
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
@@ -20,7 +20,7 @@
 
 En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos desde Javascript**: elementos para interfaces de control (checkboxes, sliders, teclas...), gráficos en **formato vectorial** (SVG) y reproduccion de **Audio** y **vídeo**
 
-## Elementos de interfaz
+## Elementos de interfaz con usuario
 
 
 
