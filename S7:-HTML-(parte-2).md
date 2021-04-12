@@ -26,6 +26,48 @@ En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos
 
 -----------------
 
+
+### Manejando un deslizador
+
+Los **deslizadores** son **elementos de entrada** que nos permiten introducir muy rápidamente un **número** dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
+
+Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "range" en el atributo **type**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>DESLIZADOR 1</title>
+    <script src="deslizador.js" defer></script>
+  </head>
+  <body>
+    <input type="range" id="deslizador" min="0" max="255" value="0"/>
+    <p id="display">00</p>
+  </body>
+</html>
+```
+
+En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Cada vez que se mueve con el ratón, se activará el **evento input**, que podemos capturar desde nuestros programas javascript:
+
+```js
+console.log("Deslizador... main")
+
+const deslizador = document.getElementById('deslizador')
+const display = document.getElementById('display')
+
+deslizador.oninput = () => {
+    display.innerHTML = deslizador.value
+}
+```
+
+El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que lo movemos, situamos su valor en el párrafo **display** para visualizarlo:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-07.gif)
+
+
+-----------------
+
 ## Elemento Vídeo
 
 Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
@@ -476,6 +518,275 @@ window.onkeydown = (e) => {
   }
 }
 ```
+
+------------------------
+
+### Ejemplo: Botones sonoros
+
+Para probar haremos un programa con **dos botones**. Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3)
+
+Los **ficheros de audio** son los siguientes. Descárgarlo y colócalos en el mismo directorio donde esté el fichero html y el javascript
+
+* [click.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/click.mp3)  
+* [what.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/what.mp3)
+
+En el **fichero HTML** simplemente se colocan los **botones** y se carga el javascript
+
+* Fichero **sonidos-01.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <script src="sonidos-01.js" defer></script>
+    <title>Sonidos 01</title>
+  </head>
+  <body>
+    <p>Prueba de sonidos</p>
+    <button id="click">Click</button>
+    <button id="what">What</button>
+  </body>
+</html>
+```
+
+Desde javascript obtenemos los botones y creamos dos objetos de audio a partir de los ficheros mp3
+
+* Fichero **sonidos-01.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//--Obtener los botones
+const click = document.getElementById("click")
+const what = document.getElementById("what");
+
+//-- Crear los elementos de sonido
+const click_sound = new Audio('click.mp3');
+const what_sound = new Audio('what.mp3');
+
+click.onclick = () => {
+  click_sound.currentTime = 0;
+  click_sound.play();
+}
+
+what.onclick = () => {
+  what_sound.currentTime = 0;
+  what_sound.play();
+}
+```
+
+Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuviese reproduciéndose el sonido) mediante el atributo **currentTime** y se llama al método **play()** para que suene
+
+Lo podemos probar directamente desde el **previsualizador del Atom**. Los sonidos se escucharán también
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/sonidos-01.png)
+
+## Sonidos de rebote en el pong
+
+Añadiremos los **sonidos del rebote** de la pelota en la raqueta y en las paredes. Los **sonidos del juego original** están en estos archivos (aunque puedes utilizar otros si quieres)
+
+* [Pong-raqueta.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-raqueta.mp3)
+* [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
+* [Pong-tanto.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-tanto.mp3)
+
+El fichero HTML es similar a los de la sesión anterior:
+
+* Fichero **pong-18.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="bola.js"></script>
+    <script src="raqueta.js"></script>
+    <script src="pong-18.js" defer></script>
+    <title>PONG 18</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <p>Pulsa ESPACIO para sacar</p>
+    <p>Teclas q y a: Mover raqueta izquierda</p>
+  </body>
+</html>
+```
+
+Lo primero es leer los **archivos mp3** con los sonidos:
+
+```js
+//-- Obtener Sonidos
+const sonido_raqueta = new Audio("pong-raqueta.mp3");
+const sonido_rebote = new Audio("pong-rebote.mp3");
+```
+
+Luego se reproducen igual que en el ejemplo anterior, usando **currentTime** y **play()**, en el momento adecuado
+
+
+* Fichero **pong-18.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//-- Obtener Sonidos
+const sonido_raqueta = new Audio("pong-raqueta.mp3");
+const sonido_rebote = new Audio("pong-rebote.mp3");
+
+//-- Pintar todos los objetos en el canvas
+function draw() {
+
+  //----- Dibujar la Bola
+  bola.draw();
+
+  //-- Dibujar las raquetas
+  raqI.draw();
+  raqD.draw();
+
+  //--------- Dibujar la red
+  ctx.beginPath();
+
+  //-- Estilo de la linea: discontinua
+  //-- Trazos de 10 pixeles, y 10 de separacion
+  ctx.setLineDash([10, 10]);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 2;
+  //-- Punto superior de la linea. Su coordenada x está en la mitad
+  //-- del canvas
+  ctx.moveTo(canvas.width/2, 0);
+
+  //-- Dibujar hasta el punto inferior
+  ctx.lineTo(canvas.width/2, canvas.height);
+  ctx.stroke();
+
+  //------ Dibujar el tanteo
+  ctx.font = "100px Arial";
+  ctx.fillStyle = "white";
+  ctx.fillText("0", 200, 80);
+  ctx.fillText("1", 340, 80);
+}
+
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+
+  //-- Actualizar la raqueta con la velocidad actual
+  raqI.update();
+  raqD.update();
+
+
+  //-- Comprobar si la bola ha alcanzado el límite derecho
+  //-- Si es así, se cambia de signo la velocidad, para
+  // que "rebote" y vaya en el sentido opuesto
+  if (bola.x >= canvas.width) {
+    //-- Hay colisión. Cambiar el signo de la bola
+    bola.vx = bola.vx * -1;
+    //-- Reproducir sonido
+    sonido_rebote.currentTime = 0;
+    sonido_rebote.play();
+  }
+
+  //-- Comprobar si hay colisión con la raqueta izquierda
+  if (bola.x >= raqI.x && bola.x <=(raqI.x + raqI.width) &&
+      bola.y >= raqI.y && bola.y <=(raqI.y + raqI.height)) {
+    bola.vx = bola.vx * -1;
+
+    //-- Reproducir sonido
+    sonido_raqueta.currentTime = 0;
+    sonido_raqueta.play();
+  }
+
+  //-- Actualizar coordenada x de la bola, en funcion de
+  //-- su velocidad
+  bola.update()
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+
+//-- Inicializa la bola: Llevarla a su posicion inicial
+const bola = new Bola(ctx);
+
+//-- Crear las raquetas
+const raqI = new Raqueta(ctx);
+const raqD = new Raqueta(ctx);
+
+//-- Cambiar las coordenadas de la raqueta derecha
+raqD.x_ini = 540;
+raqD.y_ini = 300;
+raqD.init();
+
+//-- Arrancar la animación
+setInterval(()=>{
+  animacion();
+},16);
+
+//-- Retrollamada de las teclas
+window.onkeydown = (e) => {
+
+  switch (e.key) {
+    case "a":
+      raqI.v = raqI.v_ini;
+      break;
+    case "q":
+      raqI.v = raqI.v_ini * -1;
+      break;
+    case "p":
+      raqD.v = raqD.v_ini * -1;
+      break;
+    case "l":
+      raqD.v = raqD.v_ini;
+      break;
+    case " ":
+
+      //-- Reproducir sonido
+      sonido_raqueta.currentTime = 0;
+      sonido_raqueta.play();
+
+      //-- Llevar bola a su posicion incicial
+      bola.init();
+
+      //-- Darle velocidad
+      bola.vx = bola.vx_ini;
+    default:
+  }
+}
+
+//-- Retrollamada de la liberacion de teclas
+window.onkeyup = (e) => {
+  if (e.key == "a" || e.key == "q"){
+    //-- Quitar velocidad de la raqueta
+    raqI.v = 0;
+  }
+
+  if (e.key == "p" || e.key == "l") {
+    raqD.v = 0;
+  }
+}
+```
+
+Puedes **probar** el ejemplo desde este **enlace**, para escucharlo: [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-01.png)
+
+--------------------
+
 
 # Autor
 
