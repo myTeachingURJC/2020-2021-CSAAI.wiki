@@ -39,7 +39,7 @@ Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es l
 ```html
 <input type="button" value="Botón">
 ```
-* Atributo type: **button**
+* **Atributo type**: button
 * **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
 
 
