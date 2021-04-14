@@ -193,6 +193,8 @@ r4.onchange = () => {
 
 ```
 
+### Entradas de texto
+
 -----------------
 
 
