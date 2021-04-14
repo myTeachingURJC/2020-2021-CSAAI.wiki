@@ -14,6 +14,7 @@
   * [Botones](#botones)  
     * [Botones normales](#botones-normales)  
     * [Botones de verificación ✅️](#botones-de-verificaci%C3%B3n-%EF%B8%8F)  
+    * [Botones de radio](#botones-de-radio)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
