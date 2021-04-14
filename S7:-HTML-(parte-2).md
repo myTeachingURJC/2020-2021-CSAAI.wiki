@@ -217,6 +217,11 @@ El usuario puede introducir cualquier cadena de caracteres. Una vez que ha termi
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.png)  
 
+También se pueden añadir valores opcionales, que podrá seleccionar el usuario, en vez de escribirlos. Esto se hace con el atributo `list`. Hay que asignarle el identificador de la etiqueta `datalist` que contiene las opciones
+
+#### Texto oculto (passwords)
+
+#### Ejemplo 2: Entradas de texto
 
 -----------------
 
