@@ -13,7 +13,7 @@
 * [Elementos de interfaz con el usuario](#elementos-de-interfaz-con-el-usuario)  
   * [Botones](#botones)  
     * [Botones normales](#botones-normales)  
-    * [Botones de verificación](#botones-de-verificaci%C3%B3n-%EF%B8%8F)  
+    * [Botones de verificación ✅️](#botones-de-verificaci%C3%B3n-%EF%B8%8F)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
