@@ -30,7 +30,7 @@ Con la etiqueta `<input>` se utiliza el atributo `type` cuyo valor determina el 
 
 Estos son algunos de los botones que podemos usar en nuestras interfaces
 
-* [MDN Doc](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
+* [MDN Doc: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
 
 #### Botones normales
 
