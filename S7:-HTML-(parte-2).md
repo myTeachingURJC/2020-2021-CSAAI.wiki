@@ -81,6 +81,10 @@ Son botones que sólo pueden estar en **dos estados**, como los de verificación
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-03.png)
 
+#### Ejemplo 1: Probando los tipos de botones
+
+
+
 -----------------
 
 
