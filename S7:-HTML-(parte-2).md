@@ -22,11 +22,13 @@ En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos
 
 ## Elementos de interfaz con el usuario
 
-En HTML existen **elementos de interfaz** para que el **usuario** introduzca datos y los reciban nuestras **aplicaciones Javascript**. Ya conocemos uno de ellos: los **botones**. Con ellos el usuario introduce los **números** y **operaciones** en la calculadora de la práctica 2.
+En HTML existen **elementos de interfaz** para que el **usuario** introduzca datos y los reciban nuestras **aplicaciones Javascript**. Ya conocemos uno de ellos: los **botones**. Con ellos el usuario introduce los **números** y **operaciones** en la calculadora de la práctica 2. Pero existen otros elementos: entradas de texto, de color, de fichero, de números, deslizadores, selectores... Sólo veremos ejemplos de algunos de ellos. Puedes encontrar más información en [esta pagina de documentación de Mozilla](https://developer.mozilla.org/es/docs/Web/HTML/Element/input)
 
 
 
-https://developer.mozilla.org/es/docs/Web/HTML/Element/input
+
+
+
 
 -----------------
 
