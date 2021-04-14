@@ -124,7 +124,7 @@ En esta **animación** se muestra su funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.gif)
 
-Este es el fichero Javascript:
+Este es el fichero **Javascript**:
 
 * **Fichero**: Ej-01.js
 
