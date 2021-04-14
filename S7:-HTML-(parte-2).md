@@ -39,6 +39,7 @@ Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es l
 ```html
 <input type="button" value="Botón">
 ```
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-01.png)  
 * **Evento**: click
 * **Atributo type**: button
 * **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
