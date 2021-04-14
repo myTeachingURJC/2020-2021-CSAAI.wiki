@@ -59,6 +59,7 @@ Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar c
 ```html
 <input type="checkbox">
 ```
+En esta imagen se muestran dos botones de verificación. En el de la derecha se ha pinchado con el ratón
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-02.png)
 
