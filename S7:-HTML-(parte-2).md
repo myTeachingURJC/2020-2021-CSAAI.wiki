@@ -196,6 +196,12 @@ r4.onchange = () => {
 
 ### Entradas de texto
 
+Mediante estos elmementos el usario puede introducir cadenas de texto de diferentes maneras
+
+#### Texto normal
+
+
+
 -----------------
 
 
