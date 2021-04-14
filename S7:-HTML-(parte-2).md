@@ -15,6 +15,7 @@
     * [Botones normales](#botones-normales)  
     * [Botones de verificación ✅️](#botones-de-verificaci%C3%B3n-%EF%B8%8F)  
     * [Botones de radio](#botones-de-radio)  
+    * [Ejemplo 1: Probando los tipos de botones](#ejemplo-1-probando-los-tipos-de-botones)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
