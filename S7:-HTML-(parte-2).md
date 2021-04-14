@@ -28,6 +28,9 @@ Con la etiqueta `<input>` se utiliza el atributo `type` cuyo valor determina el 
 
 ### Botones
 
+Estos son algunos de los botones que podemos usar en nuestras interfaces
+
+#### Botones normales
 
 
 
