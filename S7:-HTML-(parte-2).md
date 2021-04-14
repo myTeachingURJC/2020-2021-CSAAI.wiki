@@ -49,7 +49,7 @@ Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es l
 
 #### Botones de verificación ✅️
 
-Son elementos que pueden estar en dos estados: Verificado o no. Al hacer con el ratón su estado cambia. En el estado verificado el botón está marcado con tìpico símbolo: ✅️. No tiene cadena de texto asociada. La tenemos que colocar nosotros como un elemento separado
+Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar con el ratón su estado cambia. En el estado verificado el botón queda marcado con tìpico símbolo: ✅️. No tiene cadena de texto asociada. La tenemos que colocar nosotros como un elemento separado
 
 * **Atributo type**: checkbox
 * **Evento**: change. Se genera cada vez que el botón cambia de estado
@@ -60,7 +60,7 @@ Son elementos que pueden estar en dos estados: Verificado o no. Al hacer con el 
 <input type="checkbox">
 ```
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-02.png)
 
 
 -----------------
