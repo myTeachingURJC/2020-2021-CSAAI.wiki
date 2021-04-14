@@ -208,7 +208,7 @@ El usuario puede introducir cualquier cadena de caracteres. Una vez que ha termi
   * Change. Se genera cada vez que se pulsa *enter* para indicar que el texto se ha finalizado
   * Input. Se emite cada vez que el usuario inserta un carácter o lo borra
 * **Documentación**: [MDN Web: text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text)
-* **Ejemplo**: 
+* **Ejemplo**: Dos entradas de texto. La segundo está limitada a 30 caracteres e incluye un comentario en su interior
 
 ```html
   <p> <input type="text"> </p>
