@@ -10,7 +10,8 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Elementos de interfaz con el usuario](#elementos-de-interfaz-con-el-usuario)
+* [Elementos de interfaz con el usuario](#elementos-de-interfaz-con-el-usuario)  
+  * [Botones](#botones)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
