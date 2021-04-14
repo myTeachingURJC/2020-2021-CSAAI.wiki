@@ -17,6 +17,7 @@
     * [Botones de radio](#botones-de-radio)  
     * [Ejemplo 1: Probando los tipos de botones](#ejemplo-1-probando-los-tipos-de-botones)  
   * [Entradas de texto](#entradas-de-texto)  
+    * [Texto normal](#texto-normal)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
