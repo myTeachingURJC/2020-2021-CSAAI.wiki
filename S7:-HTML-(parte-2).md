@@ -197,10 +197,20 @@ r4.onchange = () => {
 
 ### Entradas de texto
 
-Mediante estos elmementos el usario puede introducir cadenas de texto de diferentes maneras
+Mediante estos elmementos el usario puede introducir **cadenas de texto** de diferentes maneras
 
 #### Texto normal
 
+* **Atributo type**: text
+* **Eventos**: 
+  * Change. Se genera cada vez que se pulsa *enter* para indicar que el texto se ha finalizado
+  * Input. Se emite cada vez que el usuario inserta un carácter o lo borra
+* **Documentación**: [MDN Web: text](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/text)
+* **Ejemplo**: 
+
+```html
+  <input type="text">
+```
 
 
 -----------------
