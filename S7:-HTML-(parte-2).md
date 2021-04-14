@@ -32,7 +32,19 @@ Estos son algunos de los botones que podemos usar en nuestras interfaces
 
 #### Botones normales
 
-* [MDN Doc: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
+Son los que hemos usado hasta ahora. La cadena asignada al atributo `value` es la que se muestra al renderizar el botón
+
+* **Ejemplo**:
+
+```html
+<input type="button" value="Botón">
+```
+* Atributo type: **button**
+* **Documentación**: [MDN Web: Button](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/button)
+
+
+
+
 
 
 
