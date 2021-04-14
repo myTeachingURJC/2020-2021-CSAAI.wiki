@@ -54,15 +54,31 @@ Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar c
 * **Atributo type**: checkbox
 * **Evento**: change. Se genera cada vez que el botón cambia de estado
 * **Documentación**: [MDN Web: Checkbox](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox)
-* **Ejemplo**:
+* **Ejemplo**: Dos botones de verificación, uno activado y otro no
 
 ```html
 <input type="checkbox">
+<input type="checkbox">
 ```
-En esta imagen se muestran dos botones de verificación. En el de la derecha se ha pinchado con el ratón
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-02.png)
 
+#### Botones de Radio
+
+Son botones que sólo pueden estar en **dos estados**, como los de verificación, pero **sólo uno de ellos puede estar activado**. Al pinchar sobre otro difente se activa el nuevo y se desactiva el anterior, estando siempre sólo uno activo
+
+* **Atributo type**: radio
+* **Evento**: change. Se genera cada vez que se ha activado un botón diferente
+* **Documentación**: [MDN Web: radio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
+* **Ejemplo**: Tres botones de radio que pertenecen al mismo grupo. El primero está seleccionado inicialmente
+
+```html
+    <input type="radio" name="grupo1" checked>
+    <input type="radio" name="grupo1">
+    <input type="radio" name="grupo1"> 
+```
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-03.png)
 
 -----------------
 
