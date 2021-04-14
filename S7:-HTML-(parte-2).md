@@ -67,12 +67,12 @@ Son elementos que pueden estar en **dos estados**: Verificado o no. Al pinchar c
 
 #### Botones de Radio
 
-Son botones que sólo pueden estar en **dos estados**, como los de verificación, pero **sólo uno de ellos puede estar activado**. Al pinchar sobre otro difente se activa el nuevo y se desactiva el anterior, estando siempre sólo uno activo
+Son botones que sólo pueden estar en **dos estados**, como los de verificación, pero **sólo uno de ellos puede estar activado**. Al pinchar sobre otro difente se activa el nuevo y se desactiva el anterior, estando siempre sólo uno activo. Para que varios botones pertenezcan al **mismo grupo** (y por tanto que sólo uno pueda estar activado a la vez) se les debe asignar el mismo nombre en el atributo `name`
 
 * **Atributo type**: radio
 * **Evento**: change. Se genera cada vez que se ha activado un botón diferente
 * **Documentación**: [MDN Web: radio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
-* **Ejemplo**: Tres botones de radio que pertenecen al mismo grupo. El primero está seleccionado inicialmente
+* **Ejemplo**: Tres botones de radio que pertenecen al mismo grupo (grupo1). El primero está seleccionado inicialmente
 
 ```html
     <input type="radio" name="grupo1" checked>
