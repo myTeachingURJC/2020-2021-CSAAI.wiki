@@ -201,7 +201,7 @@ Mediante estos elmementos el usario puede introducir **cadenas de texto** de dif
 
 #### Texto normal
 
-El usuario puede introducir cualquier cadena de caracteres. Una vez que ha terminado debe pulsar la tecla ENTER. El atributo `size` permite establecer el número de caracteres máximo que se pueden introducir. El atributo `placeholder` se usa para introducir un valor de ejemplo dentro de la caja del texto, o un comentario sobre algo
+El usuario puede introducir cualquier cadena de caracteres. Una vez que ha terminado debe pulsar la tecla ENTER. El atributo `placeholder` permite establecer el número de caracteres máximo que se pueden introducir. El atributo `placeholder` se usa para introducir un valor de ejemplo dentro de la caja del texto, o un comentario sobre algo. El atributo `size` establece la anchura visible de la entrada, en caracteres
 
 * **Atributo type**: text
 * **Eventos**: 
@@ -211,8 +211,8 @@ El usuario puede introducir cualquier cadena de caracteres. Una vez que ha termi
 * **Ejemplo**: Dos entradas de texto. La segundo está limitada a 30 caracteres e incluye un comentario en su interior
 
 ```html
-  <p> <input type="text"> </p>
-  <p> <input type="text" size=20 placeholder="máximo 30 caracteres"> </p>
+    <p> <input type="text"> </p>
+    <p> <input type="text" maxlength=20 placeholder="máximo 30 caracteres"> </p>
 ```
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-04.png)  
