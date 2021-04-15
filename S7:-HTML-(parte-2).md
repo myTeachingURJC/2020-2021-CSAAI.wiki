@@ -436,15 +436,14 @@ En esta **animación** se muestra el funcionamiento:
 
 ## Manejando las teclas
 
+Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript a través del objeto **window**
+
+Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suelta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
+
+### Ejemplo 4: Detectando una tecla
+
 -----------------
 
-
-
-Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript accediendo al objeto **window**
-
-Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
-
-### Ejemplo 1: Detectando una tecla
 
 En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. El color se modifica al cambiar la activación de la **clase color** 
 
