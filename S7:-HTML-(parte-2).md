@@ -671,27 +671,28 @@ Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
 
------
-
-### Ejemplo 11: Vídeo con controles
+### Ejemplo 9: Vídeo con controles
 
 Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos **controles básicos** para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 2</title>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 9: Video 2</title>
+</head>
+<body>
     <h2>Vídeo</h2>
     <video width="300" height="200" controls>
-      <source src="test.mp4" type="video/mp4">
+      <source src="robot.mp4" type="video/mp4">
      </video>
     <p>Vídeo con controles</p>
-  </body>
+</body>
 </html>
+
 ```
 
 Este es el aspecto que tienen los controles en el **navegador**:
@@ -701,6 +702,10 @@ Este es el aspecto que tienen los controles en el **navegador**:
 Y en esta **animación** se muestran en acción:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
+
+
+-----
+
 
 ### Ejemplo 12: Control desde javascript
 
