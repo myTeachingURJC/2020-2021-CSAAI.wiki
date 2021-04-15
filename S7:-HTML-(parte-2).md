@@ -569,38 +569,38 @@ Los sonidos de las animaciones, o los asociados a eventos, suelen ser **cortos**
 
 ### Ejemplo 6: Botones sonoros
 
------------------
-
 Para probar haremos un programa con **dos botones**. Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3)
 
 Los **ficheros de audio** son los siguientes. Descárgarlo y colócalos en el mismo directorio donde esté el fichero html y el javascript
 
-* [click.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/click.mp3)  
-* [what.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/what.mp3)
+* [click.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/click.mp3)  
+* [what.mp3](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/what.mp3)
 
 En el **fichero HTML** simplemente se colocan los **botones** y se carga el javascript
 
-* Fichero **sonidos-01.html**
+* **Fichero HTML**: Ej-06-sonido-1.html
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <script src="sonidos-01.js" defer></script>
-    <title>Sonidos 01</title>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-06.js" defer></script>
+    <title>Ejemplo 6: Sonido 1</title>
+</head>
+<body>
     <p>Prueba de sonidos</p>
-    <button id="click">Click</button>
-    <button id="what">What</button>
-  </body>
+    <input type="button" id="click" value="Click">  
+    <input type="button" id="what" value="What">  
+</body>
 </html>
 ```
 
 Desde javascript obtenemos los botones y creamos dos objetos de audio a partir de los ficheros mp3
 
-* Fichero **sonidos-01.js**
+* **Fichero javascript**: Ej-06.js
 
 ```js
 console.log("Ejecutando JS...");
@@ -626,9 +626,9 @@ what.onclick = () => {
 
 Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuviese reproduciéndose el sonido) mediante el atributo **currentTime** y se llama al método **play()** para que suene
 
-Lo podemos probar directamente desde el **previsualizador del Atom**. Los sonidos se escucharán también
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/sonido-01.png)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/sonidos-01.png)
+-----------------
 
 ## Sonidos de rebote en el pong
 
