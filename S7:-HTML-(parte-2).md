@@ -336,6 +336,24 @@ Hay dos tipos de entradas `input` que nos permiten introducir números: `number`
 
 #### Números en caja de texto
 
+Es una entrada de texto normal, pero que sólo genera el evento **change** si lo que se ha introducido es un **número válido**. El usuario puede introducir cualquier carácter, pero sólo se acepta si son números. Con los atributos `min` y `max` se establecen los valores mínimo y máximo válidos, respectivamente. Con el atributo `step` se indica la precisión. For defecto es 1, por lo que sólo se pueden introducir números enteros. Para introducir número decimales habría que ponerlo a 0.1 ó 0.01
+
+En la parte derecha aparecen una fechas que nos permite incrementar o decrementar el número actual la cantidad `step`
+
+* **Atributo type**: number
+* **Eventos**: 
+  * Change. Se genera cada vez que se pulsa *enter* y lo introducido es un **número válido**
+  * Input. Se emite cada vez que el usuario inserta un carácter o lo borra
+* **Documentación**: [MDN Web: number](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/number)
+* **Ejemplo**: Introduciendo un número
+
+```html
+    <p> <input type="number"> </p>
+```
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-06.png) 
+
+
 #### Deslizadores
 
 #### Ejemplo 3: Introduciendo números
