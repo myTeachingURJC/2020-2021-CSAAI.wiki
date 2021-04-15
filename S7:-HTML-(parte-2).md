@@ -30,6 +30,7 @@
 * [Sonidos](#sonidos)  
   * [Ejemplo 6: Botones sonoros](#ejemplo-6-botones-sonoros)  
 * [Elemento vídeo](#elemento-v%C3%ADdeo)  
+  * [Ejemplo 8: Autoreproducción de un vídeo](#ejemplo-8-autoreproducci%C3%B3n-de-un-v%C3%ADdeo)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
