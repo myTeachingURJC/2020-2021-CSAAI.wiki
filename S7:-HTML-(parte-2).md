@@ -505,14 +505,13 @@ En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-01.gif)
 
------------------
+### Ejemplo 5: Detectando pulsaciones y liberaciones de teclas
 
-
-### Ejemplo 2: Detectando pulsaciones y liberaciones de teclas
-
-Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. Esto nos será muy útil para un mejor control de las raqueas del pong
+Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. Esto nos será muy útil para un mejor control de la raqueta del videojuego retro
 
 En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
+
+-----------------
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-02.gif)
 
