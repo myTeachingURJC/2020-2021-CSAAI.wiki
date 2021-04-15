@@ -248,7 +248,7 @@ Cuando el usuario tiene que introducir una clave (password) o cierta informació
 * **Ejemplo**: Introduciendo una clave
 
 ```html
-    <p> <input type="text"> </p>
+    <p> <input type="password"> </p>
 ```
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-05.png) 
