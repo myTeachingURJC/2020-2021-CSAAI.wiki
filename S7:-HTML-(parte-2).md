@@ -222,6 +222,21 @@ También se pueden añadir valores opcionales, que podrá seleccionar el usuario
 
 #### Texto oculto (passwords)
 
+Cuando el usuario tiene que introducir una clave (password) o cierta información sensible que no queremos que se vea, utilizamos las entradas de texto de tipo `password`. Cada vez que se añade un carácter en la entrada se mostrará un `*` o un punto (●)
+
+* **Atributo type**: password
+* **Eventos**: 
+  * Change. Se genera cada vez que se pulsa *enter* para indicar que el texto se ha finalizado
+  * Input. Se emite cada vez que el usuario inserta un carácter o lo borra
+* **Documentación**: [MDN Web: password](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/password)
+* **Ejemplo**: Introduciendo una clave
+
+```html
+    <p> <input type="text"> </p>
+```
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-05.png) 
+
 #### Ejemplo 2: Entradas de texto
 
 -----------------
