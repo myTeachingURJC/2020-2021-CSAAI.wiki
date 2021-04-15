@@ -27,6 +27,7 @@
 * [Manejando las teclas](#manejando-las-teclas)  
   * [Ejemplo 4: Detectando una tecla](#ejemplo-4-detectando-una-tecla)  
   * [Ejemplo 5: Detectando pulsaciones y liberaciones de teclas](#ejemplo-5-detectando-pulsaciones-y-liberaciones-de-teclas)  
+    * [Ejemplo 6: Botones sonoros](#ejemplo-6-botones-sonoros)  
 * [Sonidos](#sonidos)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
