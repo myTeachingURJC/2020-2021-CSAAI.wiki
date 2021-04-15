@@ -443,29 +443,28 @@ Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la t
 
 ### Ejemplo 4: Detectando una tecla
 
------------------
-
-
 En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. El color se modifica al cambiar la activación de la **clase color** 
 
-* Fichero **teclas-01.html:**
+* Fichero **Ej-04-teclas-1.html:**
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Teclas 01</title>
-    <script src="teclas-01.js" defer></script>
-    <link rel="stylesheet" href="teclas-01.css">
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Ej-04.css">
+    <script src="Ej-04.js" defer></script>
+    <title>Ejemeplo 4: Teclas-1</title>
+</head>
+<body>
     <p>Pulsa la tecla ESPACIO</p>
-  </body>
+</body>
 </html>
 ```
 
-* Fichero **teclas-01.css**:
+* Fichero **Ej-04.css**:
 
 ```css
 /*
@@ -473,15 +472,13 @@ En este ejemplo se **cambia el color del fondo** de la página cada vez que se a
    del fondo
 */
 .color {
-  background: lightblue;
-}
+    background: lightblue;
+  }
 ```
 
-* Fichero **teclas-01.js**:
+* Fichero **Ej-04.js**:
 
 ```js
-console.log("Ejecutando JS...");
-
 //-- Acceder al cuerpo del documento HTML
 //-- Es el primer elemento, porque sólo hay un cuerpo
 body = document.getElementsByTagName('body')[0]
@@ -497,6 +494,7 @@ window.onkeydown = (e) => {
   }
 }
 ```
+
 Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById()
 
 La tecla pulsada se detecta comprobando el valor de la propiedad **e.key**. Si es igual a un espacio ' ' entonces cambiamos el color
@@ -505,7 +503,10 @@ Fíjate en el método **classList.toggle("color")** aplicado sobre body. La prim
 
 En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-01.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-01.gif)
+
+-----------------
+
 
 ### Ejemplo 2: Detectando pulsaciones y liberaciones de teclas
 
