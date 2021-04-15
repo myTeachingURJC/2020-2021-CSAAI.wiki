@@ -641,29 +641,24 @@ Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<
 
 ### Ejemplo 8: Autoreproducción de un vídeo
 
-Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
-
----------
-
-
-
-
-
+Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página (El vídeo usado está aquí: [robot.mp4](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Examples/robot.mp4))  
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 1</title>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 8: Video 1</title>
+</head>
+<body>
     <h2>Vídeo</h2>
     <video width="300" height="200" autoplay>
-      <source src="test.mp4">
+      <source src="robot.mp4">
      </video>
-    <p>Vídeo con autoplay. Al cargar la página arranca</p>
-  </body>
+    <p>Vídeo con autoplay. Al cargar la página arranca</p>  
+</body>
 </html>
 ```
 
@@ -674,6 +669,8 @@ En el **navegador** vemos esto:
 Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
+
+-----
 
 ### Ejemplo 11: Vídeo con controles
 
