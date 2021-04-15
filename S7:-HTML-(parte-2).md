@@ -25,7 +25,7 @@
     * [Deslizadores](#deslizadores)  
     * [Ejemplo 3: Introduciendo números](#ejemplo-3-introduciendo-n%C3%BAmeros)  
 * [Manejando las teclas](#manejando-las-teclas)  
-  * [Detectando una tecla](#ejemplo-4-detectando-una-tecla)  
+  * [Ejemplo 4: Detectando una tecla](#ejemplo-4-detectando-una-tecla)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
