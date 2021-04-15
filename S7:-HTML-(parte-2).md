@@ -23,6 +23,7 @@
   * [Entradas de números](#entradas-de-n%C3%BAmeros)  
     * [Números en caja de texto](#n%C3%BAmeros-en-caja-de-texto)  
     * [Deslizadores](#deslizadores)  
+    * [Ejemplo 3: Introduciendo números](#ejemplo-3-introduciendo-n%C3%BAmeros)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
