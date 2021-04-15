@@ -5,7 +5,7 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 15-Abril-2021 
 * **Objetivos de la sesión**:
-  * TODO
+  * Aprender nuevos elementos de HTML y su control con Javascript: Control de la interfaz, lectura de teclas, Sonidos y reproducción de vídeo
 
 ## Contenido
 
