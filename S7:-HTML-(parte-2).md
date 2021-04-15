@@ -336,7 +336,9 @@ Hay dos tipos de entradas `input` que nos permiten introducir números: `number`
 
 #### Números en caja de texto
 
+#### Deslizadores
 
+#### Ejemplo 3: Introduciendo números
 
 -----------------
 
