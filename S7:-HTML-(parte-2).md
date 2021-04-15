@@ -357,7 +357,24 @@ En la parte derecha aparecen una fechas que nos permite incrementar o decrementa
 
 #### Deslizadores
 
+Nos permiten introducir números de forma **aproximada**, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`
+
+* **Atributo type**: Range
+* **Eventos**: 
+  * Change. Se genera cada vez que hay un valor final en el deslizador (cuando se deja de arrastrar el deslizador)
+  * Input. Se emite cada vez que el usuario mueve el desplizador (con el botón del ratón apretado)
+* **Documentación**: [MDN Web: range](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)
+* **Ejemplo**: Deslizador genérico
+
+```html
+    <p> <input type="range"> </p>
+```
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-07.png) 
+
 #### Ejemplo 3: Introduciendo números
+
+
 
 -----------------
 
