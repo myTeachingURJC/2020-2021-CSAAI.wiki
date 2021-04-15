@@ -799,24 +799,29 @@ Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etique
 https://www.youtube.com/embed/identificador-youtube
 ```
 
-Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube. En este fichero HTML se muestra un ejemplo:
+Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube
+
+### Ejemplo 11: Reproduciendo un vídeo de youtube
+
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Youtube 1</title>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-10.js" defer></script>
+    <title>Ejemplo 11: Youtube</title>
+</head>
+<body>
     <h2>Víde Youtube</h2>
 
     <iframe width="420" height="315"
        src="https://www.youtube.com/embed/fLjjrJ7bun8">
    </iframe>
    <p>Vídeo en youtube</p>
-
-  </body>
+</body>
 </html>
 ```
 
