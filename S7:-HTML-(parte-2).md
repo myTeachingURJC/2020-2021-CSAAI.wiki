@@ -328,6 +328,14 @@ En esta **animación** se muestra el funcionamiento:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-05.gif)
 
+### Entradas de números
+
+Hay dos tipos de entradas `input` que nos permiten introducir números: `number`y `range`. En el primero el usuario escribe el número en la caja de texto. En el segundo se usa un deslizador
+
+#### Números en caja de texto
+
+
+
 -----------------
 
 
