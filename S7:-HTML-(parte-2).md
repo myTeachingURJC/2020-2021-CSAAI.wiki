@@ -29,6 +29,7 @@
   * [Ejemplo 5: Detectando pulsaciones y liberaciones de teclas](#ejemplo-5-detectando-pulsaciones-y-liberaciones-de-teclas)    
 * [Sonidos](#sonidos)  
   * [Ejemplo 6: Botones sonoros](#ejemplo-6-botones-sonoros)  
+* [Elemento vídeo](#elemento-v%C3%ADdeo)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
