@@ -11,7 +11,7 @@
 [S4: Javascript](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S4:-Javascript)  
 [S5: Javascript II](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S5:-Javascript-II)  
 [S6: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D)  
-S7  
+[S7: HTML (Parte-2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2))  
 S8  
 S9  
 S10  
