@@ -556,9 +556,19 @@ window.onkeyup = (e) => {
 
 ## Sonidos
 
------------------
+En HTML disponemos del elemento `Audio` que nos permite reproducir sonidos. Típicamente usamos ficheros en algún formato de audio (Ej. mp3) que luego reproducimos desde nuestros **programas en Javascript**
 
-### Ejemplo: Botones sonoros
+Los sonidos de las animaciones, o los asociados a eventos, suelen ser **cortos**. Los pasos para reproducirlos cuando ocurre algún evento en javascript son los siguientes:
+
+1. Crear un **elemento nuevo** de **Audio**, inicializado con el **fichero a reproducir**
+2. Establecer la **función de retrollamada** del evento asociado a ese sonido (pulsacion de una tecla, un botón, rebota de la pelota...)
+3. Para reproducir el sonido:
+  * Poner la propiedad `currenTime` a 0 para que el sonido empiece a reproducirse desde el principio
+  * Usar el método `play()` para comenzar la reproducción;
+
+### Ejemplo 6: Botones sonoros
+
+-----------------
 
 Para probar haremos un programa con **dos botones**. Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3)
 
