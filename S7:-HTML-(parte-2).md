@@ -705,33 +705,32 @@ Y en esta **animación** se muestran en acción:
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
 
 
------
-
-
-### Ejemplo 12: Control desde javascript
+### Ejemplo 10: Control desde javascript
 
 Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. Esto nos permite definir **nuestros propios controles**. En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. El **HTML** es el siguiente:
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 3</title>
-    <script src="video-03.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-10.js" defer></script>
+    <title>Ejemplo 10: Video 3</title>
+</head>
+<body>
     <h2>Vídeo</h2>
     <p>Control desde Javascript</p>
     <video width="300" height="200" id="video">
-      <source src="test.mp4" type="video/mp4">
+      <source src="robot.mp4" type="video/mp4">
      </video>
      <br>
   <button type="button" id="play">Play/Stop</button>
   <button type="button" id="big">Big</button>
   <button type="button" id="small">Small</button>
   <button type="button" id="time2">Time 0:2</button>
-  </body>
+</body>
 </html>
 ```
 
@@ -747,7 +746,9 @@ Y las **propiedades** usadas son:
 * **currentTime**: Tiempo actual del vídeo (por donde va la reproducción)
 * **paused**: Indica si el vídeo está pausado o no
 
-```javascript
+* **Fichero javascript**: Ej-10.js
+
+```js
 console.log("Ejecutando JS...");
 
 const video = document.getElementById("video");
@@ -777,7 +778,6 @@ small.onclick = () => {
 time.onclick = () => {
  video.currentTime = 2;
 }
-
 ```
 
 Al verlo en el **navegador** nos aparece esto:
@@ -787,6 +787,9 @@ Al verlo en el **navegador** nos aparece esto:
 Y en esta **animación** lo vemos en **funcionamiento**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-06.gif)
+
+-----
+
 
 El código Javascript está en este fichero:
 
