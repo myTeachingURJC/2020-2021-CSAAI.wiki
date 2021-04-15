@@ -19,6 +19,7 @@
   * [Entradas de texto](#entradas-de-texto)  
     * [Texto normal](#texto-normal)  
     * [Texto oculto (passwords)](#texto-oculto-passwords)  
+    * [Ejemplo 2: Entradas de texto](#ejemplo-2-entradas-de-texto)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
