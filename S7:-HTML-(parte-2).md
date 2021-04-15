@@ -629,24 +629,26 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/sonido-01.png)
 
------------------
+### Ejemplo 7: Todo
 
-
-
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-01.png)
+TODO
 
 ## Elemento Vídeo
+
+Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
+
+* Documentación: [WDN Vídeo](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
+
+### Ejemplo 8: Autoreproducción de un vídeo
+
+Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
 
 ---------
 
 
 
-Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
 
-### Ejemplo 10: Autoreproducción de un vídeo
 
-Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
 
 ```html
 <!DOCTYPE html>
