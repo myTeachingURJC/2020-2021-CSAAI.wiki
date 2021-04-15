@@ -358,7 +358,7 @@ En la parte derecha aparecen una fechas que nos permite incrementar o decrementa
 
 #### Deslizadores
 
-Nos permiten introducir números de forma **aproximada**, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`
+Los deslizadores permiten introducir números de forma **aproximada** y muy rápida, dentro de un rango. Se usan por ejemplo para controlar el volumen, la luminosidad, el brillo, el contraste, etc... Visualmente son diferentes a las entradas de texto numéricas anteriores, pero el funcionamiento es similar: usa los mismos atributos `min`, `max` y `step`
 
 * **Atributo type**: Range
 * **Eventos**: 
@@ -375,7 +375,63 @@ Nos permiten introducir números de forma **aproximada**, dentro de un rango. Se
 
 #### Ejemplo 3: Introduciendo números
 
+Se coloca una **caja de texto numérica** y un **deslizador**. Cada vez que se introduce un número válido en la caja se muestra en la parte derecha. Al mover el deslizador se muestra el valor actual en la parte derecha. Al dejar de moverlo se visualiza también el valor final. Para ello se capturan los dos eventos: `input` y `change`
 
+Código html:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-03.js" defer></script>
+    <title>Ejemplo 3: Entrada de números</title>
+</head>
+<body>
+    <h2>Ej-3: Entrada de números</h2>
+    <hr>
+    <h3>Caja de texto</h3>
+    <p> Number <input type="number" id="num1"> <span id="num1_disp"></span></p>
+    <h3>Deslizador</h3>
+    <p>Range <input type="range" id="range"> <span id="range_disp"></span>  
+        Valor final: <span id="range_disp2"></span>
+    </p>
+        
+</body>
+</html>
+```
+
+* **Fichero Javascript**: Ej-03.js
+
+```js
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-03.js" defer></script>
+    <title>Ejemplo 3: Entrada de números</title>
+</head>
+<body>
+    <h2>Ej-3: Entrada de números</h2>
+    <hr>
+    <h3>Caja de texto</h3>
+    <p> Number <input type="number" id="num1"> <span id="num1_disp"></span></p>
+    <h3>Deslizador</h3>
+    <p>Range <input type="range" id="range"> <span id="range_disp"></span>  
+        Valor final: <span id="range_disp2"></span>
+    </p>
+        
+</body>
+</html>
+```
+
+En esta **animación** se muestra el funcionamiento:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/input-06.gif)
 
 -----------------
 
