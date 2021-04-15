@@ -512,30 +512,31 @@ Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a trav
 
 En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
 
------------------
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-02.gif)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S07/Images/teclas-02.gif)
 
-* Fichero **teclas-02.html**
+* **Fichero HTML**: Ej-05-teclas-2.html
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Teclas 2</title>
-    <script src="teclas-02.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-05.js" defer></script>
+    <title>Ejemplo 5: Teclas-2</title>
+</head>
+<body>
     <p>Pulsa una tecla</p>
-    <p id="display"></p>
-  </body>
+    <p id="display"></p> 
+</body>
 </html>
 ```
 
-* Fichero: **teclas-02.js**
+* ***Fichero javascript**: Ej-05.js
 
-```js
+```css
 console.log("Ejecutando JS...");
 
 const display = document.getElementById("display");
@@ -549,420 +550,12 @@ window.onkeydown = (e)=> {
 window.onkeyup = (e) => {
   display.innerHTML = ""
 }
-```
-### Pong: Haciendo el saque con la tecla ESPACIO
-
-Partimos de la **última versión** del PONG que teníamos en la sesión anterior. Sustituiremos el **botón de saque** por la **tecla ESPACIO**. Al apretarla, la bola comenzará a moverse. Así es como nos queda:
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-01.gif)
-
-El **fichero HTML** es similar, pero quitando el botón y colocando un párrafo indicando que se pulse el ESPACIO para sacar
-
-* Fichero **pong-11.html**
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <link rel="stylesheet" href="pong.css">
-    <script src="pong-11.js" defer></script>
-    <title>PONG 11</title>
-  </head>
-  <body>
-    <h1>PONG!</h1>
-    <canvas id="canvas" width="600" height = "400"></canvas>
-    <p>Pulsa ESPACIO para sacar</p>
-  </body>
-</html>
-```
-
-En el **fichero javascript** hay que añadir la **función de retrollamada** del teclado. Usamos un *case* porque añadiremos más teclas en las siguientes versiones:
-
-```js
-//-- Retrollamada de las teclas
-window.onkeydown = (e) => {
-
-  //-- Según la tecla se hace una cosa u otra
-  switch (e.key) {
-
-    //-- Tecla ESPACIO: Saque
-    case " ":
-      bola_x = 50;
-      bola_vx = 6;
-  }
-}
-```
-Por comodida para hacer las pruebas, aquí está el fichero completo:
-
-* Fichero: **pong-11.js**
-
-```js
-console.log("Ejecutando JS...");
-
-//-- Obtener el objeto canvas
-const canvas = document.getElementById("canvas");
-
-//-- Sus dimensiones las hemos fijado en el fichero
-//-- HTML. Las imprimimos en la consola
-console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
-
-//-- Obtener el contexto para pintar en el canvas
-const ctx = canvas.getContext("2d");
-
-//-- Variables para la bola
-let bola_x = 50;
-let bola_vx = 0;
-
-//-- Pintar todos los objetos en el canvas
-function draw() {
-
-  //----- Dibujar la Bola
-  ctx.beginPath();
-  ctx.fillStyle='white';
-
-  //-- x,y, anchura, altura
-  ctx.rect(bola_x, 200, 10, 10);
-  ctx.fill();
-
-  //------- Dibujar las raquetas
-  ctx.beginPath();
-  ctx.fillStyle='white';
-
-  //-- Raqueta izquierda
-  ctx.rect(50, 100, 10, 40);
-
-  //-- Raqueta derecha
-  ctx.rect(540, 300, 10, 40);
-
-  //-- Pintar!
-  ctx.fill();
-
-  //--------- Dibujar la red
-  ctx.beginPath();
-
-  //-- Estilo de la linea: discontinua
-  //-- Trazos de 10 pixeles, y 10 de separacion
-  ctx.setLineDash([10, 10]);
-  ctx.strokeStyle = 'white';
-  ctx.lineWidth = 2;
-  //-- Punto superior de la linea. Su coordenada x está en la mitad
-  //-- del canvas
-  ctx.moveTo(canvas.width/2, 0);
-
-  //-- Dibujar hasta el punto inferior
-  ctx.lineTo(canvas.width/2, canvas.height);
-  ctx.stroke();
-
-  //------ Dibujar el tanteo
-  ctx.font = "100px Arial";
-  ctx.fillStyle = "white";
-  ctx.fillText("0", 200, 80);
-  ctx.fillText("1", 340, 80);
-}
-
-//---- Bucle principal de la animación
-function animacion()
-{
-
-  //-- Actualizar las posiciones de los objetos móviles
-
-  //-- Comprobar si la bola ha alcanzado el límite derecho
-  //-- Si es así, se cambia de signo la velocidad, para
-  // que "rebote" y vaya en el sentido opuesto
-  if (bola_x >= canvas.width) {
-    //-- Hay colisión. Cambiar el signo de la bola
-    bola_vx = bola_vx * -1;
-  }
-
-  //-- Actualizar coordenada x de la bola, en funcion de
-  //-- su velocidad
-  bola_x += bola_vx;
-
-  //-- Borrar la pantalla
-  ctx.clearRect(0,0, canvas.width, canvas.height);
-
-  //-- Dibujar el nuevo frame
-  draw();
-}
-
-//-- Arrancar la animación
-setInterval(()=>{
-  animacion();
-},16);
-
-//-- Retrollamada de las teclas
-window.onkeydown = (e) => {
-
-  //-- Según la tecla se hace una cosa u otra
-  switch (e.key) {
-
-    //-- Tecla ESPACIO: Saque
-    case " ":
-      bola_x = 50;
-      bola_vx = 6;
-  }
-}
-```
-
-
-
-
-## Elemento Vídeo
-
-Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
-
-### Ejemplo 10: Autoreproducción de un vídeo
-
-Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 1</title>
-  </head>
-  <body>
-    <h2>Vídeo</h2>
-    <video width="300" height="200" autoplay>
-      <source src="test.mp4">
-     </video>
-    <p>Vídeo con autoplay. Al cargar la página arranca</p>
-  </body>
-</html>
-```
-
-En el **navegador** vemos esto:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-01.png)
-
-Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación** lo vemos en acción:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
-
-### Ejemplo 11: Vídeo con controles
-
-Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos **controles básicos** para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 2</title>
-  </head>
-  <body>
-    <h2>Vídeo</h2>
-    <video width="300" height="200" controls>
-      <source src="test.mp4" type="video/mp4">
-     </video>
-    <p>Vídeo con controles</p>
-  </body>
-</html>
-```
-
-Este es el aspecto que tienen los controles en el **navegador**:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-03.png)
-
-Y en esta **animación** se muestran en acción:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
-
-### Ejemplo 12: Control desde javascript
-
-Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. Esto nos permite definir **nuestros propios controles**. En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. El **HTML** es el siguiente:
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Video 3</title>
-    <script src="video-03.js" defer></script>
-  </head>
-  <body>
-    <h2>Vídeo</h2>
-    <p>Control desde Javascript</p>
-    <video width="300" height="200" id="video">
-      <source src="test.mp4" type="video/mp4">
-     </video>
-     <br>
-  <button type="button" id="play">Play/Stop</button>
-  <button type="button" id="big">Big</button>
-  <button type="button" id="small">Small</button>
-  <button type="button" id="time2">Time 0:2</button>
-  </body>
-</html>
-```
-
-En el **fichero javascript** leemos los **elementos de interfaz**. El vídeo lo situamos en el **objeto vídeo**, y sobre el que actuamos. Los **métodos** usados son:
-
-* **play()**: Reproducir el vídeo
-* **pause()**: Detener el vídeo
-
-Y las **propiedades** usadas son:
-
-* **width**: anchura del vídeo
-* **height**: Altura del vídeo
-* **currentTime**: Tiempo actual del vídeo (por donde va la reproducción)
-* **paused**: Indica si el vídeo está pausado o no
-
-```javascript
-console.log("Ejecutando JS...");
-
-const video = document.getElementById("video");
-const play = document.getElementById("play");
-const big = document.getElementById("big");
-const small = document.getElementById("small");
-const time = document.getElementById("time2");
-
-play.onclick = () => {
- if (video.paused)
-   video.play()
- else {
-   video.pause()
- }
-}
-
-big.onclick = () => {
- video.width = 500;
- video.height = 300;
-}
-
-small.onclick = () => {
- video.width = 300;
- video.height = 200;
-}
-
-time.onclick = () => {
- video.currentTime = 2;
-}
 
 ```
 
-Al verlo en el **navegador** nos aparece esto:
+## Sonidos
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-05.png)
-
-Y en esta **animación** lo vemos en **funcionamiento**:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-06.gif)
-
-El código Javascript está en este fichero:
-
-* **Fichero**: Ej-01.js
-
-```js
-//-- Boton normal
-const button = document.getElementById("button");
-const button_test = document.getElementById("button-test");
-
-//-- Checkbox
-const c1 = document.getElementById("checkbox1");
-const c2 = document.getElementById("checkbox2");
-const c1_test = document.getElementById("c1_test");
-const c2_test = document.getElementById("c2_test");
-
-//-- Botones radio
-const r1 = document.getElementById("radio1");
-const r2 = document.getElementById("radio2");
-const r3 = document.getElementById("radio3");
-const r4 = document.getElementById("radio4");
-const r_disp = document.getElementById("radio_display");
-
-//-- Boton normal
-button.onclick = () => {
-    //-- Cambiar de color el texto
-    if (button_test.style.color == "") {
-        button_test.style.color = "green";
-    } else {
-        button_test.style.color = "";
-    }
-}
-
-//---- Botones checkbox
-c1.onchange = () => {
-    if (c1.checked) {
-        c1_test.style.color = "red";
-    } else {
-        c1_test.style.color = "";
-    }
-}
-
-c2.onchange = () => {
-    if (c2.checked) {
-        c2_test.style.color = "red";
-    } else {
-        c2_test.style.color = "";
-    }
-}
-
-//-- Botones radio
-
-r1.onchange = () => {
-    r_disp.innerHTML = "b1";   
-}
-
-r2.onchange = () => {
-    r_disp.innerHTML = "b2";   
-}
-
-r3.onchange = () => {
-    r_disp.innerHTML = "b3";   
-}
-
-r4.onchange = () => {
-    r_disp.innerHTML = "b4";   
-}
-```
-
-## Youtube
-
-Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etiqueta iframe**. Con el atributo src indicamos la URL del vídeo de youtube, pero con un **formato** diferente:
-
-```
-https://www.youtube.com/embed/identificador-youtube
-```
-
-Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube. En este fichero HTML se muestra un ejemplo:
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Youtube 1</title>
-  </head>
-  <body>
-    <h2>Víde Youtube</h2>
-
-    <iframe width="420" height="315"
-       src="https://www.youtube.com/embed/fLjjrJ7bun8">
-   </iframe>
-   <p>Vídeo en youtube</p>
-
-  </body>
-</html>
-```
-
-En el **navegador** se muestra de la siguiente manera:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-01.png)
-
-Y en esta **animación** se muestra en funcionamiento:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-02.gif)
-
-## Elemento Audio
-
-El Audio funciona exactamente igual que el vídeo. Para más información y ejemplos se puede consultar este [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
-
---------
-
-
-------------------------
+-----------------
 
 ### Ejemplo: Botones sonoros
 
@@ -1227,6 +820,266 @@ window.onkeyup = (e) => {
 Puedes **probar** el ejemplo desde este **enlace**, para escucharlo: [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-01.png)
+
+
+
+## Elemento Vídeo
+
+Los **vídeos** se insertan en nuestras páginas web utilizando la etiqueta **\<Video\>**. Con los atributos width y height establecemos el tamaño del vídeo. Con la etiqueta \<source\> se indica el **fichero de vídeo**
+
+### Ejemplo 10: Autoreproducción de un vídeo
+
+Con **atributo autoplay** el vídeo comenzará a reproducirse al cargar la página
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 1</title>
+  </head>
+  <body>
+    <h2>Vídeo</h2>
+    <video width="300" height="200" autoplay>
+      <source src="test.mp4">
+     </video>
+    <p>Vídeo con autoplay. Al cargar la página arranca</p>
+  </body>
+</html>
+```
+
+En el **navegador** vemos esto:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-01.png)
+
+Al cargar la página, o recargarla se **activa el vídeo**. En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-02.gif)
+
+### Ejemplo 11: Vídeo con controles
+
+Introduciendo el atributo **controls** dentro de la etiqueta vídeo, nos aparecen unos **controles básicos** para manejar el vídeo: play/pause, control de volumen, línea de tiempo, etc...
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 2</title>
+  </head>
+  <body>
+    <h2>Vídeo</h2>
+    <video width="300" height="200" controls>
+      <source src="test.mp4" type="video/mp4">
+     </video>
+    <p>Vídeo con controles</p>
+  </body>
+</html>
+```
+
+Este es el aspecto que tienen los controles en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-03.png)
+
+Y en esta **animación** se muestran en acción:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-04.gif)
+
+### Ejemplo 12: Control desde javascript
+
+Los elementos de tipo vídeo también incluyen una **api de javascript** para modificar sus propiedades e interaccionar con ellos. Esto nos permite definir **nuestros propios controles**. En este ejemplo definimos 4 botones: uno para reproducir/detener, dos para cambiar el tamaño del vídeo, y uno para ir al segundo 2. El **HTML** es el siguiente:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Video 3</title>
+    <script src="video-03.js" defer></script>
+  </head>
+  <body>
+    <h2>Vídeo</h2>
+    <p>Control desde Javascript</p>
+    <video width="300" height="200" id="video">
+      <source src="test.mp4" type="video/mp4">
+     </video>
+     <br>
+  <button type="button" id="play">Play/Stop</button>
+  <button type="button" id="big">Big</button>
+  <button type="button" id="small">Small</button>
+  <button type="button" id="time2">Time 0:2</button>
+  </body>
+</html>
+```
+
+En el **fichero javascript** leemos los **elementos de interfaz**. El vídeo lo situamos en el **objeto vídeo**, y sobre el que actuamos. Los **métodos** usados son:
+
+* **play()**: Reproducir el vídeo
+* **pause()**: Detener el vídeo
+
+Y las **propiedades** usadas son:
+
+* **width**: anchura del vídeo
+* **height**: Altura del vídeo
+* **currentTime**: Tiempo actual del vídeo (por donde va la reproducción)
+* **paused**: Indica si el vídeo está pausado o no
+
+```javascript
+console.log("Ejecutando JS...");
+
+const video = document.getElementById("video");
+const play = document.getElementById("play");
+const big = document.getElementById("big");
+const small = document.getElementById("small");
+const time = document.getElementById("time2");
+
+play.onclick = () => {
+ if (video.paused)
+   video.play()
+ else {
+   video.pause()
+ }
+}
+
+big.onclick = () => {
+ video.width = 500;
+ video.height = 300;
+}
+
+small.onclick = () => {
+ video.width = 300;
+ video.height = 200;
+}
+
+time.onclick = () => {
+ video.currentTime = 2;
+}
+
+```
+
+Al verlo en el **navegador** nos aparece esto:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-05.png)
+
+Y en esta **animación** lo vemos en **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/video-06.gif)
+
+El código Javascript está en este fichero:
+
+* **Fichero**: Ej-01.js
+
+```js
+//-- Boton normal
+const button = document.getElementById("button");
+const button_test = document.getElementById("button-test");
+
+//-- Checkbox
+const c1 = document.getElementById("checkbox1");
+const c2 = document.getElementById("checkbox2");
+const c1_test = document.getElementById("c1_test");
+const c2_test = document.getElementById("c2_test");
+
+//-- Botones radio
+const r1 = document.getElementById("radio1");
+const r2 = document.getElementById("radio2");
+const r3 = document.getElementById("radio3");
+const r4 = document.getElementById("radio4");
+const r_disp = document.getElementById("radio_display");
+
+//-- Boton normal
+button.onclick = () => {
+    //-- Cambiar de color el texto
+    if (button_test.style.color == "") {
+        button_test.style.color = "green";
+    } else {
+        button_test.style.color = "";
+    }
+}
+
+//---- Botones checkbox
+c1.onchange = () => {
+    if (c1.checked) {
+        c1_test.style.color = "red";
+    } else {
+        c1_test.style.color = "";
+    }
+}
+
+c2.onchange = () => {
+    if (c2.checked) {
+        c2_test.style.color = "red";
+    } else {
+        c2_test.style.color = "";
+    }
+}
+
+//-- Botones radio
+
+r1.onchange = () => {
+    r_disp.innerHTML = "b1";   
+}
+
+r2.onchange = () => {
+    r_disp.innerHTML = "b2";   
+}
+
+r3.onchange = () => {
+    r_disp.innerHTML = "b3";   
+}
+
+r4.onchange = () => {
+    r_disp.innerHTML = "b4";   
+}
+```
+
+## Youtube
+
+Para incluir vídeo de youtube en nuestras páginas html, utilizamos la **etiqueta iframe**. Con el atributo src indicamos la URL del vídeo de youtube, pero con un **formato** diferente:
+
+```
+https://www.youtube.com/embed/identificador-youtube
+```
+
+Hay que indicar **/embed** y a continuación el identificador del vídeo en youtube. En este fichero HTML se muestra un ejemplo:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Youtube 1</title>
+  </head>
+  <body>
+    <h2>Víde Youtube</h2>
+
+    <iframe width="420" height="315"
+       src="https://www.youtube.com/embed/fLjjrJ7bun8">
+   </iframe>
+   <p>Vídeo en youtube</p>
+
+  </body>
+</html>
+```
+
+En el **navegador** se muestra de la siguiente manera:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-01.png)
+
+Y en esta **animación** se muestra en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/youtube-02.gif)
+
+## Elemento Audio
+
+El Audio funciona exactamente igual que el vídeo. Para más información y ejemplos se puede consultar este [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
+
+--------
+
+
+------------------------
+
+
 
 --------------------
 
