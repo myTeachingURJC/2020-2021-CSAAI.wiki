@@ -42,7 +42,7 @@
 
 ## Introducción
 
-En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos desde Javascript**: elementos para interfaces de control (checkboxes, sliders, teclas...), gráficos en **formato vectorial** (SVG) y reproduccion de **Audio** y **vídeo**
+En esta sesión veremos **más elementos de HTML** y ejemplos de **cómo usarlos desde Javascript**: elementos para interfaces de control (checkboxes, sliders, teclas...), lectura del teclado y reproduccion de **Audio** y **vídeo**
 
 ## Elementos de interfaz con el usuario
 
