@@ -21,6 +21,7 @@
     * [Texto oculto (passwords)](#texto-oculto-passwords)  
     * [Ejemplo 2: Entradas de texto](#ejemplo-2-entradas-de-texto)  
   * [Entradas de números](#entradas-de-n%C3%BAmeros)  
+    * [Números en caja de texto](#n%C3%BAmeros-en-caja-de-texto)  
 * [El Rincón Friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autores)
 * [Licencia](#licencia)
