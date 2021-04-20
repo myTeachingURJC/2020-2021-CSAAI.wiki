@@ -50,6 +50,13 @@ Modifica tu videojuego para que el saque de la bola se haga con la tecla ESPACIO
 
 Modifica tu videojuego para que la bola suene al rebotar contra las paredes (izquierda, derecha y superior) y la raqueta. Todavía NO con los ladrillos
 
+Estos son los **sonidos del rebote** de la pelota en la raqueta y en las paredes en el juego original del **PONG** por si los quieres utilizar para hacer pruebas
+
+* [Pong-raqueta.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-raqueta.mp3)
+* [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
+* [Pong-tanto.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-tanto.mp3)
+
+
 ### Ejercicio 6: Juego del frontón
 
 Implementa el **juego del frontón**. Debes ser capaz de jugar al frontón (sin los ladrillos). Cuando falles el golpe se descontará una vida. Cuando llegues a 0 vidas el juego te indicará que has terminado. Para comenzar una partida deberás pulsar un **botón de comienzo de partida**
