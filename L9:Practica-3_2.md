@@ -23,44 +23,50 @@
 
 Continuamos con el video juego retro: El Breakout. El objetivo de esta sesión de laboratorio es que implementes el **control de la raqueta mediante teclas**, y añadas **sonidos** cuando la pelota choca contra la raqueta y las paredes. Al cargar el juego no habrá bola en juego, pero ya se debe pintar el escenario (puntuaciones, ladrillos, etc...). La raqueta se puede controlar con las teclas
 
-Al apretar la tecla 'S' (start) aparece una nueva bola y comienza la partida. Aunque haya ladrillos, de momento la bola los atravesará (en la próxima sesión implementaremos la destrucción de los ladrillos). De momento nos centraremos en que nos funcione como un juego **del frontón**
+Al apretar la **tecla ESPACIO** (start) aparece una nueva bola y comienza la partida. Aunque haya ladrillos, de momento la bola los atravesará (en la próxima sesión implementaremos la destrucción de los ladrillos). De momento nos centraremos en que nos funcione como un juego **del frontón**
 
-Si la bola llega a la parte inferior y no le damos con la raqueta habremos perdido el punto y se nos resta una vida. El juego se queda esperando a que nuevamente pulsemos la tecla de Start
+Si la bola llega a la parte inferior y no le damos con la raqueta habremos **perdido el punto** y se nos resta una vida. El juego se queda esperando a que nuevamente pulsemos la **tecla de Start**
 
 ## ¡A practicar!
 
+Para guiarte en la práctica se proponen las siguientes actividades:
 
-### Ejercicio 1: Escenario
+### Ejercicio 1: Teclas
 
-Implementa funciones para dibujar el escenario: Los puntos, las vidas, los ladrillos, la raqueta, la bola... Así te harás una idea de cómo va quedando y practicarás con el canvas
+Prueba los ejemplos **4** y **5** de la [sesión 7: HTML (2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)) sobre el manejo del teclado. Súbelos a tu repositorio en la carpeta P3/S7
 
-### Ejercicio 2: Bola rebotando
+### Ejercicio 2: Sonidos
 
-En este escenario inicial, implementa la animación de una bola que rebote en las paredes. De momento haz que sólo rebote en las paredes límites del juego (ni en los ladrillos ni en la raqueta)
+Prueba el ejemplo **6** de la [Sesión 7: HTML (2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)) sobre los sonidos. Súebelos a tu repositorio en la carpeta P3/S7
 
-### Ejercicio 3: Saque con un botón de start
+### Ejercicio 3: Raqueta y teclas
 
-Añade un botón de saque que inicie el movimiento de la bola y elimina el rebote en la parte inferior. Puedes hacer que inicialmente la bola arranque hacia arriba. Cuando la bola alcance la parte inferior se vuelve al punto inicial: hasta que no se pulse el botón no se lanza la siguiente bola. Piensa en cómo programar este comportamiento
+Modifica tu videojuego para incluir el movimiento de la raqueta con las teclas, en vez de con los botones como lo tenías hasta ahora
 
-### Ejercicio 4: Botones de movimiento de la raqueta
+### Ejercicio 4: Saque con la tecla ESPACIO
 
-Añade un par de botones que te permitan mover la raqueta con ellos (más adelante lo moveremos con las teclas, pero de momento hazlo con los botones que ya sabes manejar). ¿Eres capaz de implementar el rebote de la bola en la raqueta? ¡Inténtalo! ¡Piénsalo!
+Modifica tu videojuego para que el saque de la bola se haga con la tecla ESPACIO
 
-### Ejercicio 5: Contador de vidas
+### Ejercicio 5: Sonidos de rebote en raqueta y paredes
 
-Modifica el ejemplo anterior para que cada vez que la bola rebase la parte inferior se decremente el contador de vidas en 1, y se dibuje en la pantalla 
+Modifica tu videojuego para que la bola suene al rebotar contra las paredes (izquierda, derecha y superior) y la raqueta. Todavía NO con los ladrillos
+
+### Ejercicio 6: Juego del frontón
+
+Implementa el **juego del frontón**. Debes ser capaz de jugar al frontón (sin los ladrillos). Cuando falles el golpe se descontará una vida. Cuando llegues a 0 vidas el juego te indicará que has terminado. Para comenzar una partida deberás pulsar un **botón de comienzo de partida**
+
+El **control** de todo esto lo debes hacer con una **máquina de estados**, similar a cómo la implementaste con la calculadora. La lectura de las teclas y las acciones que ocurren en el juego dependen del estado en el que se encuentre. Por ejemplo, estado inicial (donde se espera a que se pulse el botón de comienzo), esperando saque (donde se espera a que el usuario realice el saque), jugando (el juego transcurre normalmente), final de la partida (has llegado a 0 vidas)... Deberás pensar en cómo hacerlo (hay infinitas soluciones)
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz los ejemplos de la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D) en P3/S6
-- [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
-- [ ] Haz los ejercicios del 1 al 5 propuestos en esta sesión (L8). Súbelos con los nombres que quieras al directorio P3/L8
-- [ ] Con lo que llevas hecho, piensa cómo podrías implementar las partes que quedan del juego
+- [ ] Haz los ejemplos 4, 5 y 6 de la [sesión 7](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)). Súbelos a P3/S7
+- [ ] Haz los ejercicios del 3 al 6 propuestos en esta sesión (L9). Súbelos con los nombres que quieras al directorio P3/L9
+- [ ] Piensa cómo podrías implementar los ladrillos
 
 
 ## Conclusiones
 
-Ya sabemos **hacer animaciones** en javascript, y tenemos una ligera idea de cómo usarlas para crear un juego sencillo. Pintar en el canvas ya no tiene secretos...
+Tras esta sesión tu juego ya va tomando forma. En la próxima implementaremos los ladrillos y las puntuaciones
 
 # Autor
 
