@@ -46,7 +46,7 @@ El juego deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.githu
 
 Puedes introducir las mejoras adicionales que consideres necesarias. Algunas propuestas de mejora son:
 
-* Añadir los sonidos de rebote de la bola y la destrucción de los ladrillos
+* Añade los sonidos para la destrucción de los ladrillos
 * Puntuación variable de los ladrillos: Los situados más arriba tendrán puntuaciones mayores que los de las primeras filas
 * Cambio del ángulo de rebote: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
 * Velocidad y ángulo aleatorios de la bola en el saque: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible
