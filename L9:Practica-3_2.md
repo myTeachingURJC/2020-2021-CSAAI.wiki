@@ -11,7 +11,6 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* TODO
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
