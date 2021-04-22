@@ -41,7 +41,7 @@ L10: Destruyendo ladrillos
 
 ## Práctica 4: Procesado de imagen
 
-L11  
+L11: Manipulación de imágenes    
 
 ## Práctica 5: Vídeo
 
