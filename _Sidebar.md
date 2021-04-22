@@ -13,9 +13,9 @@
 [S6: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D)  
 [S7: HTML (Parte-2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2))  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
-S9: Codif. Multimedia (II)  
-S10: Com. Multimedia I  
-S11: Comunicac. Multimedia (II)  
+S9: Codif. Multimedia (II)  (29-Abril)  
+S10: Com. Multimedia I  (6-Mayo)
+S11: Comunicac. Multimedia (II)  (13-Mayo)
 
 ## Práctica 0: Herramientas
 
@@ -37,15 +37,16 @@ S11: Comunicac. Multimedia (II)
 
 [L8: Mis primeras animaciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L8:Practica-3_1)  
 [L9: Teclas y sonidos](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L9:Practica-3_2)  
-L10: Destruyendo ladrillos  
+L10: Destruyendo ladrillos (27-Abril) 
 
 ## Práctica 4: Procesado de imagen
 
-L11: Manipulación de imágenes    
+L11: Manipulación de imágenes (4-Mayo)   
 
 ## Práctica 5: Vídeo
 
-L12: Realizador de TV  
+L12: Realizador de TV (11-Mayo)  
+L13: Tutorias (18-Mayo)   
 
 ## Examenes
 * **2018-Mayo-18: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf))
