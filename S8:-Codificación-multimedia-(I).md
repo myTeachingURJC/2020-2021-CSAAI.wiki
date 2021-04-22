@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Portada/Portada.png)
 
 # Sesión 8: Codificación Multimedia (I)
 
