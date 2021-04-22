@@ -188,7 +188,7 @@ El **Átomo de silicio** está representado en esta figura:
 
 El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28). En el nivel exterior tiene 4 orbitales P, cada uno con 1 electrón, lo que le permite formar [enlaces covalentes](https://es.wikipedia.org/wiki/Enlace_covalente) con otros átomos. Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y cada orbital apuna hacia uno de los 4 vértices de este tetraedro
 
-* **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/src/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
+* **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
 
 -------
 
