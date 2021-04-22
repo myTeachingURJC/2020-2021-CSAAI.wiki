@@ -175,6 +175,20 @@ En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. E
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/niveles-01.png)
 
+## Nivel 1: Átomo de silicio
+
+Empezaremos nuestra torre desde el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. La **física** y la **química** son las rama de la ciencia que se estudian este nivel. En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio](https://es.wikipedia.org/wiki/Silicio) (Si) que es la base de todo
+
+El **Átomo de silicio** está representado en esta figura:
+
+![]()
+
+**¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** Las diferencias son: 1) El núcleo es muchísimo más pequeño en comparación con los orbitales. 2) Los orbilates no están tan bien definidos. En realidad los electrones están "por todos lados", pero con mayor probabilidad se encuentran en las zonas verdes. En la realidad todo es mucho más difuso
+
+El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28). En el nivel exterior tiene 4 orbitales P, cada uno con 1 electrón, lo que le permite formar [enlaces covalentes](https://es.wikipedia.org/wiki/Enlace_covalente) con otros átomos. Los orbitales forman un **tetraedro**, en el que el núcleo está en el centro y cada orbital apuna hacia uno de los 4 vértices de este tetraedro
+
+* **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/src/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
+
 
 * Átomos
 * Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
