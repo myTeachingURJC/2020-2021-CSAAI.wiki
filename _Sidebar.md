@@ -13,7 +13,7 @@
 [S6: Animaciones 2D](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S6:-Animaciones-2D)  
 [S7: HTML (Parte-2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2))  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
-S9: Codif. Multimedia (II)  (29-Abril)  
+[S9: Codif. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II))  (29-Abril)  
 S10: Com. Multimedia I  (6-Mayo)  
 S11: Comunicac. Multimedia (II)  (13-Mayo)  
 
