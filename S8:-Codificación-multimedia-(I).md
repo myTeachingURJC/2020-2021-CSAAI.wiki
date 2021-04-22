@@ -3,7 +3,7 @@
 # Sesión 8: Codificación Multimedia (I)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 17-Marzo-2020 
+* **Fecha**: Jueves, 22-Abril-2021 
 * **Objetivos de la sesión**:
   * Visión general del funcionamiento del Audio
   * Viaje desde el Audio físico hasta el audio digital
