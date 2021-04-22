@@ -417,27 +417,26 @@ Código html:
 * **Fichero Javascript**: Ej-03.js
 
 ```js
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="Ej-03.js" defer></script>
-    <title>Ejemplo 3: Entrada de números</title>
-</head>
-<body>
-    <h2>Ej-3: Entrada de números</h2>
-    <hr>
-    <h3>Caja de texto</h3>
-    <p> Number <input type="number" id="num1"> <span id="num1_disp"></span></p>
-    <h3>Deslizador</h3>
-    <p>Range <input type="range" id="range"> <span id="range_disp"></span>  
-        Valor final: <span id="range_disp2"></span>
-    </p>
-        
-</body>
-</html>
+const num1 = document.getElementById("num1");
+const num1_disp = document.getElementById("num1_disp");
+
+const range = document.getElementById("range");
+const range_disp = document.getElementById("range_disp");
+const range_disp2 = document.getElementById("range_disp2");
+
+num1.onchange = () => {
+    if (num1.value != "") {
+      num1_disp.innerHTML = num1.value;
+    }
+}
+
+range.oninput = () => {
+    range_disp.innerHTML = range.value;
+}
+
+range.onchange = () => {
+  range_disp2.innerHTML = range.value;
+}
 ```
 
 En esta **animación** se muestra el funcionamiento:
