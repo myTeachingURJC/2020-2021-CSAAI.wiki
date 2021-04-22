@@ -45,8 +45,7 @@ L11: Manipulación de imágenes
 
 ## Práctica 5: Vídeo
 
-L12  
-L13  
+L12: Realizador de TV  
 
 ## Examenes
 * **2018-Mayo-18: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf))
