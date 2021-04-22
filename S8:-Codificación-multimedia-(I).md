@@ -181,7 +181,7 @@ Empezaremos nuestra torre desde el **nivel del átomo**. Habría más niveles po
 
 El **Átomo de silicio** está representado en esta figura:
 
-![]()
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S8/Images/Atomo-silicio.svg)
 
 **¡OJO! ¡Es una representación para entender sus propiedades, pero Físicamente el átomo no es exactamente así!** Las diferencias son: 1) El núcleo es muchísimo más pequeño en comparación con los orbitales. 2) Los orbilates no están tan bien definidos. En realidad los electrones están "por todos lados", pero con mayor probabilidad se encuentran en las zonas verdes. En la realidad todo es mucho más difuso
 
@@ -189,8 +189,8 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 * **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/src/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
 
+-------
 
-* Átomos
 * Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
   * Cristales de Si: No conductores. e- están fijados. No se pueden mover. No hay corriente. No se pueden domar
 * Semiconductores. Materiales artificiales creados por el hombre (no existen en la naturaleza). Cristales de Si dopados. Si N, e- de más. Si P, e- de menos
