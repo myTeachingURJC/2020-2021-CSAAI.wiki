@@ -33,18 +33,24 @@ Los **ladrillos** son **objetos** que tienen las siguientes propiedades:
 * **Relleno**: Los ladrillos no están pegados unos a otros, sino que tienen espacio vacío alrededor (como la propiedad padding de los elementos html)
 * **Visible**: Los ladrillos tiene **dos estados**: **Visible** y **no visible**. Así es como controlamos que se destruyan. Los ladrillos visibles están activos (comprobamos la física, se dibuja, etc). Los ladrillos NO visibles están inactivos
 
-Los valores del relleno y la altura y anchura son los mismos para todos. Por ello los podemos agrupar en el objeto LADRILLO. También pondremos la propiedad de visibible, que inicialmente está a `true`. LADRILLO es un objeto constante, que contiene los **valores constantes** a usar para construir ladrillos. Se podrían definir como constantes separadas, pero es mucho mejor agruparlas para que el código nos quede más legible
+Además, estos ladrillos los disponemos en una organización rectangular de **F filas** y **C columnas**
+
+En el **objeto constante LADRILLO** colocamos todas estas **propiedades** y **constantes**. Se podrían definir como constantes separadas, pero es mucho mejor agruparlas para que el código nos quede más legible
+
+Este es un ejemplo. En tu juego tendrás que seleccionar los valores adecuados (esta estructura es de prueba para los ejemplos)
 
 ```js
 const LADRILLO = {
-  w: 70,  //-- Anchura
+  F: 2,   //-- Filas
+  C: 3,   //-- Columnas
+  w: 30,  //-- Anchura
   h: 20,  //-- Altura
   padding: 10,  //-- Espacio alrededor del ladrillo
   visible: true //-- Estado del ladrillo: activo o no
 }
 ```
 
-La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por F filas y C columnas. La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. A cada ladrillo habrá que asignarle sus valores constantes (definidos en LADRILLO) y sus posiciones x,y en la pantalla, que habrá que calcularlas en función de su fila y su columna
+La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**. La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. A cada ladrillo habrá que asignarle sus valores constantes (definidos en LADRILLO) y sus posiciones x,y en la pantalla, que habrá que calcularlas en función de su fila y su columna
 
 Este es el esqueleto de su construcción:
 
@@ -59,7 +65,17 @@ for (let i = 0; i < F; i++) {
 
   //-- Recorrer las C columnas de la fila i. La variable j toma valores de 0 hasta C-1 (numero de columnas)
   for (let j = 0; j < C; j++) {
-  
+
+    //-- Calcular valores para el ladrillo de la fila i y la columna j
+    //-- Algunos valores son constates. Otros depeden de i y j
+    ladrillos[i][j] = {
+      x: (LADRILLO.w + LADRILLO.padding) * j,
+      y: (LADRILLO.h + LADRILLO.padding) * i,
+      w: LADRILLO.w,
+      h: LADRILLO.h,
+      padding: LADRILLO.padding,
+      visible: LADRILLO.visible
+    };
   }
 }
 ```
