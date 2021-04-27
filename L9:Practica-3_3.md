@@ -15,6 +15,7 @@
   * [Construcción de la estructura inicial](#construcci%C3%B3n-de-la-estructura-inicial)  
   * [Dibujo de los ladrillos](#dibujo-de-los-ladrillos)  
   * [Detección de la colisión](#detecci%C3%B3n-de-la-colisi%C3%B3n)  
+* [Ejemplo 1: Creación y dibujo de los ladrillos](#ejemplo-1-creaci%C3%B3n-y-dibujo-de-los-ladrillos)  
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
