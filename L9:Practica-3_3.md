@@ -17,6 +17,7 @@
   * [Detección de la colisión](#detecci%C3%B3n-de-la-colisi%C3%B3n)  
 * [Ejemplo 1: Creación y dibujo de los ladrillos](#ejemplo-1-creaci%C3%B3n-y-dibujo-de-los-ladrillos)  
 * [¡A practicar!](#a-practicar)
+  * [Ejercicio 1: Dibujo de los ladrillos](#ejercicio-1-dibujo-de-los-ladrillos)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
