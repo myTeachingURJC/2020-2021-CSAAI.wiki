@@ -19,6 +19,9 @@
 
 ## Introducción
 
+Es el momento de añadir los **ladrillos** y completar nuestro juego. En esta **animación** puedes ver una versión de este juego, con todos sus ladrillos y cómo se van destruyendo
+
+ ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S9/Images/breakout-01.gif)
 
 ## ¡A practicar!
 
