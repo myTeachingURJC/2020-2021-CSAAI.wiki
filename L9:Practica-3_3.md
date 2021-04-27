@@ -13,6 +13,7 @@
 * [Los ladrillos](#los-ladrillos)  
   * [Estructura de los ladrillos](#estructura-de-los-ladrillos)  
   * [Construcción de la estructura inicial](#construcci%C3%B3n-de-la-estructura-inicial)  
+  * [Dibujo de los ladrillos](#dibujo-de-los-ladrillos)  
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
