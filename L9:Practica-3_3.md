@@ -60,9 +60,15 @@ const LADRILLO = {
 }
 ```
 
-La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**. La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. A cada ladrillo habrá que asignarle sus valores constantes (definidos en LADRILLO) y sus posiciones x,y en la pantalla, que habrá que calcularlas en función de su fila y su columna
 
-Este es el esqueleto de su construcción:
+
+### Construcción de la estructura inicial
+
+La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**
+
+La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. A cada ladrillo habrá que asignarle sus valores constantes (definidos en LADRILLO) y sus posiciones x,y en la pantalla, que habrá que calcularlas en función de su fila y su columna
+
+Esta sería una forma de crearla:
 
 ```js
 //-- Creación de los ladrillos. La estructura se almacena 
