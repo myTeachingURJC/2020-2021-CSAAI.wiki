@@ -259,11 +259,12 @@ Cuando ya tengas el juego funcionando según las especificacioens, es el momento
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz 
+- [ ] Haz los ejercicios propuestos en esta sesión. No olvides subir todas las pruebas que hagas al repo, en la carpeta P3. Aunque sean pruebas temporales que luego no formen parte del juego, súbelas. Son una prueba objetiva de tu trabajo y de tus "horas de vuelo"
 
 
 ## Conclusiones
 
+Con lo que se ha indicado en esta sesión ya deberías ser capaz de terminar tu juego
 
 
 # Autor
