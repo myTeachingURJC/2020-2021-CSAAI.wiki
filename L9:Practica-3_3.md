@@ -18,6 +18,7 @@
 * [Ejemplo 1: Creación y dibujo de los ladrillos](#ejemplo-1-creaci%C3%B3n-y-dibujo-de-los-ladrillos)  
 * [¡A practicar!](#a-practicar)
   * [Ejercicio 1: Dibujo de los ladrillos](#ejercicio-1-dibujo-de-los-ladrillos)  
+  * [Ejercicio 2: Función de colisión con los ladrillos](#ejercicio-2-funci%C3%B3n-de-colisi%C3%B3n-con-los-ladrillos)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
