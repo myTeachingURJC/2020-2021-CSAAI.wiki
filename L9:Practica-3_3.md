@@ -23,7 +23,25 @@ Es el momento de añadir los **ladrillos** y completar nuestro juego. En esta **
 
  ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S9/Images/breakout-01.gif)
 
-## ¡A practicar!
+## Los ladrillos
+
+Los **ladrillos** son **objetos** que tienen las siguientes propiedades:
+
+* **Posición x,y**: Dónde están colocados en la pantalla
+* **Dimensiones: w,h**: Tamaño del ladrillo (anchura y altura)
+* **Relleno**: Los ladrillos no están pegados unos a otros, sino que tienen espacio vacío alrededor (como la propiedad padding de los elementos html)
+* **Visible**: Los ladrillos tiene **dos estados**: **Visible** y **no visible**. Así es como controlamos que se destruyan. Los ladrillos visibles están activos (comprobamos la física, se dibuja, etc). Los ladrillos NO visibles están inactivos
+
+Los valores del relleno y la altura y anchura son los mismos para todos. Por ello los podemos agrupar en el objeto LADRILLO. También pondremos la propiedad de visibible, que inicialmente está a `true`. LADRILLO es un objeto constante, que contiene los **valores constantes** a usar para construir ladrillos. Se podrían definir como constantes separadas, pero es mucho mejor agruparlas para que el código nos quede más legible
+
+```js
+const LADRILLO = {
+  w: 70,  //-- Anchura
+  h: 20,  //-- Altura
+  padding: 10,  //-- Espacio alrededor del ladrillo
+  visible: true //-- Estado del ladrillo: activo o no
+}
+```
 
 
 
