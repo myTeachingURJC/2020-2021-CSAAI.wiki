@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L08/Portada/Portada.png)
 
-# Sesión Laboratorio 9: Práctica 3-3
+# Sesión Laboratorio 10: Práctica 3-3
 
 * **Tiempo**: 2h
 * **Fecha**: Martes, 27 de Abril de 2021
