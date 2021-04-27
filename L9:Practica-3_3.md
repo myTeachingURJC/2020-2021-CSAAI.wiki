@@ -31,7 +31,7 @@
 
 Es el momento de añadir los **ladrillos** y completar nuestro juego. En esta **animación** puedes ver una versión de este juego, con todos sus ladrillos y cómo se van destruyendo
 
- ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S9/Images/breakout-01.gif)
+ ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L10/Images/breakout-01.gif)
 
 ## Los ladrillos
 
@@ -228,7 +228,7 @@ for (let i = 0; i < LADRILLO.F; i++) {
 ```
 Esto es lo que obtenemos:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S9/Images/Ejemplo1-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L10/Images/Ejemplo1-01.png)
 
 Vemos que el ladrillo (0,1) no aparece
 
