@@ -231,28 +231,27 @@ Vemos que el ladrillo (0,1) no aparece
 
 ## ¡A practicar!
 
-### Ejercicio 1: Teclas
+Para implementar los ladrillos en tu juego se proponen los siguientes ejercicios
 
+### Ejercicio 1: Dibujo de los ladrillos
 
+Estudia el ejemplo 1 de esta sesión para entender cómo funciona. Adáptalo para dibujar mayor cantidad de ladrillos y en una posición diferente (ya que estos ladrillos se dibuja a partir de la posición (0,0))
 
-### Ejercicio 2: Sonidos
+Integralo en tu juego para que se dibujen (aunque no haya colisiones todavía)
 
+### Ejercicio 2: Función de colisión con los ladrillos
 
+En este momento tendrás una bola que rebota en las paredes y la raqueta, pero que pasa por encima de los ladrillos. Deberás implementar la funcioń de detección de colisión con la bola con los ladrillos e integrarla en tu juego
 
-### Ejercicio 3: Raqueta y teclas
+Para que la detección de colisiones sea más fácil, parte primero de una bola pequeña y realiza las comprobaciones sólo con las coordenadas de su centro. Cuando ya te funcione, modifícalo para que la comprobación se haga tendiendo en cuenta el radio de la bola (aunque la bola sea redonda, supón para las colisiones que es un cuadrado)
 
+### Ejercicio 3: Retoques finales
 
+Una vez que ya tengas la colisión hecha, ya casi tendrás el juego listo. Sólo te faltarán los toques finales: incrementar el número de puntos al romper un ladrillo, detectar cuándo has terminado la partida (cuando ya no haya más ladrillos visibles), etc. Repasa las especificaciones del práctica para implementar todo lo pedido
 
-### Ejercicio 4: Saque con la tecla ESPACIO
+### Ejercicio 4: Mejoras
 
-
-
-### Ejercicio 5: Sonidos de rebote en raqueta y paredes
-
-
-
-### Ejercicio 6: Juego del frontón
-
+Cuando ya tengas el juego funcionando según las especificacioens, es el momento de que hagas mejoras si te apetece y quieres subir nota. ¡La creatividad al poder!
 
 ## Resumen de tareas a realizar
 
