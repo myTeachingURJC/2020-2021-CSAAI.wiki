@@ -20,7 +20,7 @@
   * [Ejercicio 1: Dibujo de los ladrillos](#ejercicio-1-dibujo-de-los-ladrillos)  
   * [Ejercicio 2: Función de colisión con los ladrillos](#ejercicio-2-funci%C3%B3n-de-colisi%C3%B3n-con-los-ladrillos)  
   * [Ejercicio 3: Retoques finales](#ejercicio-3-retoques-finales)
-  * []()
+  * [Ejercicio 4: Mejoras](#ejercicio-4-mejoras)  
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
