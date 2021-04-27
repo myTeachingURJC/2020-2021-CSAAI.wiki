@@ -37,7 +37,7 @@
 
 [L8: Mis primeras animaciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L8:Practica-3_1)  
 [L9: Teclas y sonidos](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L9:Practica-3_2)  
-L10: Destruyendo ladrillos (27-Abril) 
+[L10: Destruyendo ladrillos](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L9:Practica-3_3) 
 
 ## Práctica 4: Procesado de imagen
 
