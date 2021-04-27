@@ -43,6 +43,25 @@ const LADRILLO = {
 }
 ```
 
+La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por F filas y C columnas. La construimos mediante **bucles for** anidados, que recorran todas las columnas y para cada columna las F filas. A cada ladrillo habrá que asignarle sus valores constantes (definidos en LADRILLO) y sus posiciones x,y en la pantalla, que habrá que calcularlas en función de su fila y su columna
+
+Este es el esqueleto de su construcción:
+
+```js
+//-- Creación de los ladrillos. La estructura se almacena 
+//-- en el objeto ladrillos, que inicialmente está vacío
+const ladrillos = [];
+
+//-- Recorrer todas las filas. La variable i toma valores de 0 hasta F-1 (número de filas)
+for (let i = 0; i < F; i++) {
+  ladrillo[i] = [];  //-- Inicializar la fila. Las filas son a su vez Arrays que inicialmente están vacíos
+
+  //-- Recorrer las C columnas de la fila i. La variable j toma valores de 0 hasta C-1 (numero de columnas)
+  for (let j = 0; j < C; j++) {
+  
+  }
+}
+```
 
 
 ### Ejercicio 1: Teclas
