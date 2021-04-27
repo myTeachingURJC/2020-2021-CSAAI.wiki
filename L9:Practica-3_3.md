@@ -26,6 +26,15 @@ Es el momento de añadir los **ladrillos** y completar nuestro juego. En esta **
 
 ## Los ladrillos
 
+Para **implementar los ladrillos** debemos hacer las siguentes cosas:
+
+* **Definir su estructura** y sus valores iniciales
+* **Crear la estructura inicial**, inicializada correctamente
+* **Función para dibujar** los ladrillos en función de su estado
+* **Función para detectar la colisiones** entre la bola y los ladrillos
+
+### Estructura de los ladrillos
+
 Los **ladrillos** son **objetos** que tienen las siguientes propiedades:
 
 * **Posición x,y**: Dónde están colocados en la pantalla
