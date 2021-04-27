@@ -61,8 +61,6 @@ const LADRILLO = {
 }
 ```
 
-
-
 ### Construcción de la estructura inicial
 
 La **estructura** para almacenar ladrillos es un **Array bidimensional**, formado por las **F filas** y **C columnas**
@@ -96,6 +94,41 @@ for (let i = 0; i < F; i++) {
   }
 }
 ```
+
+### Dibujo de los ladrillos
+
+Para dibujar los ladrillos habrá que **recorrer esta estructura** y si el ladrillo situado en (i,j) es **visible**, entonces se dibujará
+
+```js
+//-- Dibujar ladrillos
+for (let i = 0; i < LADRILLO.F; i++) {
+    for (let j = 0; j < LADRILLO.C; j++) {
+
+      //-- Si el ladrillo es visible se pinta
+      if (ladrillos[i][j].visible) {
+        ctx.beginPath();
+        ctx.rect(ladrillos[i][j].x, ladrillos[i][j].y, LADRILLO.w, LADRILLO.h);
+        ctx.fillStyle = 'blue';
+        ctx.fill();
+        ctx.closePath();
+      }
+    }
+}
+```
+
+### Detección de la colisión
+
+Para **detectar** si la bola ha colisionado con algún ladrillo habrá que construir una **función** que por cada nueva posición de la bola copruebe si ha contactado con algún ladrillo. Si es así, el ladrillo tendrá que pasar al estado **no visible*
+
+La comprobación de la colisión **sólo** se realiza para los **ladrillos visibles**
+
+El esquema de esta función es el siguiente:
+
+* Recorrer todas las filas y columnas de ladrillos
+  * Si el ladrillo (i,j) es visible:
+    * Si la bola está en contacto con el ladrillo (i,j):
+      * Hacer que el ladrillo (i,j) pase a no visible
+      * Cambiar la velocidad de la bola según el choque (rebote)
 
 
 ### Ejercicio 1: Teclas
