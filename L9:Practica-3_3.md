@@ -124,13 +124,15 @@ Para **detectar** si la bola ha colisionado con algún ladrillo habrá que const
 
 La comprobación de la colisión **sólo** se realiza para los **ladrillos visibles**
 
-El esquema de esta función es el siguiente:
+El **esquema** de esta función es el siguiente:
 
+```
 * Recorrer todas las filas y columnas de ladrillos
   * Si el ladrillo (i,j) es visible:
     * Si la bola está en contacto con el ladrillo (i,j):
       * Hacer que el ladrillo (i,j) pase a no visible
       * Cambiar la velocidad de la bola según el choque (rebote)
+```
 
 
 ### Ejercicio 1: Teclas
