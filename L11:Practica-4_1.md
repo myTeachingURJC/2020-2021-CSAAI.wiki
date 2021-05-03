@@ -362,7 +362,7 @@ Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es *
 
 **¡Nuestra primera manipulación de imagen!**
 
-### Eliminar el canal rojo de toda la imagen
+### Ejemplo 4: Eliminar el canal rojo de toda la imagen
 
 Haremos nuestro **primer filtro**. Uno que **elimine toda la componente roja** de la imagen original. Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo
 
