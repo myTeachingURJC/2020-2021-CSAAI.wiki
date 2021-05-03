@@ -296,7 +296,7 @@ ctx.putImageData(imgData, 0, 0);
 
 El **código** completo es el siguiente:
 
-* **Fichero**: filtro-3.js
+* **Fichero**: Ej-03.js
 
 ```js
 console.log("Ejecutando JS....")
@@ -355,7 +355,6 @@ img.onload = function () {
 };
 
 console.log("Fin...");
-
 ```
 Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
