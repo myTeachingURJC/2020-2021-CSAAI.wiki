@@ -5,8 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 6 de Mayo de 2021
 * **Objetivos de la sesión**:
-  * Enunciado de la práctica 4
-  * Practicar con las imágenes
+  * Presentar la práctica 4
+  * Aprender a acceder a los píxeles de las imágenes
+  * Hacer nuestro primer filtro
+  * Usar los deslizadores para introducir umbrales
 
 ## Contenido
 
