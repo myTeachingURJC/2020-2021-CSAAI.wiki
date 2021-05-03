@@ -28,7 +28,7 @@ En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** 
 
 Ya sabemos cómo hacer dibujos en el **canvas**. Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros
 
-(Ejemplo del año pasado)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/intro-01.png)
 
 ## Enunciado de la Práctica 4 (ESPECIFICACIONES)
 
