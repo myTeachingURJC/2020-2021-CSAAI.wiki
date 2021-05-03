@@ -82,7 +82,7 @@ python3 -m http.server
 
 (o llamando `python` en vez de `python3`, según la versión que tengas instalada)
 
-Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: [http://0.0.0.0:8000/](http://0.0.0.0:8000/)
+Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: `http://0.0.0.0:8000/`
 
 ### Nota sobre Windows
 
@@ -177,7 +177,7 @@ Ahora, para probarlo, **lanzamos primero el servidor** para evitar los problemas
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-01.png)
 
-Desde el **navegador** nos conectamos esta URL: [http://0.0.0.0:8000/filtro.html](http://0.0.0.0:8000/filtro.html). Abrimos **la consola del desarrollador** para ver lo que está ocurriendo
+Desde el **navegador** nos conectamos esta URL: `http://0.0.0.0:8000/` (También valdrían estas: `http://localhost:8000`, `http://127.0.0.1`). Abrimos **la consola del desarrollador** para ver lo que está ocurriendo
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-02.png)
 
