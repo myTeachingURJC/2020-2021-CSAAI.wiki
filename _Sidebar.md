@@ -41,7 +41,7 @@
 
 ## Práctica 4: Procesado de imagen
 
-L11: Manipulación de imágenes (6-Mayo)   
+[L11: Manipulación de imágenes](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L11:Practica-4_1) (6-Mayo)   
 
 ## Práctica 5: Vídeo
 
