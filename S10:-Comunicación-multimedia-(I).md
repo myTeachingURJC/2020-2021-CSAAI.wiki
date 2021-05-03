@@ -112,7 +112,7 @@ Así, cada **nodo intermedio** funciona de la siguiente manera:
 
 En esta figura vemos el estado de **4 nodos** intermedios en un momento determinado. El **nodo 4** tiene su **cola llena**, por lo que **descartará** los paquetes que lleguen. El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salid**a. Una de ellas está **vacía**, la otra tiene cuatro **paquetes esperando**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-07.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S10/Images/intro-7.svg)
 
 El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes
 
