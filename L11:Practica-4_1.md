@@ -423,47 +423,15 @@ Al ejecutarlo en el **navegador** obtenemos esto:
 
 Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
 
-### Manejando un deslizador
 
-Los **deslizadores** son **elementos de entrada** que nos permiten introducir muy rápidamente un **número** dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
 
-Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "range" en el atributo **type**:
-
-```html
-<!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>DESLIZADOR 1</title>
-    <script src="deslizador.js" defer></script>
-  </head>
-  <body>
-    <input type="range" id="deslizador" min="0" max="255" value="0"/>
-    <p id="display">00</p>
-  </body>
-</html>
-```
-
-En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Cada vez que se mueve con el ratón, se activará el **evento input**, que podemos capturar desde nuestros programas javascript:
-
-```js
-console.log("Deslizador... main")
-
-const deslizador = document.getElementById('deslizador')
-const display = document.getElementById('display')
-
-deslizador.oninput = () => {
-    display.innerHTML = deslizador.value
-}
-```
-
-El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que lo movemos, situamos su valor en el párrafo **display** para visualizarlo:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-07.gif)
 
 ### Umbral de color rojo
 
-Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido 
+
+Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)#deslizadores)
+
+Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido 
 
 Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
 
