@@ -95,9 +95,11 @@ y la URL será esta:  http://127.0.0.1:8000
 
 ## Copiando una imagen al canvas
 
-Comenzaremos con un **ejemplo** muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos a los **pixeles** de la imagen para realizar las manipulaciones
+Manipularemos la imagen que esté situada sobre el canvas. Por ello, el primer paso es colocar nuestra **imagen origen** en el **canvas**. Esto lo hacemos invocando al método `drawImage` del contexto 2D del canvas
 
-En los ejemplos utilizaremos el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+### Ejemplo 1: Copiando una imagen al canvas
+
+Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
