@@ -563,22 +563,41 @@ Luego hay que asignar este valor a los tres canales (para que todos tengan el mi
 
 ## ¡A practicar!
 
-Para **orientarte** en el diseño del videojuego se proponen las siguientes actividades:
+Para orientarte en la realización de la práctica haz los siguientes ejercicios:
 
-* 
+### Ejercicio 1
 
-### Ejercicio 1: xxx
+Haz los 5 ejemplos mostrados en esta sesión. Estudia y asimila el código, para comprender cómo funciona. Guardalos en tu repositorio de prácticas, en la carpeta P4/L11
 
-TODO
+### Ejercicio 2
+
+Implementa una **función de filtrado** usando los **tres umbrales de colores**: Rojo, verde y azul obtenidos de los deslizadores. Al llamar a esta función se obtienen primero los valores de los umbrales de los deslizadores y se aplican a la imagen original. Configura las funciones de retrollamada de los tres deslizadores para invocar a esta función.  Parte del Ejemplo 5, donde se ha implementando un umbral sólo para el color rojo
+
+### Ejercicio 3
+
+Implementa los **botones** para la selección de los filtro **Gris** y de **Color**. Cada vez que se apriete alguno de ellos se activará la función de filtrado correspondiente y se indicará en una **variable de estado** cuál es el filtro activo. El movimiento de los deslizadores invocará sus funciones de retrollamada que llaman al filtro de color (Ejercicio 2). En este filtro primero se comprueba si el filtro activo es el de color. En caso de ser así se procede a filtrar por colores. De lo contrario se ignora
+
+Todavía no tienes implementado el filtro de grises, sólo el de colores. Pero ahora sólo funcionará cuando tengas pulsado el botón de selección del filtro de color. Al apretar el de Gris y luego dar a los deslizadores no tendrán efecto
+
+### Ejercicio 4
+
+Implementa ahora el filtro de grises
+
+### Ejercicio 5
+
+Con esto ya tendrás una versión mínima de la aplicación de filtrado. Da los últimos retoqueñas añadiendo estilo y dejando la interfaz un poco más bonita, y añadiendo mejoras opcionalmente
 
 ## Resumen de tareas a realizar
 
-- [ ] ggg
-
-
+- [ ] Implementa los ejemplos 1 - 5 de esta sesión y guárdalos en la carpeta P4/L11
+- [ ] Haz el ejercicio 2: Filtro de umbral de colores
+- [ ] Haz el ejercicio 3: Selección del filtro activo
+- [ ] Haz el ejericico 4: Implementación del filtro de grises
+- [ ] Haz el ejercicio 5: Termina la práctica e implementa mejoras opcionalmente
 
 ## Conclusiones
 
+Al terminar esta práctica ya sabrás cómo **procesar imágenes desde Javascrip**. Y ya podrás poner en práctica los conocimientos adquiridos en otras asignaturas sobre filtrado de imágenes
 
 # Autor
 
