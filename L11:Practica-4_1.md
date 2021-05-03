@@ -30,6 +30,8 @@ Ya sabemos cómo hacer dibujos en el **canvas**. Ahora practicaremos leyendo el 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/intro-01.png)
 
+Esta es la [práctica que realizó Ana Poveda García](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html) en el curso 2019-2020
+
 ## Enunciado de la Práctica 4 (ESPECIFICACIONES)
 
 Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
