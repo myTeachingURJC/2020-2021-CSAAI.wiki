@@ -425,11 +425,7 @@ Al ejecutarlo en el **navegador** obtenemos esto:
 
 Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
 
-
-
-
-### Umbral de color rojo
-
+### Ejemplo 5: Umbral de color rojo
 
 Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2)#deslizadores)
 
@@ -437,7 +433,7 @@ Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se l
 
 Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
 
-* **Fichero**: filtro-5.html
+* **Fichero**: Ej-05.html
 
 ```html
 <!DOCTYPE html>
@@ -460,7 +456,7 @@ Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://gith
 
 En el **fichero de estilo** indicamos que la imagen identificada como **imagesrc** no esté visible:
 
-* **Fichero**: filtro-5.css
+* **Fichero**: Ej-05.css
 
 ```css
 #imagesrc {
@@ -480,7 +476,7 @@ El **filtrado** se realiza con este **bucle**:
 
 El **código completo** en javascript es el siguiente:
 
-* Fichero: filtro-5.js
+* Fichero: Ej-05.js
 
 ```js
 console.log("Ejecutando JS....")
