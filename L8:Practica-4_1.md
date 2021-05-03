@@ -1,17 +1,17 @@
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L08/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Portada/Portada.png)
 
-# Sesión Laboratorio 8: Práctica 3-1
+# Sesión Laboratorio 11: Práctica 4-1
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 8 de Marzo de 2021
+* **Fecha**: Jueves, 6 de Mayo de 2021
 * **Objetivos de la sesión**:
-  * Enunciado de la práctica 3
-  * Practicar con las animaciones: bola rebotando
+  * Enunciado de la práctica 4
+  * Practicar con las imágenes
 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Enunciado de la práctica 3 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-3-especificaciones)  
+* [Enunciado de la práctica 4 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-4-especificaciones)  
   * [Mejoras](#mejoras)  
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
@@ -22,15 +22,8 @@
 
 ## Introducción
 
-Para practicar la **generación de animaciones** vamos a implementar un videojuego retro sencillo: una versión del [Breakout](https://en.wikipedia.org/wiki/Breakout_(video_game)), creado por Atari en 1976
 
-En [este vídeo de youtube](https://www.youtube.com/watch?v=hW7Sg5pXAok) puedes ver en funcionamiento el juego original. Está influenciado por el [Pong](https://es.wikipedia.org/wiki/Pong), uno de los primeros videojuegos
-
-[![Click to see the youtube video](http://img.youtube.com/vi/hW7Sg5pXAok/0.jpg)](https://www.youtube.com/watch?v=hW7Sg5pXAok)
-
-El juegador mueve una **raqueta** horizontalmente, que golpea una **pelota** que rebota en las paredes y rompe unos **ladrillos** situados en la parte superior
-
-## Enunciado de la Práctica 3 (ESPECIFICACIONES)
+## Enunciado de la Práctica 4 (ESPECIFICACIONES)
 
 Programar en **javascript**, en el navegador, una versión del juego retro **Breakout**. La raqueta se debe mover con las **flechas** del teclado. Al apretar la **tecla espacio** aparecerá la pelota y comenzará la partida. En esta **versión básica** el ángulo de rebote de la pelota sobre la raqueta se puede dejar constante (por ejemplo a 45 grados)
 
