@@ -46,7 +46,9 @@ Diseñar una aplicación en javascript en el navegador que muestra **una imagen*
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-01.png)
 
-Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
+Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca. Si el filtro seleccionado actualmente es el de grises, los deslizadores no tendrán ningún efecto. Sólo funcionarán cuando esté activado el filtro de color
+
+Tanto el filtro de grises como el de color se aplican a la imagen original (y no a la imagen resultado de otro filtro) 
 
 Deberás incluir en el fichero **README.md** de la práctica 4 un **manual de usuario básico** explicando el funcionamiento de tu aplicación. Deberás **indicar explícitamente** las **mejoras** que has introducido
 
