@@ -42,11 +42,7 @@ Para **orientarte** en el diseño del videojuego se proponen las siguientes acti
 
 * 
 
-### Ejercicio 1: Escenario
-
-TODO
-
-### Ejercicio 2: Bola rebotando
+### Ejercicio 1: xxx
 
 TODO
 
