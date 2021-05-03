@@ -422,7 +422,7 @@ console.log("Fin...");
 ```
 Al ejecutarlo en el **navegador** obtenemos esto:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-06.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-05.png)
 
 Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
 
