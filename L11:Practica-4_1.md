@@ -24,9 +24,19 @@
 
 ## Introducción
 
-TODO
+En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** en las **aplicaciones WEB**. Implementaremos **filtros** muy sencillos, como ejemplo de cómo se implementan las manipulaciones. Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos
+
+Ya sabemos cómo hacer dibujos en el **canvas**. Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros
+
+(Ejemplo del año pasado)
 
 ## Enunciado de la Práctica 4 (ESPECIFICACIONES)
+
+Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-01.png)
+
+Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
 
 TODO
 
