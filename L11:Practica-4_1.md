@@ -99,37 +99,39 @@ Manipularemos la imagen que esté situada sobre el canvas. Por ello, el primer p
 
 ### Ejemplo 1: Copiando una imagen al canvas
 
-Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+Utilizaremos como imagen el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Ejemplos/logoURJC.png)
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Ejemplos/logoURJC.png)
 
  Es importante que te la **descargues** y la coloques en el **mismo directorio** que los ficheros html, css y js de tu práctica
 
  Este es el código **HTML** usado en este ejemplo
 
-* **Fichero HTML**: filtro.html
+* **Fichero HTML**: Ej-01.html
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Filtro</title>
-    <link rel="stylesheet" href="filtro.css">
-    <script src="filtro-1.js" defer></script>
-  </head>
-  <body>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="Ej-01.js" defer></script>
+    <title>Ejemplo 1</title>
+</head>
+<body>
     <p>Imagen original</p>
     <img src="logoURJC.png" id="imagesrc">
     <p>Imagen manipulada</p>
     <canvas id="canvas"></canvas>
-  </body>
+</body>
 </html>
 ```
 
 En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más
 
-* **Fichero CSS**: filtro.css
+* **Fichero CSS**: style.css
 
 ```css
 body {
@@ -139,7 +141,7 @@ body {
 
 El código **javascript** establece el **tamaño** del canvas para que sea igual al de la imagen original e inserta la imagen en él
 
-* **Fichero**: filtro-1.js
+* **Fichero**: Ej-01.js
 
 ```js
 console.log("Ejecutando JS....")
