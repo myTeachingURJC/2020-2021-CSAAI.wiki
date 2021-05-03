@@ -358,7 +358,7 @@ console.log("Fin...");
 ```
 Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-05.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-04.png)
 
 **¡Nuestra primera manipulación de imagen!**
 
