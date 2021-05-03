@@ -19,7 +19,7 @@
 * [Ejemplo 1: Copiando una imagen al canvas](#ejemplo-1-copiando-una-imagen-al-canvas)  
 * [Ejemplo 2: Accediendo a los píxeles de la imagen](#ejemplo-2-accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
 * [Ejemplo 3: Pintando un pixel rojo](#ejemplo-3-pintando-un-pixel-rojo)  
-* [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
+* [Ejemplo 4: Eliminar el canal rojo de toda la imagen](#ejemplo-4-eliminar-el-canal-rojo-de-toda-la-imagen)  
 * [Manejando un deslizador](#manejando-un-deslizador)
 * [Umbral de color](#umbral-de-color-rojo)  
 * [Filtro de grises](#filtro-de-grises)  
