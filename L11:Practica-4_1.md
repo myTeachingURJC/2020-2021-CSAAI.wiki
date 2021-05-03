@@ -20,6 +20,7 @@
 * [Ejemplo 2: Accediendo a los píxeles de la imagen](#ejemplo-2-accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
 * [Ejemplo 3: Pintando un pixel rojo](#ejemplo-3-pintando-un-pixel-rojo)  
 * [Ejemplo 4: Eliminar el canal rojo de toda la imagen](#ejemplo-4-eliminar-el-canal-rojo-de-toda-la-imagen)  
+* [Ejemplo 5: Umbral de color rojo](#ejemplo-5-umbral-de-color-rojo)  
 * [Umbral de color](#umbral-de-color-rojo)  
 * [Filtro de grises](#filtro-de-grises)  
 * [¡A practicar!](#a-practicar)
