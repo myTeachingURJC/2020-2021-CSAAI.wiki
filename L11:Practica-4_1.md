@@ -175,7 +175,7 @@ console.log("Fin...");
 
 Ahora, para probarlo, **lanzamos primero el servidor** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/filtro-01.png)
 
 Desde el **navegador** nos conectamos esta URL: [http://0.0.0.0:8000/filtro.html](http://0.0.0.0:8000/filtro.html). Abrimos **la consola del desarrollador** para ver lo que está ocurriendo
 
