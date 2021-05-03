@@ -216,9 +216,11 @@ Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** s
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/src/filtros-03.svg)
 
+### Ejemplo 2: Accediendo al array de datos de la imagen
+
 En este **código de ejemplo** se accede al **array data** de la imagen y se muestran en la consola su **tamaño**. Además, se muestran la **altura** y la **anchura** de la imagen, el **total de píxeles** y se calcula el tamaño que debería tener data para comprobar, que es correcto. Así, el **número total de píxeles** se obtiene multiplicando la altura por la anchura. Como cada pixel ocupa 4 bytes, en total el **tamaño del array de datos** debería ser de 4 por el número total de píxeles
 
-* **Fichero**: filtro-2.js
+* **Fichero**: Ej-02.js
 
 ```js
 console.log("Ejecutando JS....")
