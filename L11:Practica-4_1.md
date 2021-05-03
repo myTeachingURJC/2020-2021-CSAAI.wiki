@@ -438,20 +438,22 @@ Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://gith
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Filtro 5</title>
-    <link rel="stylesheet" href="filtro-5.css">
-    <script src="filtro-5.js" defer></script>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Ej-05.css">
+    <script src="Ej-05.js" defer></script>
+    <title>Ejemplo 5</title>
+</head>
+<body>
     <canvas id="canvas"></canvas>
     <img src="FPGA.jpg" id="imagesrc">
     <p>Establece el umbral de rojo:</p>
     <input type="range" id="deslizador" min="0" max="255" value="255"/>
     <p id="range_value">00</p>
-  </body>
+</body>
 </html>
 ```
 
@@ -541,6 +543,7 @@ deslizador.oninput = () => {
 }
 
 console.log("Fin...");
+
 ```
 
 En esta **animación** lo vemos en acción:
