@@ -30,7 +30,7 @@ Ya sabemos cómo hacer dibujos en el **canvas**. Ahora practicaremos leyendo el 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/intro-01.png)
 
-Esta es la [práctica que realizó Ana Poveda García](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html) en el curso 2019-2020
+Esta es la práctica que realizó [Ana Poveda García](https://github.com/anapgh) en el curso 2019-2020. La puedes [probar desde este enlace](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html)
 
 ## Enunciado de la Práctica 4 (ESPECIFICACIONES)
 
