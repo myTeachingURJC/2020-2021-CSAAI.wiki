@@ -3,7 +3,7 @@
 # Sesión 10: Comunicación Multimedia (I)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves, 6-Mayo-2021 
+* **Fecha**: Jueves, 4-Mayo-2021 
 * **Objetivos de la sesión**:
   * Aprender los principios básicos para poder transmitir información multimedia por Internet
   * Playout time
