@@ -14,8 +14,8 @@
 [S7: HTML (Parte-2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2))  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
 [S9: Codif. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II))   
-[S10: Com. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) (6-Mayo)  
-[S11: Comunicac. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II)) (13-Mayo)  
+[S10: Com. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) (4-Mayo)  
+[S11: Comunicac. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II)) (11-Mayo)  
 
 ## Práctica 0: Herramientas
 
@@ -41,12 +41,12 @@
 
 ## Práctica 4: Procesado de imagen
 
-L11: Manipulación de imágenes (4-Mayo)   
+L11: Manipulación de imágenes (6-Mayo)   
 
 ## Práctica 5: Vídeo
 
-L12: Realizador de TV (11-Mayo)  
-L13: Tutorias (18-Mayo)   
+L12: Realizador de TV (13-Mayo)  
+L13: Realizador de TV (18-Mayo)   
 
 ## Examenes
 * **2018-Mayo-18: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf))
