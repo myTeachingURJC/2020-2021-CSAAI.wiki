@@ -374,7 +374,7 @@ for (let i = 0; i < data.length; i+=4) {
  
 El **código** completo es este:
 
-* **Fichero**: filtro-4.js
+* **Fichero**: Ej-04.js
 
 ```js
 console.log("Ejecutando JS....")
