@@ -74,8 +74,10 @@ A efectos prácticas, esto significa que **No podemos** ejecutar el **código ja
 La solución para **trabajar en local** es **lanzar nuestro propio servidor web** desde la carpeta donde tenemos nuestros **ficheros html**  y **js** de nuestra práctica. Esto lo podemos hacer fácilmente usando el **servidor** que viene integrado con en uno de los **módulos de python**. Así, hay que abrir un **terminal** y ejecutar:
 
 ```
-python -m http.server
+python3 -m http.server
 ```
+
+(o llamando `python` en vez de `python3`, según la versión que tengas instalada)
 
 Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: [http://0.0.0.0:8000/](http://0.0.0.0:8000/)
 
