@@ -14,7 +14,7 @@
 [S7: HTML (Parte-2)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S7:-HTML-(parte-2))  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
 [S9: Codif. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II))   
-[S10: Com. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) 
+[S10: Com. Multimedia I](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))  
 [S11: Comunicac. Multimedia (II)](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II)) (11-Mayo)  
 
 ## Práctica 0: Herramientas
