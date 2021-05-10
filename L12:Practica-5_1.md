@@ -46,6 +46,82 @@ Sólo se escuchará el audio de la fuente seleccionada
 
 * **Imagen estática**: Añadir un cuarto canal que permita mostrar una imagen estática, con un mensaje que ponga "Emisión en Pruebas". Este canal se podrá seleccionar en cualquier momento
 
+## Especificando una fuente remota de vídeo
+
+Para la práctica utilizaremos **vídeos** situados en cualquier servidor de internet. **No** uses ficheros de video almacenados en el repositorio de la propia práctica. Si bien para las pruebas puedes tener ficheros locales, para la práctica final sustitúyelos por **URLs de vídeos remotos**. Esto es para que el repositorio ocupe menos espacio y **facilitar la corrección** de la práctica
+
+Aquí tienes **3 fuentes de vídeo** grabadas en la Escuela, con estudiantes del curso 2016-2017, para que puedas hacer **pruebas** (en la práctica que entregues puedes usar los vídeos que quieras, siempre que sean remotos)
+
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
+
+Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define el **elemento vídeo** junto a dos botones, uno para **comenzar** la reproducción y otro para **pararla**
+
+* Fichero: **video-01.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>VIDEO 01</title>
+    <script src="video-01.js" defer></script>
+  </head>
+  <body>
+    <p>Prueba de vídeo</p>
+    <video loop id="video1"></video>
+    <br>
+    <button id="play">Ver!</button>
+    <button id="stop">Parar</button>
+  </body>
+</html>
+```
+
+Este es el **programa javascript**
+
+* Fichero: **video-01.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//----- Obtener elemento de video y configurarlo
+const video1 = document.getElementById("video1")
+video1.width=200;  //-- Tamaño de la pantalla de video
+video1.height=100;
+
+//-- Imagen estática a mostrar cuando el video no
+//-- ha arrancado
+video1.poster="https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/test.png";
+
+//-- Obtener los botones
+const play = document.getElementById("play")
+const stop = document.getElementById("stop")
+
+//-- Función de retrollamada del botón de ver
+play.onclick = () => {
+  console.log("Click!");
+  video1.src="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
+  video1.play();
+};
+
+//-- Funcion de retrollamada del boton de parar
+stop.onclick = () => {
+  video1.pause();
+
+  //-- Quitar la fuente de video, para que se muestre la
+  //-- imagen definida en el atributo poster
+  video1.src=null;
+}
+```
+
+Con el atributo poster se especifica la imagen a colocar en el visualizador del vídeo cuando no se está reproduciendo
+
+En esta **animación** se muestra en funcionamiento. Al arrancar se visuliza la imagen del **poster**. Al apretar el botón de **ver**, empiza a visualizarse el vídeo. Si se vuelve a apretar otra vez en ver, el vídeo comienza desde el principio. Con el **botón de parar** el vídeo se detiene, y se muestra la imagen fija del poster
+
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-02.gif)
+
 
 ## ¡A practicar!
 
