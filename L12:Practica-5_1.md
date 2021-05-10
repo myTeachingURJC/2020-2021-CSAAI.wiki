@@ -30,8 +30,21 @@ Esta es la práctica que realizó [Andrés Cuichan Flores](https://github.com/An
 
 ## Enunciado de la Práctica 5 (ESPECIFICACIONES)
 
+**Realizador de TV**. Esta aplicación web debe mostrar simultáneamente las tres fuentes de vídeo remotas, en la parte inferior. En la parte superior, en grande, se mostrará el vídeo que se está emitiendo en directo. Mediante tres botones la persona encargada de las emisiones (el realizador) seleccionará qué fuente de vídeo es la que se muestra en la parte superior (que es la que se está emitiendo en directo)
+
+En este **esquema** se muestra la idea. El cuadro superior representa el **vídeo seleccionado**, que es el que se está **emitiendo en directo**. Los recuadros inferiores contienen las **tres fuentes de vídeo**, que se están reproduciendo (sin audio)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-01.png)
+
+Sólo se escuchará el audio de la fuente seleccionada
 
 ### Mejoras
+
+* **Modo automático**: Mediante un botón se activará el modo automático. Si se está en este modo, se retransmiten 3 segundos de cada fuente y se pasa a la siguiente. Los pulsadores de selección no deberán funcionar en este modo. Al apretar el pulsador de modo manual, se vuelve al modo normal
+
+* **Reproducción en bucle**: Si se activa este modo, cada vez que se selecciona una fuente, se reproduce sólo durante 2 segundos y se vuelve atrás (2 segundos), repitiéndose ese trozo de dos segundos en bucle, constantemente. Mientras está activo ese modo se debe poder cambiar la fuente de vídeo (y el bucle se hará con la nueva fuente)
+
+* **Imagen estática**: Añadir un cuarto canal que permita mostrar una imagen estática, con un mensaje que ponga "Emisión en Pruebas". Este canal se podrá seleccionar en cualquier momento
 
 
 ## ¡A practicar!
