@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Portada/Portada.png)
 
 # Sesión Laboratorio 13: Práctica 5-1
 
