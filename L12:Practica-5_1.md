@@ -6,7 +6,7 @@
 * **Fecha**: Jueves, 13 de Mayo de 2021
 * **Objetivos de la sesión**:
   * Presentar la práctica 5
-  * TODO
+  * Experimentar con el vídeo remoto
 
 ## Contenido
 
