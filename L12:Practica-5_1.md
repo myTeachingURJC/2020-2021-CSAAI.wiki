@@ -66,9 +66,9 @@ Puedes añadir las mejoras que consideres necesarias y que te apetezca explorar.
 
 Estos son algunos ejemplos que te ayudarán en la implementación de la práctica
 
-### Ejemplo 1: Inicializar el vídeo con la imagen de pruebas
+### Ejemplo 1: Selección de una cámara
 
-
+https://developer.mozilla.org/es/docs/Web/API/HTMLMediaElement
 
 -----
 
