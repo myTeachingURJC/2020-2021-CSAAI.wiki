@@ -23,11 +23,10 @@
 
 ## Introducción
 
-En esta práctica vamos a trabajar con varias fuentes de vídeo remotas. Se quiere hacer una **aplicación web** que simula un estudio en el que se tienen diferentes cámaras. El realizador recibe todas los vídeos de las cámaras y decide cuál es el que se emite en cada momento
+En esta práctica vamos a trabajar con varias **fuentes de vídeo** remotas. Se quiere hacer una **aplicación web** que simula un estudio en el que se tienen diferentes cámaras. El **realizador** recibe imágenes de **dos cámaras** y decide cuál es el que se emite en cada momento
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Images/Intro-01.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Images/intro-01.svg)
 
-Esta es la práctica que realizó [Andrés Cuichan Flores](https://github.com/AndresCuichanFlores) en el curso 2019-2020. Lo puedes ver en acción [en este enlace](https://andrescuichanflores.github.io/2019-2020-CSAAI-Practicas/P4/practica4.html)
 
 ## Enunciado de la Práctica 5 (ESPECIFICACIONES)
 
