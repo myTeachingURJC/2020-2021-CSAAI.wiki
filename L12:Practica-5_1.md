@@ -32,20 +32,35 @@ En esta práctica vamos a trabajar con varias **fuentes de vídeo** remotas. Se 
 
 **Realizador de TV**. Esta aplicación web debe mostrar simultáneamente las dos fuentes de vídeo remotas, procedentes de las cámaras (nosotros usameros vídeos para simular las cámaras). En la parte superior, en grande, se mostrará el vídeo que se está e**mitiendo en directo**. Mediante tres botones la persona encargada de las emisiones (el realizador) seleccionará qué fuente de vídeo es la que se muestra en la parte superior (que es la que se está emitiendo en directo). La fuente puede ser la cámara 1, la cámara 2 o bien una imagen estática de prueba (test)
 
-**Inicialmente** la aplicación arranca con las **cámaras apagadas**, y la imagen que se está emitiendo es la de pruebas. Los vídeos de las cámaras mostrarán también esta imagen de pruebas
+**Inicialmente** la aplicación arranca con las **cámaras apagadas**, y la imagen que se está emitiendo es la de pruebas. Los vídeos de las cámaras mostrarán también esta **imagen de pruebas**
 
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Images/Intro-02.png)
 
+En esta situación ninguno de los botones tendrán efecto alguno, salvo el de **Fuentes ON**. Al apretarlo se empezarán a **reproducir** los vídeos que simulan las **fuentes de las cámaras**. Estos videos deberán ser **remotos**. Es decir, NO LOS SUBAS a tu repositorio, porque ocupan mucho (y la corrección y pruebas se complican). Puedes utilizar estos vídeos remotos para tus pruebas, que fueron grabados por estudiantes de ISAM
 
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)
 
-Sólo se escuchará el audio de la fuente seleccionada
+Tras apretar el botón de **Fuentes ON** esta es la situación:
+
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Images/Intro-03.png)  
+
+Ahora, con los botones **Vídeo 1**, **Vídeo 2** y **Test** se seleccionará lo que se quiere emitir en directo: la cámara 1, la cámara 2 ó una imagen de pruebas
+
+Si se aprieta el botón **Fuentes OFF** aparecerá la imagen de Test en todas las cámaras y el vídeo en directo, y se vuelve a la situación inicial
+
+Puedes utilizar los vídeos que quieras para simular las cámaras, pero asegúrate de que sean fuentes remotas (y no ficheros .mp4 situados en tu repositorio)
+
+Los vídeos que se reproducen en las cámaras deberán estar en silencio (muted). Sólo se escuchará el vídeo que se está emitiendo en directo
 
 ### Mejoras
 
-* **Modo automático**: Mediante un botón se activará el modo automático. Si se está en este modo, se retransmiten 3 segundos de cada fuente y se pasa a la siguiente. Los pulsadores de selección no deberán funcionar en este modo. Al apretar el pulsador de modo manual, se vuelve al modo normal
+Puedes añadir las mejoras que consideres necesarias y que te apetezca explorar. Estas son algunas propuestas:
+
+* **Modo automático**: Mediante un botón se activará el modo automático. Si se está en este modo, se retransmiten 3 segundos de cada cámara, alternativamente. Los pulsadores de selección no deberán funcionar en este modo. Al apretar el pulsador de modo manual, se vuelve al modo normal
 
 * **Reproducción en bucle**: Si se activa este modo, cada vez que se selecciona una fuente, se reproduce sólo durante 2 segundos y se vuelve atrás (2 segundos), repitiéndose ese trozo de dos segundos en bucle, constantemente. Mientras está activo ese modo se debe poder cambiar la fuente de vídeo (y el bucle se hará con la nueva fuente)
-
-* **Imagen estática**: Añadir un cuarto canal que permita mostrar una imagen estática, con un mensaje que ponga "Emisión en Pruebas". Este canal se podrá seleccionar en cualquier momento
 
 ## Especificando una fuente remota de vídeo
 
