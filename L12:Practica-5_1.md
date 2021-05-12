@@ -62,7 +62,15 @@ Puedes añadir las mejoras que consideres necesarias y que te apetezca explorar.
 
 * **Reproducción en bucle**: Si se activa este modo, cada vez que se selecciona una fuente, se reproduce sólo durante 2 segundos y se vuelve atrás (2 segundos), repitiéndose ese trozo de dos segundos en bucle, constantemente. Mientras está activo ese modo se debe poder cambiar la fuente de vídeo (y el bucle se hará con la nueva fuente)
 
-## Especificando una fuente remota de vídeo
+## Ejemplo de manejo de los elementos de vídeo
+
+Estos son algunos ejemplos que te ayudarán en la implementación de la práctica
+
+### Ejemplo 1: Inicializar el vídeo con la imagen de pruebas
+
+
+
+-----
 
 Para la práctica utilizaremos **vídeos** situados en cualquier servidor de internet. **No** uses ficheros de video almacenados en el repositorio de la propia práctica. Si bien para las pruebas puedes tener ficheros locales, para la práctica final sustitúyelos por **URLs de vídeos remotos**. Esto es para que el repositorio ocupe menos espacio y **facilitar la corrección** de la práctica
 
