@@ -30,11 +30,12 @@ En esta práctica vamos a trabajar con varias **fuentes de vídeo** remotas. Se 
 
 ## Enunciado de la Práctica 5 (ESPECIFICACIONES)
 
-**Realizador de TV**. Esta aplicación web debe mostrar simultáneamente las tres fuentes de vídeo remotas, en la parte inferior. En la parte superior, en grande, se mostrará el vídeo que se está emitiendo en directo. Mediante tres botones la persona encargada de las emisiones (el realizador) seleccionará qué fuente de vídeo es la que se muestra en la parte superior (que es la que se está emitiendo en directo)
+**Realizador de TV**. Esta aplicación web debe mostrar simultáneamente las dos fuentes de vídeo remotas, procedentes de las cámaras (nosotros usameros vídeos para simular las cámaras). En la parte superior, en grande, se mostrará el vídeo que se está e**mitiendo en directo**. Mediante tres botones la persona encargada de las emisiones (el realizador) seleccionará qué fuente de vídeo es la que se muestra en la parte superior (que es la que se está emitiendo en directo). La fuente puede ser la cámara 1, la cámara 2 o bien una imagen estática de prueba (test)
 
-En este **esquema** se muestra la idea. El cuadro superior representa el **vídeo seleccionado**, que es el que se está **emitiendo en directo**. Los recuadros inferiores contienen las **tres fuentes de vídeo**, que se están reproduciendo (sin audio)
+**Inicialmente** la aplicación arranca con las **cámaras apagadas**, y la imagen que se está emitiendo es la de pruebas. Los vídeos de las cámaras mostrarán también esta imagen de pruebas
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-01.png)
+
+
 
 Sólo se escuchará el audio de la fuente seleccionada
 
