@@ -68,90 +68,105 @@ Estos son algunos ejemplos que te ayudarán en la implementación de la práctic
 
 ### Ejemplo 1: Selección de una cámara
 
-https://developer.mozilla.org/es/docs/Web/API/HTMLMediaElement
 
------
+En este **ejemplo** se muestra el uso de varias propiedades de los [elementos de vídeo](https://developer.mozilla.org/es/docs/Web/API/HTMLMediaElement). Ambos vídeos comienzan mostrando la [imagen de test](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Ejemplos/test.png). Al apretar el botón de **Fuentes ON** se muestra la imagen de la cámara 1. Con los botones **Vídeo 1** y **Test** se selecciona el vídeo de la cámara 1 ó de la imagen de prueba respectivamente
 
-Para la práctica utilizaremos **vídeos** situados en cualquier servidor de internet. **No** uses ficheros de video almacenados en el repositorio de la propia práctica. Si bien para las pruebas puedes tener ficheros locales, para la práctica final sustitúyelos por **URLs de vídeos remotos**. Esto es para que el repositorio ocupe menos espacio y **facilitar la corrección** de la práctica
+En esta **animación** se muestra el funcionamiento:
 
-Aquí tienes **3 fuentes de vídeo** grabadas en la Escuela, con estudiantes del curso 2016-2017, para que puedas hacer **pruebas** (en la práctica que entregues puedes usar los vídeos que quieras, siempre que sean remotos)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Images/intro-03.gif)
 
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
-
-Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define el **elemento vídeo** junto a dos botones, uno para **comenzar** la reproducción y otro para **pararla**
-
-* Fichero: **video-01.html**
+* **Fichero HTML** (Ej-01.html)
 
 ```html
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>VIDEO 01</title>
-    <script src="video-01.js" defer></script>
-  </head>
-  <body>
-    <p>Prueba de vídeo</p>
-    <video loop id="video1"></video>
-    <br>
-    <button id="play">Ver!</button>
-    <button id="stop">Parar</button>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Ej-01.js" defer></script>
+    <title>Ejemplo 1</title>
+</head>
+<body>
+    <video id="directo"></video>
+    <p></p>
+    <video id="video1"></video>
+    <p></p>
+    <input type="button" value="Video 1" id="btn_video1">
+    <input type="button" value="Test" id="btn_test">
+    <p></p>
+    <input type="button" value="Fuentes ON" id="btn_src_on">
+</body>
 </html>
 ```
 
-Este es el **programa javascript**
-
-* Fichero: **video-01.js**
+* **Fichero js** (Ej-01.js)
 
 ```js
-console.log("Ejecutando JS...");
-
 //----- Obtener elemento de video y configurarlo
-const video1 = document.getElementById("video1")
-video1.width=200;  //-- Tamaño de la pantalla de video
+let directo = document.getElementById("directo");
+const video1 = document.getElementById("video1");
+const btn_video1 = document.getElementById("btn_video1");
+const btn_test = document.getElementById("btn_test");
+const btn_src_on = document.getElementById("btn_src_on");
+
+
+//-- Establecer las dimensiones de los vídeos
+directo.width=420;
+directo.height=200;
+video1.width=200;  
 video1.height=100;
+
+//-- Imagen de Test usada
+const TEST_IMAGE_URL = "test.png";
 
 //-- Imagen estática a mostrar cuando el video no
 //-- ha arrancado
-video1.poster="https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/test.png";
+directo.poster = TEST_IMAGE_URL;
+video1.poster = TEST_IMAGE_URL;
 
-//-- Obtener los botones
-const play = document.getElementById("play")
-const stop = document.getElementById("stop")
+//-- Boton de FUENTES-ON
+btn_src_on.onclick = () => {
+ 
+  //-- Establecer la fuente de la cámara 1
+  video1.src="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4";
 
-//-- Función de retrollamada del botón de ver
-play.onclick = () => {
-  console.log("Click!");
-  video1.src="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
+  //-- Reprodeucimos un vídeo, desde el comienzo
+  video1.currentTime = 0;
   video1.play();
+
+  //-- Y en silencio...
+  video1.muted;
+
+  //-- En la emisión en directo ponemos la imagen de prueba
+  directo.poster = TEST_IMAGE_URL;
 };
 
-//-- Funcion de retrollamada del boton de parar
-stop.onclick = () => {
-  video1.pause();
+//-- Botón de Test
+btn_test.onclick = () => {
+    directo.poster = TEST_IMAGE_URL;
+    directo.src = null;
+};
 
-  //-- Quitar la fuente de video, para que se muestre la
-  //-- imagen definida en el atributo poster
-  video1.src=null;
-}
+//-- Botón de Selección de la cámara 1
+btn_video1.onclick = () => {
+    directo.src = video1.src;
+    directo.currentTime = video1.currentTime;
+    directo.play();
+    directo.poster=null;
+};
 ```
-
-Con el atributo poster se especifica la imagen a colocar en el visualizador del vídeo cuando no se está reproduciendo
-
-En esta **animación** se muestra en funcionamiento. Al arrancar se visuliza la imagen del **poster**. Al apretar el botón de **ver**, empiza a visualizarse el vídeo. Si se vuelve a apretar otra vez en ver, el vídeo comienza desde el principio. Con el **botón de parar** el vídeo se detiene, y se muestra la imagen fija del poster
-
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-02.gif)
-
 
 ## ¡A practicar!
 
 Para orientarte en la realización de la práctica haz los siguientes ejercicios:
 
 ### Ejercicio 1
+
+Pon en marcha el Ejemplo 1 mostrado en esta sesión. Será la base para la realización de la práctica
+
+### Ejercicio 2
+
 
 
 ## Resumen de tareas a realizar
