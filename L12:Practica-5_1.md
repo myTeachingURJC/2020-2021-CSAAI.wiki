@@ -62,11 +62,7 @@ Puedes añadir las mejoras que consideres necesarias y que te apetezca explorar.
 
 * **Reproducción en bucle**: Si se activa este modo, cada vez que se selecciona una fuente, se reproduce sólo durante 2 segundos y se vuelve atrás (2 segundos), repitiéndose ese trozo de dos segundos en bucle, constantemente. Mientras está activo ese modo se debe poder cambiar la fuente de vídeo (y el bucle se hará con la nueva fuente)
 
-## Ejemplo de manejo de los elementos de vídeo
-
-Estos son algunos ejemplos que te ayudarán en la implementación de la práctica
-
-### Ejemplo 1: Selección de una cámara
+## Ejemplo 1: Selección de una cámara
 
 
 En este **ejemplo** se muestra el uso de varias propiedades de los [elementos de vídeo](https://developer.mozilla.org/es/docs/Web/API/HTMLMediaElement). Ambos vídeos comienzan mostrando la [imagen de test](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L12/Ejemplos/test.png). Al apretar el botón de **Fuentes ON** se muestra la imagen de la cámara 1. Con los botones **Vídeo 1** y **Test** se selecciona el vídeo de la cámara 1 ó de la imagen de prueba respectivamente
