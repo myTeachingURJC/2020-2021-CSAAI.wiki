@@ -13,7 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Enunciado de la práctica 5 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-5-especificaciones)  
   * [Mejoras](#mejoras)  
-* [Especificando una fuente de vídeo remota](#especificando-una-fuente-remota-de-v%C3%ADdeo)  
+* [Ejemplo 1: Selección de una cámara](#ejemplo-1-selecci%C3%B3n-de-una-c%C3%A1mara)  
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
