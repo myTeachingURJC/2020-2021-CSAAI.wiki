@@ -45,8 +45,8 @@
 
 ## Práctica 5: Vídeo
 
-L12: Realizador de TV (13-Mayo)  
-L13: Realizador de TV (18-Mayo)   
+[L12: Realizador de TV](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/L12:Practica-5_1) (13-Mayo)  
+L13: Laboratorio / Tutorías
 
 ## Examenes
 * **2018-Mayo-18: Ordinario**: ([Enunciado](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria.pdf)), ([Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/Examenes/2018-05-18-Ordinario/2018-05-18-Ordinario-CSAAI-Teoria-Solucion.pdf))
