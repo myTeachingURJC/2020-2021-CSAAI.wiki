@@ -159,18 +159,35 @@ Para orientarte en la realización de la práctica haz los siguientes ejercicios
 
 ### Ejercicio 1
 
-Pon en marcha el Ejemplo 1 mostrado en esta sesión. Será la base para la realización de la práctica
+Pon en marcha el Ejemplo 1 mostrado en esta sesión. Será la base para la realización de la práctica. Estudia el código y comprende cómo funciona
 
 ### Ejercicio 2
 
+El programa tiene dos estados. Uno es el inicial, donde no se está retransmitiendo nada (y en el vídeo superior se muestra la imagen de test). El otro es cuando las fuentes están activadas. Utiliza una variable de estado para que se pueda cambiar de un estado a otro cuando convenga. Si se está en el estado inicial y se aprieta el botón **vídeo 1** no debería suceder nada (en el Ejemplo 1 la imagen de test se elimina)
+
+### Ejercicio 3
+
+Añade una segunda fuente de vídeo y el botón para seleccionarla
+
+### Ejercicio 4
+
+Añade del botón de **Fuentes OFF** y asegúrate de que todo te está funcionando bien
+
+### Ejercicio 5
+
+Añade estilo y los últimos retoques. Implementa mejoras opcionalmente
 
 
 ## Resumen de tareas a realizar
 
-- [ ] 
+- [ ] Haz el Ejemplo 1 de esta sesión, y asegúrate de comprenderlo bien
+- [ ] Has los ejercicios 1 - 5
 
 ## Conclusiones
 
+¡Enhorabuena! En cuanto termines esta prácticas habrá completado la asignatura de CSAAI.   ¡Mucha suerte en el examen! 😀️
+
+Espero que esta asignatura te haya gustado y te haya parecido útil. Sólo hemos podido ver la punta del iceberg. Hay todo un mundo ahí para que lo descubras. ¡Te animo a que sigas aprendiendo por tu cuenta!
 
 # Autor
 
