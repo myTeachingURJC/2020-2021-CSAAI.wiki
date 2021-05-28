@@ -630,7 +630,7 @@ Se definen las variables x,y para almacenar la posición del elemento. En la fun
 ```javascript
 //-- El objeto está en reposo (velocidad = 0)
 x = x + 0;
-y = y + y;
+y = y + 0;
 ```
 
 El elemento a animar está constantemente siendo redibujado, pero siempre en la misma posición, por eso no vemos movimiento:
