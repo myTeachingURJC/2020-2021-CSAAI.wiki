@@ -85,7 +85,6 @@
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario). Tarea 2: URL incorrecta. No tiene repo configurado como página web
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
-
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar). Tarea 2: No enviada
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
