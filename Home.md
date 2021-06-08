@@ -55,6 +55,7 @@
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda) ([CV](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
@@ -76,7 +77,6 @@
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla) ([CV](https://raulruizsevilla.github.io/2020-2021-CSAAI-Practicas-/P1/))([Calc]())
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid) ([CV](https://claudio07madrid.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [MONTERO GONZÁLEZ, DIEGO](https://github.com/dmonterog2018) ([CV](https://dmonterog2018.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]()).
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
