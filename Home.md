@@ -44,6 +44,8 @@
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 ([Calc]())
 ---------
+
+## Pendiente
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
