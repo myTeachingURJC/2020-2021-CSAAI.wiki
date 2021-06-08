@@ -44,11 +44,10 @@
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc *](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))([Calc](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P2/))  
-([Calc]())
+* [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
-
+([Calc]())
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))
-* [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([CV](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))
