@@ -59,20 +59,12 @@
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))
-
-
-### Páginas CV sin css y apenas contenido
-
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/))
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/))
-
-### Página CV no empezado a 2021-Marzo-15
-
-
 * [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban) ([CV](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/))
@@ -86,19 +78,10 @@
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/))
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))
-
-### Repo no configurado como página web
-
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario). Tarea 2: URL incorrecta. No tiene repo configurado como página web
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
-
-### URL de la web de las prácticas no enviada
-
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara). Tarea 2: No enviada
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar). Tarea 2: No enviada
-
-### A Falta de enviar usuario github
-
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
 # Cursos anteriores
