@@ -45,9 +45,10 @@
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc *](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))([Calc](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [CARRETERO OLIVA, BORJA](https://github.com/Borjatis)([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh)([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban)([CV](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [CARRETERO OLIVA, BORJA](https://github.com/Borjatis) ([CV](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://borjatis.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [DELGADO HUERTAS, CRISTINA](https://github.com/cdelgadoh) ([CV](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://cdelgadoh.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [ESTEBAN OLMO, OSCAR](https://github.com/oscar-esteban) ([CV](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://oscar-esteban.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
@@ -72,7 +73,6 @@
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla) ([CV](https://raulruizsevilla.github.io/2020-2021-CSAAI-Practicas-/P1/))([Calc]())
 * [NICA , IONUT CLAUDIU](https://github.com/claudio07madrid) ([CV](https://claudio07madrid.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
