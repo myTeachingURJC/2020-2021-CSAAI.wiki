@@ -41,7 +41,6 @@
 * [ACEDO PANIZO, GONZALO](https://github.com/gonzaap) ([CV](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://gonzaap.github.io/2020-2021-CSAAI-Practicas/P2/))
 * [ALCÁCER LÓPEZ, JORGE](https://github.com/Jalcacer) ([CV](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://jalcacer.github.io/2020-2021-CSAAI-Practicas/P2/))
 * [ARROYO CASTAÑO, NOELIA](https://github.com/narroyoc96) ([CV](https://narroyoc96.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://narroyoc96.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc *](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [BEJARANO SIGUENZA, JOSE ANTONIO](https://github.com/jabejarano) ([CV](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/))([Calc](https://jabejarano.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [BENITEZ TENESACA, KEVIN ALCIDES](https://github.com/kbenitez29) ([CV](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://kbenitez29.github.io/2020-2021-CSAAI-Practicas/P2/))  
@@ -80,6 +79,7 @@
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)  
+* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
