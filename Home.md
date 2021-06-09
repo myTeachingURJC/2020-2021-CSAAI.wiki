@@ -57,6 +57,7 @@
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
@@ -69,7 +70,6 @@
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
