@@ -81,7 +81,7 @@
 ---------
 
 
-* [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]()).
+* [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)([Calc]()). Tarea 2: No enviada
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
