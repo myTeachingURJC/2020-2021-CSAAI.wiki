@@ -76,12 +76,12 @@
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://sianats.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P2/))
+* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario)([Calc](https://beavicario.github.io/2020-2021-CSAAI-Practicas/P2/CALC/))  
 ---------
 
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]()).
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario)([Calc]()). Tarea 2: URL incorrecta. No tiene repo configurado como página web
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)([Calc]()). Tarea 2: No enviada
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
