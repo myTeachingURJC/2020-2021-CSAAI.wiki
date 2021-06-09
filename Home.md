@@ -63,7 +63,8 @@
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd) ([CV](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P2/))
+* [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
@@ -71,7 +72,6 @@
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP) ([CV](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P1/))  ([Calc]())
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [HERNANZ VALDIVIESO, LUCIA](https://github.com/luciahnz) ([CV](https://luciahnz.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/))([Calc]())
