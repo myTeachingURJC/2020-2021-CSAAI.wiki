@@ -79,11 +79,10 @@
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario) ([CV](https://beavicario.github.io/2020-2021-CSAAI-Practicas/P1/CV/))([Calc](https://beavicario.github.io/2020-2021-CSAAI-Practicas/P2/CALC/))  
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
-
-
+* [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)([Calc]()). Tarea 2: No enviada
+
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
 # Cursos anteriores
