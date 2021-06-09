@@ -81,7 +81,7 @@
 ---------
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)  
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
-* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
+* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
 # Cursos anteriores
