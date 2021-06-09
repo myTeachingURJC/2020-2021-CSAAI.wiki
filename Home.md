@@ -52,7 +52,6 @@
 * [GABARI URIZ, JAVIER](https://github.com/jgabari) ([CV](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://jgabari.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GARCÍA MUNERA, ÁLVARO](https://github.com/alvarogmunera) ([CV](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://alvarogmunera.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GARCIA PINEDA, THALIA](https://github.com/thaliapineda) ([CV](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://thaliapineda.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
 * [GARRIDO JUEZ, MARTA](https://github.com/marta6099) ([CV](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://marta6099.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GÓMEZ CANTADOR, RAÚL](https://github.com/raulgc10) ([CV](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://raulgc10.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P2/))  
@@ -80,9 +79,11 @@
 ---------
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)  
 * [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
+* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)  
+* [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
+* HERRERA ANDRADE, CHRISTIAN ANDRES. No da señales de vida
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
-* [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)
-* HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
+
 
 # Cursos anteriores
 
