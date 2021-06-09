@@ -70,13 +70,13 @@
 * [PATÓN RODRÍGUEZ, DANIEL](https://github.com/danipaton26) ([CV](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P1/))([Calc](https://danipaton26.github.io/2020-2021-CSAAI-Practicas-/P2/))  
 * [PÉREZ LORENZO, IVÁN](https://github.com/iperezl2017) ([CV](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://iperezl2017.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [PORTILLO CASTRO, ESTEFANIA](https://github.com/EstefaniaP) ([CV](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P1/))  ([Calc](https://estefaniap.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([CV](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P2/))
+* [RAMOS CASTRO, ROBERTO](https://github.com/Rober2017urjc) ([CV](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://rober2017urjc.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [VILLANUEVA ORTIZ, ANA](https://github.com/anavillanuevaurjc) ([CV](https://anavillanuevaurjc.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [TORRES PELAZ, CARLOS](https://github.com/aleticar) ([CV](https://aleticar.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
-* [ROSADO RAYA, EMILIO](https://github.com/EmilioRR97) ([CV](https://emiliorr97.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [RUIZ SEVILLA, RAÚL](https://github.com/RaulRuizSevilla) ([CV](https://raulruizsevilla.github.io/2020-2021-CSAAI-Practicas-/P1/))([Calc]())
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero) ([CV](https://gerardo-romero.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]()).
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
