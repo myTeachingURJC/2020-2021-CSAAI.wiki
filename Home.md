@@ -61,6 +61,7 @@
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry) ([CV](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd) ([CV](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
@@ -82,7 +83,6 @@
 * [TORRES MARTÍNEZ, ANAÏS](https://github.com/Sianats) ([CV](https://sianats.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11) ([CV](https://alvarode-11.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
 * [VICARIO GUERRERO, BEATRIZ](https://github.com/beavicario)([Calc]()). Tarea 2: URL incorrecta. No tiene repo configurado como página web
-* [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd)([Calc]()). Tarea 1. Entrega con retraso (6 días). Tarea 2: Entrega con retraso (6h). Entrega la URL incorrecta. repo NO configurado como página web
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar)([Calc]()). Tarea 2: No enviada
 * HERRERA ANDRADE, CHRISTIAN ANDRES. NO ENTREGADO
 
