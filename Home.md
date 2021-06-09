@@ -59,12 +59,14 @@
 * [GOZALO ALVAREZ, JAVIER](https://github.com/jgozalox) ([CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GUANGA OLALLA, ALISSON JOSEHP](https://github.com/alisson-go) ([CV](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://alisson-go.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [GUTIERREZ GARCIA, ALVARO](https://github.com/de4dcry) ([CV](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://de4dcry.github.io/2020-2021-CSAAI-Practicas/P2/))  
-* [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P2/))  
+
+
 * [IGALLA , HANAE](https://github.com/hanaiga) ([CV](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [IGLESIAS DELGADO, ALBERTO](https://github.com/aiglesiasd) ([CV](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://aiglesiasd.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [KANDEL , NIRTIKA](https://github.com/nirtika) ([CV](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://nirtika.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [LOZANO MARTINEZ, LOURDES](https://github.com/LourdesLozano) ([CV](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lourdeslozano.github.io/2020-2021-CSAAI-Practicas/P2/))  
 * [MARTÍNEZ RUIZ, MARÍA](https://github.com/mariamrtz00) ([CV](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://mariamrtz00.github.io/2020-2021-CSAAI-Practicas/P2/))  
+* [MEZQUITA ARMERO, LUCIA](https://github.com/lucia-mezquita) ([CV](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://lucia-mezquita.github.io/2020-2021-CSAAI-Practicas/P2/))  
 ---------
 
 * [SEPULVEDA MEMBRILLA, PAULA](https://github.com/paulasm13) ([CV](https://paulasm13.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc]())
