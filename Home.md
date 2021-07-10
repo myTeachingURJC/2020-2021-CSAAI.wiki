@@ -84,7 +84,7 @@
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://perto97.github.io/2020-2021-CSAAI-Practicas/P2/))([Game](https://perto97.github.io/2020-2021-CSAAI-Practicas/P3/))  
 
 ## No presentados
-* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara) ([CV](https://adri7bara.github.io/2020-2021-CSAAI-Practicas/P1/)) * * * *  
+* [BARAHONA CACERES, ADRIAN](https://github.com/adri7bara)
 * [DOMÍNGUEZ ERREJÓN, ÁLVARO](https://github.com/alvarode-11)  
 * HERRERA ANDRADE, CHRISTIAN ANDRES. No da señales de vida
 * [ROMERO MENDOZA, GERARDO](https://github.com/Gerardo-Romero)  
