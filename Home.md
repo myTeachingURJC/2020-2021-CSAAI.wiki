@@ -80,7 +80,7 @@
 
 * [ARRIBAS GARCÍA-MAROTO, PABLO](https://github.com/pabloarribasgar) ([CV](https://pabloarribasgar.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://pabloarribasgar.github.io/2020-2021-CSAAI-Practicas/P2/)) ([Game](https://pabloarribasgar.github.io/2020-2021-CSAAI-Practicas/P3/)) ([Filtro](https://pabloarribasgar.github.io/2020-2021-CSAAI-Practicas/P4/))  
 * [BARRADO VICENTE, JORGE](https://github.com/jorgebarrado) ([CV](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P2/))([Game](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P3/))([Filtro](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P4/))([Video](https://jorgebarrado.github.io/2020-2021-CSAAI-Practicas/P5/))   
-* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P2/))([Game](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P3/))([Filtro]())([Video]())
+* [FERNANDEZ PEREZ, ALEJANDRO](https://github.com/a-fernandezp-2016) ([CV](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P1/))([Calc](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P2/))([Game](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P3/))([Filtro](https://a-fernandezp-2016.github.io/2020-2021-CSAAI-Practicas/P4/))([Video]())
 * [GARCIA ZAFRA, ALBERTO](https://github.com/perto97) ([CV](https://perto97.github.io/2020-2021-CSAAI-Practicas/P1/)) ([Calc](https://perto97.github.io/2020-2021-CSAAI-Practicas/P2/))([Game](https://perto97.github.io/2020-2021-CSAAI-Practicas/P3/))  
 
 ## No presentados
